@@ -7,7 +7,7 @@ import { dodajPodpowiedz, nowyStan, ocenWpis, poziomUkonczony, prosiOPomoc, type
 import type { Poziom } from './silnik/typy';
 import { losujPomiary } from './silnik/karta';
 import { ArkuszWzorcowy } from './ui/Wzorcowy';
-import { Karta } from './ui/Karta';
+import { Karta, WidokOdczytu } from './ui/Karta';
 import { Konsola } from './ui/Konsola';
 import { Lupa } from './ui/Lupa';
 import { ArkuszCke } from './ui/ArkuszCke';
@@ -126,6 +126,8 @@ function Gra({ poziom, tryb, onWyjdz }: { poziom: Poziom; tryb: Tryb; onWyjdz: (
   const [widok, setWidok] = useState<'przod' | 'tyl'>('przod');
   const [lupa, setLupa] = useState(false);
   const [okular, setOkular] = useState(false);
+  /** Odczyty pokazywane w laboratorium po pomiarze (np. pH-metr) – zostają, aż je zamkniesz. */
+  const [wyswietlacz, setWyswietlacz] = useState<string[] | null>(null);
   const [arkusz, setArkusz] = useState(false);
   const [etykiety, setEtykiety] = useState(true);
   // Kartka z protokołem otwarta na start nowego poziomu, zwinięta przy powrocie do rozpoczętego.
@@ -257,6 +259,10 @@ function Gra({ poziom, tryb, onWyjdz }: { poziom: Poziom; tryb: Tryb; onWyjdz: (
             napisy={poziom.scena}
             onZblizenie={setLupa}
             onOkular={setOkular}
+            onKrok={(id) => {
+              const k = poziom.kroki.find((x) => x.id === id);
+              if (k?.pokaz) setWyswietlacz(k.pokaz);
+            }}
             przyrzad={poziom.scena?.przyrzad}
             phmetr={poziom.scena?.phmetr}
           />
@@ -264,6 +270,24 @@ function Gra({ poziom, tryb, onWyjdz }: { poziom: Poziom; tryb: Tryb; onWyjdz: (
           {lupa && (
             <div className="lupa-plywajaca">
               <Lupa v={pomiary[poziom.scena?.odczytBiureta ?? 'v1'] ?? 0} podpis="Odczytaj objętość na dolnym menisku" />
+            </div>
+          )}
+          {wyswietlacz && poziom.karta && (
+            <div className="lupa-plywajaca wyswietlacz-pomiaru" role="status">
+              <div className="wyswietlacz-naglowek">
+                <strong>Odczyt z przyrządu</strong>
+                <button className="drugorzedny" onClick={() => setWyswietlacz(null)} aria-label="Zamknij odczyt">
+                  ✕
+                </button>
+              </div>
+              <div className="odczyty">
+                {poziom.karta.odczyty
+                  .filter((o) => 'id' in o && wyswietlacz.includes(o.id))
+                  .map((o, i) => (
+                    <WidokOdczytu key={i} o={o} p={pomiary} />
+                  ))}
+              </div>
+              <span className="drobne">Zapisz wynik w karcie – zostaje też w karcie w „Odczytach z aparatury”.</span>
             </div>
           )}
           {okular && poziom.scena?.okular && (

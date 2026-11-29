@@ -400,7 +400,10 @@
       "dlaczego": "Metoda Mohra wymaga odczynu obojętnego; liczbę kropli wpisujesz do karty.",
       "sprzet": "kolba",
       "animacja": "pipetowanie",
-      "przyklad": "w pierwszej próbce dodaję fenoloftaleinę i wkraplam NaOH licząc krople"
+      "przyklad": "w pierwszej próbce dodaję fenoloftaleinę i wkraplam NaOH licząc krople",
+      "pokaz": [
+        "krople"
+      ]
     },
     {
       "id": "zobojetnij2",

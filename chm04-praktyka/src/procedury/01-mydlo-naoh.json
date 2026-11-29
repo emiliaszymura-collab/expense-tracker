@@ -564,7 +564,10 @@
       "stanSceny": {
         "papierek": "niebieskozielony"
       },
-      "przyklad": "zanurzam papierek wskaźnikowy"
+      "przyklad": "zanurzam papierek wskaźnikowy",
+      "pokaz": [
+        "ph"
+      ]
     },
     {
       "id": "odpady",

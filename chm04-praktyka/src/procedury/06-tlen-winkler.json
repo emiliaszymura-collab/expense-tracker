@@ -503,7 +503,10 @@
       "dlaczego": "Temperatura jest potrzebna, żeby odczytać rozpuszczalność tlenu Xt z tabeli A.",
       "sprzet": "zlewka",
       "animacja": "siegnij",
-      "przyklad": "mierzę temperaturę wody termometrem"
+      "przyklad": "mierzę temperaturę wody termometrem",
+      "pokaz": [
+        "t"
+      ]
     },
     {
       "id": "elektroda1",
@@ -561,7 +564,10 @@
       "stanSceny": {
         "zlewka": "roztwor"
       },
-      "przyklad": "odmierzam 50 cm3 wody do zlewki i mierzę pH"
+      "przyklad": "odmierzam 50 cm3 wody do zlewki i mierzę pH",
+      "pokaz": [
+        "ph"
+      ]
     },
     {
       "id": "elektroda2",

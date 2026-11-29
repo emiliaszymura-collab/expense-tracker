@@ -1349,3 +1349,7 @@ button.sprawdz {
 }
 
 .wpis-czesc { border-left-color: var(--ok); background: var(--ok-tlo, transparent); }
+
+.wyswietlacz-pomiaru { max-width: min(560px, 92vw); padding: 10px; display: grid; gap: 6px; }
+.wyswietlacz-naglowek { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.wyswietlacz-naglowek button { padding: 2px 10px; }

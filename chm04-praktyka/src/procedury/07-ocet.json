@@ -359,7 +359,10 @@
       "stanSceny": {
         "biuretaPoziom": 0.3
       },
-      "przyklad": "miareczkuję potencjometrycznie porcjami i odczytuję pH po każdej porcji"
+      "przyklad": "miareczkuję potencjometrycznie porcjami i odczytuję pH po każdej porcji",
+      "pokaz": [
+        "vpk"
+      ]
     },
     {
       "id": "elektroda",

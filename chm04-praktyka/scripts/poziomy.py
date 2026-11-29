@@ -1087,3 +1087,25 @@ for plik in sorted(os.listdir(KAT)):
         d['karta']['rozwiazanie'] = R[d['id']]
         zapisz(plik, d)
 print('ok rozwiązania')
+
+# Odczyty pokazywane w laboratorium w chwili pomiaru (pH-metr, termometr, spektrofotometr…)
+POKAZ = {
+ '01-mydlo-naoh': {'papierek': ['ph']},
+ '03-wodoroweglan': {'ph': ['ph']},
+ '05-nacl-mohr': {'zobojetnij1': ['krople']},
+ '06-tlen-winkler': {'ph': ['ph'], 'temperatura': ['t']},
+ '07-ocet': {'potencjo': ['vpk']},
+ '08-fosfor': {'papierek': ['ph']},
+ '09-refraktometria': {'odczyt': ['t']},
+ '11-spektrofotometria': {'pomiar_wz': ['A1', 'A2', 'A3', 'A4', 'A5'], 'odczyt': ['Ax']},
+ '13-refraktometria-identyfikacja': {'odczyt': ['t']},
+ '16-spektrofotometria-kmno4': {'widmo': ['W1', 'W2', 'W3', 'W4', 'W5', 'W6'], 'pomiar_wz': ['A1', 'A2', 'A3', 'A4', 'A5'], 'odczyt': ['Ax']},
+ '17-spektrofotometria-bialko': {'pomiar_wz': ['A1', 'A2', 'A3', 'A4', 'A5'], 'odczyt': ['Ax']},
+}
+for plik in sorted(os.listdir(KAT)):
+    if not plik.endswith('.json'): continue
+    d = json.load(open(os.path.join(KAT, plik), encoding='utf-8'))
+    for k in d['kroki']:
+        if k['id'] in POKAZ.get(d['id'], {}): k['pokaz'] = POKAZ[d['id']][k['id']]
+    zapisz(plik, d)
+print('ok pokaz')

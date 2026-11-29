@@ -7,6 +7,8 @@ export type ElementBhp = 'fartuch' | 'rekawice' | 'okulary';
 
 export interface Krok {
   id: string;
+  /** Odczyty (id z karta.odczyty), które pokazują się w laboratorium podczas tego kroku – np. wskazanie pH-metru. */
+  pokaz?: string[];
   /** Krótki opis wyświetlany w dzienniku po poprawnym wykonaniu. */
   opis: string;
   /** Wszystkie grupy muszą zostać dopasowane (każda grupa = lista synonimów). */

@@ -227,7 +227,10 @@
       "stanSceny": {
         "papierek": "czerwony"
       },
-      "przyklad": "badam odczyn papierkiem wskaźnikowym"
+      "przyklad": "badam odczyn papierkiem wskaźnikowym",
+      "pokaz": [
+        "ph"
+      ]
     },
     {
       "id": "porcja",

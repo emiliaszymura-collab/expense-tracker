@@ -42,6 +42,8 @@ interface Props {
   phmetr?: boolean;
   /** Laborant patrzy w okular przyrządu (pokaż widok w okularze). */
   onOkular?: (aktywne: boolean) => void;
+  /** Id kroku, którego animacja właśnie się zaczęła. */
+  onKrok?: (krokId: string) => void;
 }
 
 const scal = (kroki: Krok[]): StanSceny => Object.assign({}, ...kroki.map((k) => k.stanSceny ?? {}));
@@ -180,7 +182,8 @@ function Etykieta({ id, tekst }: { id: string; tekst?: string }) {
   );
 }
 
-function Scena({ kroki, bhp, pokazEtykiety, pisanie, widok, masa, onZblizenie, napisy, przyrzad, phmetr, onOkular }: Omit<Props, 'kartkaOtwarta'>) {
+function Scena({ kroki, bhp, pokazEtykiety, pisanie, widok, masa, onZblizenie, napisy, przyrzad, phmetr, onOkular, onKrok }: Omit<Props, 'kartkaOtwarta'>) {
+  const krokRef = useRef('');
   const okularRef = useRef(false);
   const titrant = napisy?.titrant ?? ['HCl', '0,01 mol/dm³'];
   const wskaznik = napisy?.wskaznik ?? ['oranż', 'metylowy 0,1%'];
@@ -298,6 +301,10 @@ function Scena({ kroki, bhp, pokazEtykiety, pisanie, widok, masa, onZblizenie, n
         sL.prawa = P.set(px - 0.06 + Math.sin(t * 9) * 0.012 + Math.sin(t * 0.7) * 0.04, BLAT + 0.07, pz + 0.04);
         sL.lewa = L.set(px + 0.12, BLAT + 0.04, pz + 0.06);
       }
+    }
+    if (a.aktywna && a.krokId !== krokRef.current) {
+      krokRef.current = a.krokId;
+      onKrok?.(a.krokId);
     }
     const czyOkular = a.aktywna && typ === 'okular';
     if (czyOkular !== okularRef.current) {

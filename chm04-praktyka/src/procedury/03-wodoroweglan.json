@@ -145,7 +145,10 @@
       "dlaczego": "Kryterium: zanurzył elektrodę w roztworze; wynik zapisujesz w tabeli 1.",
       "sprzet": "zlewka",
       "animacja": "siegnij",
-      "przyklad": "zanurzam elektrodę i mierzę pH"
+      "przyklad": "zanurzam elektrodę i mierzę pH",
+      "pokaz": [
+        "ph"
+      ]
     },
     {
       "id": "elektroda2",

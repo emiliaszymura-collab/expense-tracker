@@ -84,7 +84,7 @@ function Krzywa({ vpk }: { vpk: number }) {
   );
 }
 
-function WidokOdczytu({ o, p }: { o: Odczyt; p: Pomiary }) {
+export function WidokOdczytu({ o, p }: { o: Odczyt; p: Pomiary }) {
   if (o.typ === 'info')
     return (
       <div className="odczyt odczyt-info">

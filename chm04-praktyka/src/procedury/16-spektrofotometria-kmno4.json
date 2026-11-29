@@ -118,7 +118,15 @@
       "stanSceny": {
         "spektro": true
       },
-      "przyklad": "mierzę widmo absorpcji wzorca w zakresie 485–585 nm"
+      "przyklad": "mierzę widmo absorpcji wzorca w zakresie 485–585 nm",
+      "pokaz": [
+        "W1",
+        "W2",
+        "W3",
+        "W4",
+        "W5",
+        "W6"
+      ]
     },
     {
       "id": "fala",
@@ -221,7 +229,14 @@
       "dlaczego": "Kolejność od najmniejszego stężenia ogranicza błąd przenoszenia.",
       "sprzet": "przyrzad",
       "animacja": "siegnij",
-      "przyklad": "mierzę absorbancję wzorców od najmniejszego stężenia"
+      "przyklad": "mierzę absorbancję wzorców od najmniejszego stężenia",
+      "pokaz": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
     },
     {
       "id": "odczyt",
@@ -247,7 +262,10 @@
       "dlaczego": "Absorbancję próbki porównujesz z krzywą wzorcową.",
       "sprzet": "przyrzad",
       "animacja": "siegnij",
-      "przyklad": "mierzę absorbancję próbki"
+      "przyklad": "mierzę absorbancję próbki",
+      "pokaz": [
+        "Ax"
+      ]
     },
     {
       "id": "odpady",

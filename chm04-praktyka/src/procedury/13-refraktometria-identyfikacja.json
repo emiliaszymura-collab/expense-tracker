@@ -212,7 +212,10 @@
       "dlaczego": "Współczynnik załamania zależy od temperatury.",
       "sprzet": "przyrzad",
       "animacja": "okular",
-      "przyklad": "odczytuję współczynnik załamania nD i temperaturę"
+      "przyklad": "odczytuję współczynnik załamania nD i temperaturę",
+      "pokaz": [
+        "t"
+      ]
     },
     {
       "id": "powtorz",
