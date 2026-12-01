@@ -15,7 +15,8 @@ import { Opcjonalnie } from './Opcjonalnie';
 import { Pomieszczenie } from './Pomieszczenie';
 import { Postac, nowePostacApi, nowySter } from './Postac';
 import { Butelka, Cylinder, Kolba, PojemnikOdpady, Statyw, Tryskawka, Waga, Zlew, Zlewka } from './Sprzet';
-import { BIURETA, BIURETA_GORA, BLAT, NAZWY_PRZYRZADOW, NAZWY_SPRZETU, POZYCJE, Z_LABORANTA, gladko } from './uklad';
+import { BIURETA, BIURETA_GORA, BLAT, NAZWY_PRZYRZADOW, NAZWY_SPRZETU, NAZWY_WYPOSAZENIA, POZYCJE, Z_LABORANTA, gladko } from './uklad';
+import { ButelkaTlenowa, KolbyMiarowe, Konduktometr, Mieszadlo, PlytaGrzewcza, Probowki, Termometr, ZestawDoSaczenia } from './Wyposazenie';
 import { ABBE, Kuwety, PhMetr, Polarymetr, RefraktometrAbbego, RurkaPolarymetryczna, Spektrofotometr } from './Przyrzady';
 
 type StanSceny = Record<string, string | number | boolean>;
@@ -44,6 +45,10 @@ interface Props {
   onOkular?: (aktywne: boolean) => void;
   /** Id kroku, którego animacja właśnie się zaczęła. */
   onKrok?: (krokId: string) => void;
+  /** Zadanie bez miareczkowania – na stanowisku nie ma statywu z biuretą. */
+  bezStatywu?: boolean;
+  wyposazenie?: string[];
+  plytaNaczynie?: 'zlewka' | 'kolba';
 }
 
 const scal = (kroki: Krok[]): StanSceny => Object.assign({}, ...kroki.map((k) => k.stanSceny ?? {}));
@@ -173,16 +178,17 @@ function KameraRezyser({ anim, widok, pisanie }: { anim: React.MutableRefObject<
   return null;
 }
 
-function Etykieta({ id, tekst }: { id: string; tekst?: string }) {
+function Etykieta({ id, tekst, gora = false }: { id: string; tekst?: string; gora?: boolean }) {
   const [x, , z] = POZYCJE[id];
   return (
-    <Html position={[x, BLAT - 0.12, z + 0.45]} center distanceFactor={2.3} zIndexRange={[10, 0]}>
+    <Html position={gora ? [x, BLAT + 0.36, z] : [x, BLAT - 0.12, z + 0.45]} center distanceFactor={2.3} zIndexRange={[10, 0]}>
       <span className="etykieta-3d">{tekst ?? NAZWY_SPRZETU[id]}</span>
     </Html>
   );
 }
 
-function Scena({ kroki, bhp, pokazEtykiety, pisanie, widok, masa, onZblizenie, napisy, przyrzad, phmetr, onOkular, onKrok }: Omit<Props, 'kartkaOtwarta'>) {
+function Scena({ kroki, bhp, pokazEtykiety, pisanie, widok, masa, onZblizenie, napisy, przyrzad, phmetr, onOkular, onKrok, wyposazenie = [], plytaNaczynie, bezStatywu = false }: Omit<Props, 'kartkaOtwarta'>) {
+  const ma = (w: string) => wyposazenie.includes(w);
   const krokRef = useRef('');
   const okularRef = useRef(false);
   const titrant = napisy?.titrant ?? ['HCl', '0,01 mol/dm³'];
@@ -512,6 +518,7 @@ function Scena({ kroki, bhp, pokazEtykiety, pisanie, widok, masa, onZblizenie, n
       kPoz.copy(cK);
       if (a.aktywna && typ === 'wazenie' && a.p > 0.06 && a.p < 0.9) kPoz.copy(KOLBA_WAGA);
       if (a.aktywna && typ === 'miareczkowanie') kPoz.copy(KOLBA_BIURETA);
+      if (a.aktywna && sprzet === 'plyta' && plytaNaczynie === 'kolba') kPoz.set(POZYCJE.plyta[0], BLAT + 0.064, POZYCJE.plyta[2] + 0.02);
       const kr = 1 - Math.exp(-dt * 7);
       const pos = kolba.current.position;
       pos.x += (kPoz.x - pos.x) * kr;
@@ -625,7 +632,7 @@ function Scena({ kroki, bhp, pokazEtykiety, pisanie, widok, masa, onZblizenie, n
           <PhMetr anim={anim} zanurzona={false} />
         </group>
       )}
-      {!przyrzad && (
+      {!przyrzad && !bezStatywu && (
       <group position={POZYCJE.statyw}>
         <Statyw
           zestaw={Boolean(stan.zestaw)}
@@ -640,8 +647,46 @@ function Scena({ kroki, bhp, pokazEtykiety, pisanie, widok, masa, onZblizenie, n
         <Tryskawka />
       </group>
       <group position={POZYCJE.zlewka}>
-        <Zlewka plyn={stan.zlewka as string | undefined} papierek={stan.papierek as string | undefined} />
+        {ma('mieszadlo') && <Mieszadlo anim={anim} />}
+        <group position={[0, ma('mieszadlo') ? 0.044 : 0, 0]}>
+          <Zlewka plyn={stan.zlewka as string | undefined} papierek={stan.papierek as string | undefined} />
+          {ma('termometr') && (
+            <group position={[0.02, 0.004, 0]}>
+              <Termometr />
+            </group>
+          )}
+        </group>
       </group>
+      {ma('plyta') && (
+        <group position={POZYCJE.plyta}>
+          <PlytaGrzewcza anim={anim} zlewkaPlyn={plytaNaczynie === 'zlewka' ? 'roztwor' : undefined} />
+        </group>
+      )}
+      {ma('butelka') && (
+        <group position={POZYCJE.butelka}>
+          <ButelkaTlenowa barwa={stan.butelka === 'brunatny' ? '#9c5a2c' : stan.butelka === 'zolty' ? '#efe2a0' : undefined} />
+        </group>
+      )}
+      {ma('miarowa') && (
+        <group position={POZYCJE.miarowa}>
+          <KolbyMiarowe />
+        </group>
+      )}
+      {ma('saczenie') && (
+        <group position={POZYCJE.saczenie}>
+          <ZestawDoSaczenia />
+        </group>
+      )}
+      {ma('probowki') && (
+        <group position={POZYCJE.probowki}>
+          <Probowki barwa={stan.probowki as string | undefined} />
+        </group>
+      )}
+      {ma('konduktometr') && (
+        <group position={POZYCJE.konduktometr}>
+          <Konduktometr />
+        </group>
+      )}
       {/* pudełko z papierkami wskaźnikowymi */}
       <group position={[1.2, BLAT + 0.012, 0.26]} rotation={[0, -0.3, 0]}>
         <mesh castShadow>
@@ -749,8 +794,9 @@ function Scena({ kroki, bhp, pokazEtykiety, pisanie, widok, masa, onZblizenie, n
           <span className="ocena-3d">✓ Zestaw oceniony</span>
         </Html>
       )}
-      {pokazEtykiety && Object.keys(NAZWY_SPRZETU).filter((id) => !(przyrzad && id === 'statyw')).map((id) => <Etykieta key={id} id={id} />)}
+      {pokazEtykiety && Object.keys(NAZWY_SPRZETU).filter((id) => !((przyrzad || bezStatywu) && id === 'statyw')).map((id) => <Etykieta key={id} id={id} />)}
       {pokazEtykiety && przyrzad && <Etykieta id="przyrzad" tekst={NAZWY_PRZYRZADOW[przyrzad]} />}
+      {pokazEtykiety && wyposazenie.filter((w) => NAZWY_WYPOSAZENIA[w]).map((w) => <Etykieta key={w} id={w} tekst={NAZWY_WYPOSAZENIA[w]} gora />)}
 
       <Opcjonalnie>
         <Postac ster={sterL} api={apiL} rola="laborant" fartuch={bhp.includes('fartuch')} rekawice={bhp.includes('rekawice')} okulary={bhp.includes('okulary')} />

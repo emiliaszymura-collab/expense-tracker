@@ -51,7 +51,7 @@
       "wymagaBhp": true,
       "podpowiedz": "Odmierz 0,2; 0,4; 0,6; 0,8 i 1,0 cm³ wzorca albuminy do probówek i uzupełnij wodą do 1,0 cm³.",
       "dlaczego": "Wzorce o znanej zawartości białka tworzą krzywą wzorcową.",
-      "sprzet": "kolba",
+      "sprzet": "probowki",
       "animacja": "pipetowanie",
       "przyklad": "odmierzam pipetą wzorzec albuminy do pięciu probówek"
     },
@@ -89,7 +89,7 @@
       "wymagaBhp": true,
       "podpowiedz": "Rozcieńcz surowicę 10 razy i odmierz 1,0 cm³ do probówki; ślepa próba – 1,0 cm³ wody.",
       "dlaczego": "Surowica jest zbyt stężona; ślepa próba zawiera wszystko oprócz białka.",
-      "sprzet": "kolba",
+      "sprzet": "probowki",
       "animacja": "pipetowanie",
       "przyklad": "rozcieńczam surowicę 10 razy i odmierzam 1 cm3 do probówki, przygotowuję ślepą próbę"
     },
@@ -108,7 +108,7 @@
       "wymagaBhp": true,
       "podpowiedz": "Dodaj do każdej probówki 4,0 cm³ odczynnika biuretowego, wymieszaj i odczekaj 30 minut.",
       "dlaczego": "Kompleks Cu²⁺ z wiązaniami peptydowymi tworzy się powoli – pomiar przed czasem zaniży wynik.",
-      "sprzet": "kolba",
+      "sprzet": "probowki",
       "animacja": "pipetowanie",
       "stanSceny": {
         "kolba": "fioletowy"
@@ -420,7 +420,10 @@
       "10 g/dm³"
     ],
     "kartaPo": "odczyt",
-    "przyrzad": "spektrofotometr"
+    "przyrzad": "spektrofotometr",
+    "wyposazenie": [
+      "probowki"
+    ]
   },
   "karta": {
     "tytul": "Karta wyników – białko (metoda biuretowa)",

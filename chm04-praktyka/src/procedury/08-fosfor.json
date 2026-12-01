@@ -184,7 +184,7 @@
       ],
       "podpowiedz": "Przenieś zawartość do kolby miarowej 250 cm³, uzupełnij wodą do kreski i wymieszaj.",
       "dlaczego": "Dwa kryteria: przeniósł do kolby miarowej; uzupełnił do kreski i wymieszał.",
-      "sprzet": "stol",
+      "sprzet": "miarowa",
       "animacja": "przelewanie",
       "przyklad": "przenoszę do kolby miarowej 250 cm3 i uzupełniam do kreski"
     },
@@ -203,7 +203,7 @@
       ],
       "podpowiedz": "Po opadnięciu osadu przesącz roztwór do suchej zlewki.",
       "dlaczego": "Kryterium: przesączył roztwór do zlewki.",
-      "sprzet": "zlewka",
+      "sprzet": "saczenie",
       "animacja": "przelewanie",
       "przyklad": "przesączam roztwór do suchej zlewki"
     },
@@ -864,7 +864,11 @@
     ],
     "masaWagi": "m",
     "odczytBiureta": "v1",
-    "kartaPo": "odczyt"
+    "kartaPo": "odczyt",
+    "wyposazenie": [
+      "saczenie",
+      "miarowa"
+    ]
   },
   "karta": {
     "tytul": "Karta wyników – fosfor w nawozie",

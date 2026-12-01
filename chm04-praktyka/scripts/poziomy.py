@@ -1427,3 +1427,38 @@ for plik in sorted(os.listdir(KAT)):
         if k['id'] in POKAZ.get(d['id'], {}): k['pokaz'] = POKAZ[d['id']][k['id']]
     zapisz(plik, d)
 print('ok pokaz')
+
+# Wyposażenie stanowiska jak w realu i kroki wykonywane przy nim (laborant podchodzi do właściwego sprzętu).
+WYP = {
+ '03-wodoroweglan': (['miarowa', 'probowki'], {'miarowa': 'miarowa', 'probowka': 'probowki'}, None),
+ '04-tlenek-cynku': (['plyta', 'saczenie', 'miarowa'], {'ogrzej': 'plyta', 'sacz': 'saczenie', 'przemyj': 'saczenie', 'kreska': 'miarowa'}, 'zlewka'),
+ '05-nacl-mohr': (['saczenie', 'miarowa'], {'saczenie_zestaw': 'saczenie', 'przesacz': 'saczenie', 'rozmontuj_sacz': 'saczenie', 'pipeta25': 'miarowa', 'kreska': 'miarowa'}, None),
+ '06-tlen-winkler': (['butelka', 'termometr'], {'utrwal': 'butelka', 'zamknij1': 'butelka', 'kwas': 'butelka', 'temperatura': 'termometr'}, None),
+ '07-ocet': (['miarowa', 'mieszadlo'], {'rozciencz': 'miarowa'}, None),
+ '08-fosfor': (['saczenie', 'miarowa'], {'sacz': 'saczenie', 'miarowa': 'miarowa'}, None),
+ '10-polarymetria': (['miarowa'], {'rozciencz': 'miarowa'}, None),
+ '11-spektrofotometria': (['miarowa'], {'wzorce': 'miarowa', 'probka': 'miarowa', 'kreska': 'miarowa'}, None),
+ '12-refraktometria-bialko': (['miarowa'], {'wzorce': 'miarowa'}, None),
+ '15-polarymetria-identyfikacja': (['miarowa'], {}, None),
+ '16-spektrofotometria-kmno4': (['miarowa'], {'wzorce': 'miarowa', 'probka': 'miarowa'}, None),
+ '17-spektrofotometria-bialko': (['probowki'], {'wzorce': 'probowki', 'probka': 'probowki', 'biuret': 'probowki'}, None),
+ '22-woda-ph-przewodnosc': (['konduktometr', 'termometr'], {'przewodnosc': 'konduktometr'}, None),
+ '24-woda-utlenialnosc': (['plyta'], {'gotuj': 'plyta'}, 'kolba'),
+}
+for plik in sorted(os.listdir(KAT)):
+    if not plik.endswith('.json'): continue
+    d = json.load(open(os.path.join(KAT, plik), encoding='utf-8'))
+    if d['id'] not in WYP: continue
+    lista, kroki, naczynie = WYP[d['id']]
+    d.setdefault('scena', {})['wyposazenie'] = lista
+    if naczynie: d['scena']['plytaNaczynie'] = naczynie
+    ids = {k['id'] for k in d['kroki']}
+    for kid in kroki: assert kid in ids, (d['id'], kid)
+    for k in d['kroki']:
+        if k['id'] in kroki: k['sprzet'] = kroki[k['id']]
+        # próbka Winklera jest w butelce tlenowej, nie w kolbie
+        if k.get('sprzet') == 'butelka':
+            if 'kolba' in (k.get('stanSceny') or {}): k['stanSceny'] = {'butelka': k['stanSceny'].pop('kolba'), **k['stanSceny']}
+            if k.get('animacja') == 'mieszanie': k['animacja'] = 'siegnij'
+    zapisz(plik, d)
+print('ok wyposażenie')

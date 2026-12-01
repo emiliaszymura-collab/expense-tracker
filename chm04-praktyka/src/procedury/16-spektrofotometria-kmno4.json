@@ -53,7 +53,7 @@
       "wymagaBhp": true,
       "podpowiedz": "Odmierz 2, 4, 6, 8 i 10 cm³ roztworu podstawowego KMnO₄ do kolb miarowych 50 cm³ i uzupełnij wodą.",
       "dlaczego": "Wzorce o znanych stężeniach tworzą krzywą wzorcową.",
-      "sprzet": "kolba",
+      "sprzet": "miarowa",
       "animacja": "pipetowanie",
       "stanSceny": {
         "kolba": "fioletowy"
@@ -91,7 +91,7 @@
       "wymagaBhp": true,
       "podpowiedz": "Odmierz 20 cm³ badanego roztworu do kolby miarowej 50 cm³ i uzupełnij wodą.",
       "dlaczego": "Rozcieńczenie 2,5 raza musisz uwzględnić w obliczeniach.",
-      "sprzet": "kolba",
+      "sprzet": "miarowa",
       "animacja": "pipetowanie",
       "przyklad": "odmierzam pipetą 20 cm3 badanego roztworu do kolby miarowej"
     },
@@ -433,7 +433,10 @@
       "destylowana"
     ],
     "kartaPo": "odczyt",
-    "przyrzad": "spektrofotometr"
+    "przyrzad": "spektrofotometr",
+    "wyposazenie": [
+      "miarowa"
+    ]
   },
   "karta": {
     "tytul": "Karta wyników – KMnO₄",

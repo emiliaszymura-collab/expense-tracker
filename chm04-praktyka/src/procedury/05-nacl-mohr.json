@@ -40,7 +40,7 @@
       "wymaga": [],
       "podpowiedz": "Zmontuj zestaw do sączenia z sączkiem karbowanym.",
       "dlaczego": "Rezultat 1: sączek nie wystaje poza lejek, lejek w pierścieniu, pod nim zlewka, nóżka dotyka ścianki.",
-      "sprzet": "zlewka",
+      "sprzet": "saczenie",
       "animacja": "siegnij",
       "przyklad": "montuję zestaw do sączenia z sączkiem karbowanym"
     },
@@ -261,7 +261,7 @@
       ],
       "podpowiedz": "Przesącz zalewę znad papryki.",
       "dlaczego": "Kryterium przebiegu: przygotowując próbkę, przesączył zalewę.",
-      "sprzet": "zlewka",
+      "sprzet": "saczenie",
       "animacja": "przelewanie",
       "stanSceny": {
         "zlewka": "roztwor"
@@ -300,7 +300,7 @@
       "wymagaBhp": true,
       "podpowiedz": "Odmierz pipetą 25 cm³ przesączu do kolby miarowej 100 cm³.",
       "dlaczego": "Kryterium: pobrał pipetą jednomiarową zalewę i przeniósł ilościowo do kolby miarowej.",
-      "sprzet": "stol",
+      "sprzet": "miarowa",
       "animacja": "pipetowanie",
       "przyklad": "pipetuję 25 cm3 przesączu do kolby miarowej"
     },
@@ -325,7 +325,7 @@
       ],
       "podpowiedz": "Dopełnij kolbę wodą do kreski, opisz ją i delikatnie wymieszaj.",
       "dlaczego": "Kryterium: dopełnił kolbę do kreski, zamknął korkiem i wymieszał. Delikatnie – roztwór się pieni.",
-      "sprzet": "stol",
+      "sprzet": "miarowa",
       "animacja": "przelewanie",
       "przyklad": "dopełniam kolbę miarową wodą do kreski i delikatnie mieszam"
     },
@@ -638,7 +638,7 @@
       ],
       "podpowiedz": "Rozmontuj zestaw do sączenia.",
       "dlaczego": "Kryterium porządkowania: zestaw do sączenia jest rozmontowany.",
-      "sprzet": "zlewka",
+      "sprzet": "saczenie",
       "animacja": "siegnij",
       "stanSceny": {
         "zlewka": "pusta"
@@ -804,7 +804,11 @@
       "10%"
     ],
     "odczytBiureta": "v1",
-    "kartaPo": "odczyt"
+    "kartaPo": "odczyt",
+    "wyposazenie": [
+      "saczenie",
+      "miarowa"
+    ]
   },
   "karta": {
     "tytul": "Karta wyników – sól w marynacie",

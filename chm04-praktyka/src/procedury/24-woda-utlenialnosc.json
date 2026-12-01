@@ -128,7 +128,7 @@
       "wymagaBhp": true,
       "podpowiedz": "Ogrzej do wrzenia i gotuj dokładnie 10 minut.",
       "dlaczego": "Czas gotowania jest częścią metody – inny czas da inny wynik.",
-      "sprzet": "kolba",
+      "sprzet": "plyta",
       "animacja": "mieszanie",
       "przyklad": "ogrzewam do wrzenia i gotuję 10 minut"
     },
@@ -634,7 +634,11 @@
       "szczawiowy"
     ],
     "odczytBiureta": "v1",
-    "kartaPo": "odczyt"
+    "kartaPo": "odczyt",
+    "wyposazenie": [
+      "plyta"
+    ],
+    "plytaNaczynie": "kolba"
   },
   "karta": {
     "tytul": "Karta wyników – utlenialność wody",

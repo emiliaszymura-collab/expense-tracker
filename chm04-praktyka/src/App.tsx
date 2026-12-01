@@ -267,6 +267,9 @@ function Gra({ poziom, tryb, onWyjdz }: { poziom: Poziom; tryb: Tryb; onWyjdz: (
             }}
             przyrzad={poziom.scena?.przyrzad}
             phmetr={poziom.scena?.phmetr}
+            wyposazenie={poziom.scena?.wyposazenie}
+            bezStatywu={!poziom.kroki.some((k) => k.sprzet === 'statyw')}
+            plytaNaczynie={poziom.scena?.plytaNaczynie}
           />
           <PanelProtokolu poziom={poziom} otwarty={protokolOtwarty} onPrzelacz={setProtokolOtwarty} />
           {lupa && (

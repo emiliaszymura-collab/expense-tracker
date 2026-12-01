@@ -49,7 +49,7 @@
       "wymagaBhp": true,
       "podpowiedz": "Pobierz pipetą 10 cm³ octu do kolby miarowej 100 cm³ i rozcieńcz wodą do kreski.",
       "dlaczego": "Kryterium wykazu sprzętu: kolba miarowa 100 cm³ i pipeta jednomiarowa 10 cm³.",
-      "sprzet": "stol",
+      "sprzet": "miarowa",
       "animacja": "pipetowanie",
       "przyklad": "pipetuję 10 cm3 octu do kolby miarowej i rozcieńczam do kreski"
     },
@@ -837,7 +837,11 @@
     ],
     "odczytBiureta": "v1",
     "kartaPo": "potencjo",
-    "phmetr": true
+    "phmetr": true,
+    "wyposazenie": [
+      "miarowa",
+      "mieszadlo"
+    ]
   },
   "karta": {
     "tytul": "Karta wyników – kwas octowy w occie",

@@ -30,6 +30,7 @@ describe.each(poziomy.map((p) => [p.id, p] as const))('poziom %s', (_, poziom) =
       // statyw z biuretą albo przyrząd – na stanowisku stoi jedno z nich
       if (poziom.scena?.przyrzad) stanowiska.push('przyrzad', 'rurka');
       else stanowiska.push('statyw');
+      stanowiska.push(...(poziom.scena?.wyposazenie ?? []));
       expect(stanowiska, `${k.id}: stanowisko ${k.sprzet} nie istnieje na tym poziomie`).toContain(k.sprzet);
       expect(Object.keys(CZAS), `${k.id}: nieznana animacja ${k.animacja}`).toContain(k.animacja ?? 'siegnij');
     }

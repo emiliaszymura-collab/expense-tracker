@@ -471,7 +471,10 @@
     "kartaPo": "odczyt",
     "przyrzad": "polarymetr",
     "okular": "a1",
-    "masaWagi": "m"
+    "masaWagi": "m",
+    "wyposazenie": [
+      "miarowa"
+    ]
   },
   "karta": {
     "tytul": "Karta wyników – identyfikacja cukru",

@@ -42,10 +42,10 @@
       "wymagaBhp": true,
       "podpowiedz": "Dodaj pod powierzchnię wody 2 cm³ MnSO₄ i 4 cm³ zasadowego roztworu KI.",
       "dlaczego": "Tlen utlenia mangan(II) w środowisku zasadowym – tak „utrwala się” tlen w próbce.",
-      "sprzet": "kolba",
+      "sprzet": "butelka",
       "animacja": "pipetowanie",
       "stanSceny": {
-        "kolba": "bezbarwny"
+        "butelka": "bezbarwny"
       },
       "przyklad": "dodaję pod powierzchnię wody MnSO4 i zasadowy jodek potasu"
     },
@@ -71,10 +71,10 @@
       ],
       "podpowiedz": "Zamknij butelkę korkiem bez pęcherzyka powietrza, wymieszaj i odstaw w ciemne miejsce na ok. 10 minut.",
       "dlaczego": "Pęcherzyk powietrza dostarczyłby dodatkowy tlen i zawyżył wynik.",
-      "sprzet": "kolba",
-      "animacja": "mieszanie",
+      "sprzet": "butelka",
+      "animacja": "siegnij",
       "stanSceny": {
-        "kolba": "brunatny"
+        "butelka": "brunatny"
       },
       "przyklad": "zamykam butelkę korkiem, mieszam i odstawiam w ciemne miejsce"
     },
@@ -94,10 +94,10 @@
       "wymagaBhp": true,
       "podpowiedz": "Wprowadź pod powierzchnię 2 cm³ stężonego H₂SO₄, zamknij, wymieszaj do rozpuszczenia osadu i odstaw na 5 minut.",
       "dlaczego": "W środowisku kwasowym wydziela się jod w ilości równoważnej tlenowi.",
-      "sprzet": "kolba",
+      "sprzet": "butelka",
       "animacja": "pipetowanie",
       "stanSceny": {
-        "kolba": "zolty"
+        "butelka": "zolty"
       },
       "przyklad": "dodaję pod powierzchnię 2 cm3 kwasu siarkowego, zamykam i mieszam"
     },
@@ -501,7 +501,7 @@
       "wymaga": [],
       "podpowiedz": "Zmierz temperaturę badanej wody termometrem.",
       "dlaczego": "Temperatura jest potrzebna, żeby odczytać rozpuszczalność tlenu Xt z tabeli A.",
-      "sprzet": "zlewka",
+      "sprzet": "termometr",
       "animacja": "siegnij",
       "przyklad": "mierzę temperaturę wody termometrem",
       "pokaz": [
@@ -798,7 +798,11 @@
     ],
     "odczytBiureta": "v1",
     "kartaPo": "odczyt",
-    "phmetr": true
+    "phmetr": true,
+    "wyposazenie": [
+      "butelka",
+      "termometr"
+    ]
   },
   "karta": {
     "tytul": "Karta wyników – tlen rozpuszczony",

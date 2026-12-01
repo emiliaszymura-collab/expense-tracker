@@ -199,7 +199,7 @@
       ],
       "podpowiedz": "Przenieś resztę roztworu do kolby miarowej 100 cm³, uzupełnij wodą do kreski, zamknij i wymieszaj.",
       "dlaczego": "Kryterium: sporządził roztwór w kolbie miarowej.",
-      "sprzet": "stol",
+      "sprzet": "miarowa",
       "animacja": "przelewanie",
       "przyklad": "przenoszę roztwór do kolby miarowej i uzupełniam do kreski"
     },
@@ -217,7 +217,7 @@
       "wymagaBhp": true,
       "podpowiedz": "Odmierz 5 cm³ roztworu do probówki i dodaj 2–3 krople fenoloftaleiny.",
       "dlaczego": "Różowe zabarwienie potwierdza odczyn zasadowy – to badanie tożsamości.",
-      "sprzet": "stol",
+      "sprzet": "probowki",
       "animacja": "pipetowanie",
       "przyklad": "do probówki odmierzam 5 cm3 roztworu i dodaję fenoloftaleinę"
     },
@@ -870,7 +870,11 @@
     "masaWagi": "m1",
     "odczytBiureta": "v1",
     "kartaPo": "odczyt",
-    "phmetr": true
+    "phmetr": true,
+    "wyposazenie": [
+      "miarowa",
+      "probowki"
+    ]
   },
   "karta": {
     "tytul": "Karta wyników – wodorowęglan sodu",

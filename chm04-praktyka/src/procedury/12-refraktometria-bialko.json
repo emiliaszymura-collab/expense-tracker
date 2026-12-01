@@ -131,7 +131,7 @@
       "wymagaBhp": true,
       "podpowiedz": "Odmierz pipetą 5, 10, 15 i 20 cm³ roztworu podstawowego albuminy do kolb miarowych 25 cm³ i uzupełnij wodą do kreski.",
       "dlaczego": "Wzorce o znanym stężeniu tworzą krzywą wzorcową nD = f(c).",
-      "sprzet": "kolba",
+      "sprzet": "miarowa",
       "animacja": "pipetowanie",
       "stanSceny": {
         "kolba": "roztwor"
@@ -504,7 +504,10 @@
     ],
     "kartaPo": "odczyt",
     "przyrzad": "refraktometr",
-    "okular": "x1"
+    "okular": "x1",
+    "wyposazenie": [
+      "miarowa"
+    ]
   },
   "karta": {
     "tytul": "Karta wyników – białko (refraktometria)",

@@ -197,7 +197,7 @@
       ],
       "podpowiedz": "Ogrzewaj mieszaninę na płycie grzewczej, ciągle mieszając bagietką.",
       "dlaczego": "Kryterium: ogrzewał mieszaninę, ciągle mieszając, do roztworzenia tlenku cynku.",
-      "sprzet": "zlewka",
+      "sprzet": "plyta",
       "animacja": "siegnij",
       "przyklad": "ogrzewam mieszaninę na płycie grzewczej ciągle mieszając"
     },
@@ -223,7 +223,7 @@
       ],
       "podpowiedz": "Przesącz roztwór do kolby miarowej, wlewając po bagietce na sączek.",
       "dlaczego": "Kryteria: sączył po bagietce; nóżka lejka dotykała ścianki; przesącz w kolbie miarowej 100 cm³.",
-      "sprzet": "stol",
+      "sprzet": "saczenie",
       "animacja": "przelewanie",
       "przyklad": "sączę roztwór po bagietce do kolby miarowej"
     },
@@ -250,7 +250,7 @@
       "wymagaBhp": true,
       "podpowiedz": "Przemyj zlewkę dwa razy po 3 cm³ HCl i trzy razy po 5 cm³ wody, sącząc do tej samej kolby.",
       "dlaczego": "Przeniesienie ilościowe – bez przemycia część cynku zostałaby w zlewce.",
-      "sprzet": "zlewka",
+      "sprzet": "saczenie",
       "animacja": "przelewanie",
       "przyklad": "przemywam pozostałość w zlewce kwasem i wodą przez ten sam sączek"
     },
@@ -274,7 +274,7 @@
       ],
       "podpowiedz": "Uzupełnij kolbę miarową wodą do kreski (menisk dolny), zamknij korkiem i wymieszaj.",
       "dlaczego": "Rezultat 2: kolba wypełniona do kreski, zamknięta, roztwór klarowny.",
-      "sprzet": "stol",
+      "sprzet": "miarowa",
       "animacja": "przelewanie",
       "stanSceny": {
         "zlewka": "pusta"
@@ -984,7 +984,13 @@
     ],
     "masaWagi": "m",
     "odczytBiureta": "v1",
-    "kartaPo": "odczyt"
+    "kartaPo": "odczyt",
+    "wyposazenie": [
+      "plyta",
+      "saczenie",
+      "miarowa"
+    ],
+    "plytaNaczynie": "zlewka"
   },
   "karta": {
     "tytul": "Karta wyników – tlenek cynku",

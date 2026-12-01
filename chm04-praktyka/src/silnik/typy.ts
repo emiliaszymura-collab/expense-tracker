@@ -74,6 +74,10 @@ export interface Poziom {
     przyrzad?: 'refraktometr' | 'polarymetr' | 'spektrofotometr';
     /** pH-metr z elektrodą przy zlewce. */
     phmetr?: boolean;
+    /** Dodatkowy sprzęt na stanowisku: plyta, miarowa, saczenie, probowki, termometr, konduktometr, mieszadlo, butelka. */
+    wyposazenie?: string[];
+    /** Co stoi na płycie grzewczej podczas ogrzewania. */
+    plytaNaczynie?: 'zlewka' | 'kolba';
     /** Id pomiaru pokazywanego w okularze podczas odczytu z przyrządu. */
     okular?: string;
   };

@@ -19,6 +19,14 @@ export const POZYCJE: Record<string, [number, number, number]> = {
   przyrzad: [0.3, BLAT, -0.1],
   /** Rurka polarymetryczna / kuwety obok przyrządu. */
   rurka: [-0.05, BLAT, 0.05],
+  /** Wyposażenie zależne od zadania (tylna część blatu, bliżej laboranta). */
+  plyta: [-0.72, BLAT, -0.14],
+  butelka: [-0.72, BLAT, -0.14],
+  miarowa: [-0.2, BLAT, -0.17],
+  saczenie: [1.25, BLAT, -0.1],
+  probowki: [0.62, BLAT, -0.16],
+  konduktometr: [1.3, BLAT, -0.12],
+  termometr: [0.95, BLAT, 0.06],
 };
 
 export const NAZWY_SPRZETU: Record<string, string> = {
@@ -28,6 +36,15 @@ export const NAZWY_SPRZETU: Record<string, string> = {
   statyw: 'biureta',
   zlewka: 'zlewka',
   odpady: 'odpady ciekłe',
+};
+
+export const NAZWY_WYPOSAZENIA: Record<string, string> = {
+  plyta: 'płyta grzewcza',
+  butelka: 'butelka tlenowa',
+  miarowa: 'kolby miarowe',
+  saczenie: 'zestaw do sączenia',
+  probowki: 'probówki',
+  konduktometr: 'konduktometr',
 };
 
 export const NAZWY_PRZYRZADOW: Record<string, string> = {

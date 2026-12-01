@@ -45,7 +45,7 @@
       "wymagaBhp": true,
       "podpowiedz": "Pobierz pipetą 25 cm³ syropu do kolby miarowej 100 cm³ i uzupełnij wodą do kreski.",
       "dlaczego": "Syrop jest zbyt stężony i lepki – mierzy się rozcieńczenie 1 : 4.",
-      "sprzet": "kolba",
+      "sprzet": "miarowa",
       "animacja": "pipetowanie",
       "stanSceny": {
         "kolba": "slomkowy"
@@ -432,7 +432,10 @@
     ],
     "kartaPo": "odczyt",
     "przyrzad": "polarymetr",
-    "okular": "a1"
+    "okular": "a1",
+    "wyposazenie": [
+      "miarowa"
+    ]
   },
   "karta": {
     "tytul": "Karta wyników – polarymetria",

@@ -168,7 +168,7 @@
       ],
       "podpowiedz": "Opłucz elektrodę konduktometryczną, zanurz w próbce i odczytaj przewodność i temperaturę.",
       "dlaczego": "Przewodność mówi o ilości rozpuszczonych soli w wodzie.",
-      "sprzet": "zlewka",
+      "sprzet": "konduktometr",
       "animacja": "siegnij",
       "przyklad": "mierzę przewodność konduktometrem",
       "pokaz": [
@@ -371,7 +371,11 @@
       "pH 4,00"
     ],
     "kartaPo": "przewodnosc",
-    "phmetr": true
+    "phmetr": true,
+    "wyposazenie": [
+      "konduktometr",
+      "termometr"
+    ]
   },
   "karta": {
     "tytul": "Karta wyników – pH i przewodność",

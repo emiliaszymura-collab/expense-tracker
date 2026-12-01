@@ -59,7 +59,7 @@
       "wymagaBhp": true,
       "podpowiedz": "Odmierz pipetą 1, 2, 3, 4 i 5 cm³ roztworu podstawowego żelaza do kolejnych kolb miarowych 50 cm³.",
       "dlaczego": "Wzorce o znanych stężeniach tworzą krzywą wzorcową.",
-      "sprzet": "kolba",
+      "sprzet": "miarowa",
       "animacja": "pipetowanie",
       "przyklad": "odmierzam pipetą roztwór podstawowy żelaza do pięciu kolb miarowych"
     },
@@ -101,7 +101,7 @@
       "wymagaBhp": true,
       "podpowiedz": "Odmierz 25 cm³ badanej próbki do szóstej kolby; siódmą zostaw jako ślepą próbę.",
       "dlaczego": "Ślepa próba zawiera wszystkie odczynniki oprócz żelaza – na niej zeruje się przyrząd.",
-      "sprzet": "kolba",
+      "sprzet": "miarowa",
       "animacja": "pipetowanie",
       "przyklad": "odmierzam pipetą 25 cm3 badanej próbki do szóstej kolby"
     },
@@ -149,7 +149,7 @@
       ],
       "podpowiedz": "Uzupełnij kolby wodą destylowaną do kreski i wymieszaj.",
       "dlaczego": "Objętość musi być dokładnie 50 cm³, bo od niej zależy stężenie wzorców.",
-      "sprzet": "kolba",
+      "sprzet": "miarowa",
       "animacja": "przelewanie",
       "przyklad": "uzupełniam kolby wodą do kreski i mieszam"
     },
@@ -456,7 +456,10 @@
       "10%"
     ],
     "kartaPo": "odczyt",
-    "przyrzad": "spektrofotometr"
+    "przyrzad": "spektrofotometr",
+    "wyposazenie": [
+      "miarowa"
+    ]
   },
   "karta": {
     "tytul": "Karta wyników – spektrofotometria",
