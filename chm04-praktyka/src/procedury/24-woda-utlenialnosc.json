@@ -1,0 +1,778 @@
+{
+  "id": "24-woda-utlenialnosc",
+  "grupa": "Badanie wody (środowiskowe)",
+  "tytul": "Utlenialność wody",
+  "zrodlo": "Poziom przewidywany – badanie wody",
+  "metoda": "Manganometria – utlenialność (metoda Kubla), KMnO₄ 0,002 mol/dm³",
+  "czasMinut": 180,
+  "protokol": [
+    {
+      "tytul": "Zadanie egzaminacyjne",
+      "tresc": "Korzystając z zamieszczonej procedury, oznacz utlenialność (indeks nadmanganianowy) badanej wody metodą Kubla. Wykonaj oznaczenie i próbę ślepą.\nOceń, czy woda spełnia wymaganie dla wody do spożycia: utlenialność do 5 mg O₂/dm³.\nWyniki, obliczenia i ocenę zapisz w karcie wyników.\nPamiętaj o zasadach bhp – stężony kwas siarkowy, gorące roztwory (rękawice, okulary). Po pracy uporządkuj stanowisko.\nCzas na wykonanie zadania: 180 minut."
+    },
+    {
+      "tytul": "Procedura",
+      "tresc": "1. Do kolby stożkowej odmierzyć pipetą 100 cm³ badanej wody, dodać 5 cm³ H₂SO₄ (1 : 3) i 20 cm³ KMnO₄ 0,002 mol/dm³.\n2. Ogrzać do wrzenia i gotować dokładnie 10 minut.\n3. Do gorącego roztworu dodać 20 cm³ kwasu szczawiowego 0,005 mol/dm³ – roztwór się odbarwi.\n4. Gorący roztwór miareczkować KMnO₄ 0,002 mol/dm³ do słabo różowego zabarwienia (V₁).\n5. Próba ślepa: to samo z 100 cm³ wody destylowanej (V₀).\nObliczenia\nUtlenialność [mg O₂/dm³] = (V₁ − V₀) · 0,08 · 1000 / 100\n(1 cm³ KMnO₄ 0,002 mol/dm³ odpowiada 0,08 mg O₂.) Wynik z dokładnością do 0,1."
+    },
+    {
+      "tytul": "Skąd ten poziom",
+      "tresc": "Zadanie przewidywane: podstawa programowa 2019 (CHM.04.4, efekty 8–9) wymaga analiz fizykochemicznych wody i oceny jej jakości według norm, a stanowisko CKE ma pH-metr i konduktometr. Wartości norm: rozporządzenie Ministra Zdrowia w sprawie jakości wody przeznaczonej do spożycia przez ludzi. Procedura jest typowa, a nie przepisana z arkusza."
+    }
+  ],
+  "kroki": [
+    {
+      "id": "pipeta",
+      "opis": "Do kolby stożkowej odmierzono pipetą 100 cm³ badanej wody.",
+      "wymagane": [
+        [
+          "pobier",
+          "pobrać",
+          "odpipet",
+          "pipetuj",
+          "pipet",
+          "odmierz",
+          "przenoś",
+          "przenieś",
+          "przenos"
+        ],
+        [
+          "100",
+          "wod",
+          "próbk"
+        ]
+      ],
+      "wykluczajace": [
+        "kwas",
+        "kmno4",
+        "ślep",
+        "destylowan",
+        "szczaw"
+      ],
+      "wymaga": [],
+      "wymagaBhp": true,
+      "podpowiedz": "Odmierz pipetą 100 cm³ badanej wody do kolby stożkowej 250 cm³.",
+      "dlaczego": "Objętość próbki jest w mianowniku wzoru – musi być odmierzona pipetą jednomiarową.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "stanSceny": {
+        "kolba": "bezbarwny"
+      },
+      "przyklad": "odmierzam pipetą 100 cm3 badanej wody do kolby stożkowej"
+    },
+    {
+      "id": "kwas",
+      "opis": "Dodano 5 cm³ H₂SO₄ (1 : 3).",
+      "wymagane": [
+        [
+          "h2so4",
+          "siarkow",
+          "kwas"
+        ]
+      ],
+      "wykluczajace": [
+        "szczaw"
+      ],
+      "wymaga": [
+        "pipeta"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Dodaj 5 cm³ kwasu siarkowego (1 : 3).",
+      "dlaczego": "KMnO₄ utlenia w środowisku kwasowym – redukuje się do Mn²⁺.",
+      "sprzet": "kolba",
+      "animacja": "przelewanie",
+      "przyklad": "dodaję 5 cm3 kwasu siarkowego"
+    },
+    {
+      "id": "kmno4",
+      "opis": "Dodano 20 cm³ KMnO₄ 0,002 mol/dm³ – roztwór różowy.",
+      "wymagane": [
+        [
+          "kmno4",
+          "nadmangan",
+          "manganian"
+        ]
+      ],
+      "wykluczajace": [
+        "miareczk"
+      ],
+      "wymaga": [
+        "kwas"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Dodaj pipetą 20 cm³ KMnO₄ 0,002 mol/dm³.",
+      "dlaczego": "Nadmiar KMnO₄ utlenia związki organiczne w wodzie.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "stanSceny": {
+        "kolba": "rozowy"
+      },
+      "przyklad": "dodaję 20 cm3 nadmanganianu potasu"
+    },
+    {
+      "id": "gotuj",
+      "opis": "Roztwór ogrzano do wrzenia i gotowano dokładnie 10 minut.",
+      "wymagane": [
+        [
+          "ogrzew",
+          "ogrzej",
+          "gotuj",
+          "gotow",
+          "wrzen",
+          "podgrzew",
+          "podgrzej"
+        ]
+      ],
+      "wymaga": [
+        "kmno4"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Ogrzej do wrzenia i gotuj dokładnie 10 minut.",
+      "dlaczego": "Czas gotowania jest częścią metody – inny czas da inny wynik.",
+      "sprzet": "kolba",
+      "animacja": "mieszanie",
+      "przyklad": "ogrzewam do wrzenia i gotuję 10 minut"
+    },
+    {
+      "id": "szczaw",
+      "opis": "Do gorącego roztworu dodano 20 cm³ kwasu szczawiowego – roztwór odbarwił się.",
+      "wymagane": [
+        [
+          "szczaw",
+          "c2h2o4",
+          "h2c2o4"
+        ]
+      ],
+      "wymaga": [
+        "gotuj"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Do gorącego roztworu dodaj 20 cm³ kwasu szczawiowego 0,005 mol/dm³.",
+      "dlaczego": "Kwas szczawiowy redukuje pozostały KMnO₄; jego nadmiar odmiareczkowuje się KMnO₄.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "stanSceny": {
+        "kolba": "bezbarwny"
+      },
+      "przyklad": "dodaję 20 cm3 kwasu szczawiowego"
+    },
+    {
+      "id": "montaz",
+      "opis": "Zestaw do miareczkowania zmontowany: statyw, łapa, biureta.",
+      "wymagane": [
+        [
+          "zmont",
+          "montuj",
+          "montaż",
+          "złóż",
+          "składa",
+          "przygotow",
+          "zamocow",
+          "mocuj",
+          "ustaw",
+          "zakład",
+          "wkład",
+          "umieszcz",
+          "przykręc",
+          "zestawi",
+          "zestawiam",
+          "zestawienie"
+        ],
+        [
+          "zestaw",
+          "biuret",
+          "statyw",
+          "łap",
+          "sprzęt",
+          "sprzet",
+          "aparatur"
+        ]
+      ],
+      "wykluczajace": [
+        "rozmont",
+        "demont",
+        "zero",
+        "zera",
+        "menisk",
+        "pęcherz"
+      ],
+      "wymaga": [],
+      "podpowiedz": "Zmontuj zestaw do miareczkowania (statyw, łapa, biureta).",
+      "dlaczego": "Zmontowany zestaw jest osobnym rezultatem ocenianym po zgłoszeniu gotowości.",
+      "sprzet": "statyw",
+      "animacja": "montaz",
+      "stanSceny": {
+        "zestaw": true,
+        "lejek": true
+      },
+      "przyklad": "montuję zestaw do miareczkowania"
+    },
+    {
+      "id": "napelnij",
+      "opis": "Biureta napełniona titrantem – KMnO₄ 0,002 mol/dm³ (przez lejek).",
+      "wymagane": [
+        [
+          "napełn",
+          "nalew",
+          "nalej",
+          "wlew",
+          "wlej",
+          "uzupełn",
+          "wypełn"
+        ],
+        [
+          "biuret"
+        ]
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Napełnij biuretę titrantem – KMnO₄ 0,002 mol/dm³, używając lejka.",
+      "dlaczego": "Bez titranta nie ma miareczkowania; egzaminator sprawdza, czy biureta jest napełniona.",
+      "sprzet": "statyw",
+      "animacja": "przelewanie",
+      "stanSceny": {
+        "biuretaPoziom": 0.95
+      },
+      "przyklad": "napełniam biuretę titrantem przez lejek",
+      "wymaga": [
+        "montaz"
+      ]
+    },
+    {
+      "id": "lejek",
+      "opis": "Lejek zdjęty z biurety.",
+      "wymagane": [
+        [
+          "zdejm",
+          "wyjm",
+          "usuń",
+          "ściąg",
+          "odstaw",
+          "zabier",
+          "odłóż",
+          "odkład",
+          "zdjąć",
+          "wyjąć"
+        ],
+        [
+          "lejek",
+          "lejk"
+        ]
+      ],
+      "wymaga": [
+        "napelnij"
+      ],
+      "podpowiedz": "Zdejmij lejek z biurety.",
+      "dlaczego": "Lejek pozostawiony w biurecie może dolewać krople titranta i zafałszować odczyt – miareczkuje się bez lejka.",
+      "sprzet": "statyw",
+      "stanSceny": {
+        "lejek": false
+      },
+      "animacja": "siegnij_gora",
+      "przyklad": "zdejmuję lejek z biurety"
+    },
+    {
+      "id": "pecherz",
+      "opis": "Usunięto pęcherzyk powietrza spod kranika biurety.",
+      "wymagane": [
+        [
+          "pęcherz",
+          "powietrz",
+          "odpowietrz"
+        ]
+      ],
+      "wymaga": [
+        "napelnij"
+      ],
+      "podpowiedz": "Usuń pęcherzyk powietrza spod kranika biurety (spuść trochę titranta).",
+      "dlaczego": "Pęcherz w kraniku zwiększa odczytaną objętość – kryterium: brak pęcherza powietrza w kraniku.",
+      "sprzet": "statyw",
+      "animacja": "kranik",
+      "przyklad": "usuwam pęcherzyk powietrza z kranika"
+    },
+    {
+      "id": "zero",
+      "opis": "Poziom titranta ustawiony na 0 cm³ (menisk dolny).",
+      "wymagane": [
+        [
+          "zero",
+          "zera",
+          "0",
+          "kresk",
+          "menisk",
+          "wyzer",
+          "poziom"
+        ]
+      ],
+      "wykluczajace": [
+        "wag",
+        "odczyt",
+        "objętość"
+      ],
+      "wymaga": [
+        "napelnij"
+      ],
+      "podpowiedz": "Ustaw poziom titranta na zero – dolny menisk na kresce 0.",
+      "dlaczego": "Kryteria: biureta napełniona do poziomu 0 i zachowany menisk dolny (dla roztworów bezbarwnych).",
+      "sprzet": "statyw",
+      "stanSceny": {
+        "biuretaPoziom": 1
+      },
+      "animacja": "kranik",
+      "przyklad": "ustawiam menisk na zero"
+    },
+    {
+      "id": "zglos",
+      "opis": "Zgłoszono gotowość do oceny zestawu – egzaminator sprawdza biuretę.",
+      "wymagane": [
+        [
+          "zgłoś",
+          "zgłasz",
+          "podnieś",
+          "podnos",
+          "gotowoś",
+          "zgłoszenie"
+        ]
+      ],
+      "wymaga": [
+        "napelnij",
+        "lejek",
+        "pecherz",
+        "zero"
+      ],
+      "podpowiedz": "Podnieś rękę i zgłoś gotowość do oceny zestawu do miareczkowania.",
+      "dlaczego": "Polecenie z arkusza – bez zgłoszenia egzaminator nie oceni zestawu, a to osobny rezultat.",
+      "animacja": "reka",
+      "przyklad": "zgłaszam gotowość do oceny"
+    },
+    {
+      "id": "miareczkuj",
+      "opis": "Gorący roztwór miareczkowano KMnO₄ do słabo różowego zabarwienia.",
+      "wymagane": [
+        [
+          "miareczk",
+          "titruj",
+          "titrac"
+        ]
+      ],
+      "wykluczajace": [
+        "zestaw",
+        "montuj"
+      ],
+      "wymaga": [
+        "zglos",
+        "szczaw"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Miareczkuj gorący roztwór KMnO₄ do słabo różowej barwy.",
+      "dlaczego": "Różowa barwa – pierwszy nadmiar KMnO₄; KMnO₄ jest sam swoim wskaźnikiem.",
+      "sprzet": "statyw",
+      "animacja": "miareczkowanie",
+      "stanSceny": {
+        "kolba": "rozowy",
+        "biuretaPoziom": 0.6,
+        "kolbaMiejsce": "biureta"
+      },
+      "przyklad": "miareczkuję nadmanganianem do różowej barwy"
+    },
+    {
+      "id": "odczyt",
+      "opis": "Odczytano objętość KMnO₄ zużytego do miareczkowania.",
+      "wymagane": [
+        [
+          "odczyt",
+          "zapis",
+          "notuj",
+          "sprawdz"
+        ],
+        [
+          "objętoś",
+          "biuret",
+          "wynik",
+          "cm3",
+          "ml",
+          "menisk",
+          "zużyt"
+        ]
+      ],
+      "wykluczajace": [
+        "pęcherz",
+        "powietrz",
+        "wag",
+        "papier",
+        "ph"
+      ],
+      "wymaga": [
+        "miareczkuj"
+      ],
+      "podpowiedz": "Odczytaj objętość KMnO₄ z biurety (dolny menisk).",
+      "dlaczego": "Objętość titranta to dane do obliczeń.",
+      "sprzet": "statyw",
+      "animacja": "odczyt",
+      "przyklad": "odczytuję objętość z biurety"
+    },
+    {
+      "id": "slepa",
+      "opis": "Wykonano próbę ślepą ze 100 cm³ wody destylowanej (V₀).",
+      "wymagane": [
+        [
+          "ślep",
+          "destylowan"
+        ]
+      ],
+      "wymaga": [
+        "odczyt"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Wykonaj próbę ślepą ze 100 cm³ wody destylowanej, tak samo jak oznaczenie.",
+      "dlaczego": "Próba ślepa uwzględnia KMnO₄ zużyty przez odczynniki i wodę destylowaną.",
+      "sprzet": "kolba",
+      "animacja": "miareczkowanie",
+      "stanSceny": {
+        "kolba": "rozowy"
+      },
+      "przyklad": "wykonuję próbę ślepą z wodą destylowaną",
+      "pokaz": [
+        "v0"
+      ]
+    },
+    {
+      "id": "odpady",
+      "opis": "Mieszaniny poreakcyjne przelane do pojemnika na odpady ciekłe.",
+      "wymagane": [
+        [
+          "przelej",
+          "przelew",
+          "wylej",
+          "wylew",
+          "zlej",
+          "zlewam",
+          "utyliz",
+          "wyrzuć",
+          "opróżn",
+          "odpad",
+          "pojemnik"
+        ],
+        [
+          "odpad",
+          "pojemnik",
+          "utyliz",
+          "butelk",
+          "mieszanin",
+          "poreakcyj",
+          "roztwor",
+          "resztk",
+          "zawartoś"
+        ]
+      ],
+      "wymaga": [
+        "slepa"
+      ],
+      "podpowiedz": "Przelej mieszaniny poreakcyjne do pojemnika na odpady ciekłe.",
+      "dlaczego": "Kryterium porządkowania: mieszaniny poreakcyjne w pojemniku na odpady ciekłe do utylizacji – nigdy do zlewu.",
+      "sprzet": "odpady",
+      "animacja": "przelewanie",
+      "stanSceny": {
+        "kolba": "pusta",
+        "zlewka": "pusta",
+        "kolby": 1,
+        "papierek": "brak",
+        "kolbaMiejsce": "stol"
+      },
+      "przyklad": "przelewam mieszaniny poreakcyjne do pojemnika na odpady ciekłe"
+    },
+    {
+      "id": "rozmontuj",
+      "opis": "Zestaw do miareczkowania rozmontowany.",
+      "wymagane": [
+        [
+          "rozmont",
+          "zdemont",
+          "demont",
+          "rozkręć",
+          "rozłóż",
+          "rozbier",
+          "rozebr",
+          "rozkład"
+        ],
+        [
+          "zestaw",
+          "biuret",
+          "statyw"
+        ]
+      ],
+      "wymaga": [
+        "slepa"
+      ],
+      "podpowiedz": "Rozmontuj zestaw do miareczkowania (resztę titranta z biurety też do odpadów).",
+      "dlaczego": "Kryterium porządkowania: zestaw do miareczkowania rozmontowany.",
+      "sprzet": "statyw",
+      "stanSceny": {
+        "zestaw": false,
+        "biuretaPoziom": 0
+      },
+      "animacja": "montaz",
+      "przyklad": "rozmontowuję zestaw do miareczkowania"
+    },
+    {
+      "id": "myj",
+      "opis": "Szkło laboratoryjne umyte.",
+      "wymagane": [
+        [
+          "umyj",
+          "myj",
+          "myję",
+          "myci",
+          "wypłucz",
+          "wypłuk",
+          "opłucz",
+          "płucz",
+          "płucz"
+        ],
+        [
+          "szkł",
+          "kolb",
+          "zlewk",
+          "biuret",
+          "naczy",
+          "sprzęt",
+          "cylind",
+          "pipet"
+        ]
+      ],
+      "wymaga": [
+        "odpady"
+      ],
+      "podpowiedz": "Umyj szkło laboratoryjne.",
+      "dlaczego": "Kryterium porządkowania: szkło laboratoryjne pozostawione czyste.",
+      "sprzet": "zlew",
+      "animacja": "mycie",
+      "przyklad": "myję szkło laboratoryjne"
+    },
+    {
+      "id": "stol",
+      "opis": "Stół roboczy czysty i suchy.",
+      "wymagane": [
+        [
+          "wytrz",
+          "wycier",
+          "ścier",
+          "przecier",
+          "posprząt",
+          "sprząt",
+          "uporządk",
+          "osusz",
+          "wysusz",
+          "przetrz",
+          "przetar",
+          "porządk",
+          "umyj",
+          "myj",
+          "czyść",
+          "czyszcz"
+        ],
+        [
+          "stół",
+          "stol",
+          "stanowisk",
+          "blat"
+        ]
+      ],
+      "wymaga": [
+        "myj",
+        "rozmontuj"
+      ],
+      "podpowiedz": "Wytrzyj stół i zostaw stanowisko czyste i suche.",
+      "dlaczego": "Kryterium porządkowania: stół roboczy pozostawiony czysty i suchy.",
+      "sprzet": "stol",
+      "animacja": "mycie",
+      "przyklad": "wycieram stół"
+    }
+  ],
+  "bledy": [
+    {
+      "slowa": [
+        "zlew"
+      ],
+      "wykluczajace": [
+        "zlewk",
+        "zlewc",
+        "zlewek",
+        "zlewam",
+        "zlewać",
+        "odpad",
+        "pojemnik",
+        "myj",
+        "myję",
+        "umyj",
+        "płucz",
+        "wypłucz",
+        "mycie"
+      ],
+      "dokladnie": true,
+      "komunikat": "Mieszanin poreakcyjnych nie wylewa się do zlewu – na egzaminie przelewasz je do pojemnika na odpady ciekłe."
+    },
+    {
+      "slowa": [
+        "kanaliz"
+      ],
+      "komunikat": "Odczynników nie wylewa się do kanalizacji – tylko do pojemnika na odpady ciekłe."
+    },
+    {
+      "slowa": [
+        "ustami"
+      ],
+      "dokladnie": true,
+      "komunikat": "Nigdy nie pipetuje się ustami – zawsze gruszka lub pompka do pipet."
+    }
+  ],
+  "scena": {
+    "titrant": [
+      "KMnO₄",
+      "0,002 mol/dm³"
+    ],
+    "wskaznik": [
+      "kwas",
+      "szczawiowy"
+    ],
+    "odczytBiureta": "v1",
+    "kartaPo": "odczyt"
+  },
+  "karta": {
+    "tytul": "Karta wyników – utlenialność wody",
+    "losuj": [
+      {
+        "id": "u",
+        "od": 1.5,
+        "do": 7.0
+      },
+      {
+        "id": "v0",
+        "wybierz": [
+          0.3,
+          0.4,
+          0.5
+        ]
+      },
+      {
+        "id": "v1",
+        "wzor": "v0+u*100/(0.08*1000)",
+        "szum": 0.04,
+        "krok": 0.05,
+        "miejsca": 2
+      }
+    ],
+    "odczyty": [
+      {
+        "typ": "biureta",
+        "id": "v1",
+        "etykieta": "Biureta – oznaczenie (V₁)"
+      },
+      {
+        "typ": "wyswietlacz",
+        "id": "v0",
+        "etykieta": "Próba ślepa – zużyte KMnO₄",
+        "jednostka": "cm³",
+        "miejsca": 2
+      },
+      {
+        "typ": "info",
+        "etykieta": "Wymaganie",
+        "tekst": "utlenialność ≤ 5 mg O₂/dm³"
+      }
+    ],
+    "sekcje": [
+      {
+        "tytul": "Wyniki i ocena",
+        "pola": [
+          {
+            "id": "v1",
+            "etykieta": "V₁ =",
+            "szer": "kr",
+            "jednostka": "cm³"
+          },
+          {
+            "id": "v0",
+            "etykieta": "V₀ =",
+            "szer": "kr",
+            "jednostka": "cm³"
+          },
+          {
+            "id": "ut",
+            "etykieta": "Utlenialność =",
+            "szer": "kr",
+            "jednostka": "mg O₂/dm³"
+          },
+          {
+            "id": "wniosek",
+            "etykieta": "Woda (spełnia / nie spełnia) wymaganie:",
+            "szer": "dl"
+          }
+        ]
+      }
+    ],
+    "kryteria": [
+      {
+        "opis": "Objętości V₁ i V₀ zgodne z odczytem",
+        "uwaga": "Dolny menisk.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "v1",
+            "wzor": "v1",
+            "tol": 0.05
+          },
+          {
+            "typ": "liczba",
+            "pole": "v0",
+            "wzor": "v0",
+            "tol": 0.005
+          }
+        ]
+      },
+      {
+        "opis": "Utlenialność z dokładnością do 0,1",
+        "uwaga": "(V₁ − V₀) · 0,08 · 1000 / 100.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "ut",
+            "wzor": "($v1-$v0)*0.08*1000/100",
+            "tol": 0.06
+          },
+          {
+            "typ": "miejsca",
+            "pole": "ut",
+            "ile": 1
+          }
+        ],
+        "pokaz": {
+          "wzor": "($v1-$v0)*0.08*1000/100",
+          "miejsca": 1,
+          "jednostka": " mg O₂/dm³"
+        }
+      },
+      {
+        "opis": "Ocena spójna z wynikiem (≤ 5 mg O₂/dm³)",
+        "uwaga": "Porównaj z wymaganiem.",
+        "sprawdz": [
+          {
+            "typ": "wybor",
+            "pole": "wniosek",
+            "wzor": "5-$ut+0.000001",
+            "tak": [
+              "spełnia"
+            ],
+            "nie": [
+              "nie spełnia"
+            ]
+          }
+        ]
+      }
+    ],
+    "rozwiazanie": [
+      "1. Odejmujesz próbę ślepą: V₁ − V₀ = {$v1|2} − {$v0|2} = {$v1-$v0|2} cm³ KMnO₄.",
+      "~1 cm³ KMnO₄ — 0,08 mg O₂ | {$v1-$v0|2} cm³ — a",
+      "a = {($v1-$v0)*0.08|3} mg O₂ w 100 cm³ → w 1000 cm³: · 10 = {$ut|1} mg O₂/dm³.",
+      "2. Wymaganie ≤ 5 mg O₂/dm³ – woda {$wniosek}."
+    ]
+  }
+}

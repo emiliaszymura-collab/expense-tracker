@@ -1,0 +1,616 @@
+{
+  "id": "22-woda-ph-przewodnosc",
+  "grupa": "Badanie wody (środowiskowe)",
+  "tytul": "pH i przewodność wody",
+  "zrodlo": "Poziom przewidywany – badanie wody",
+  "metoda": "Potencjometria i konduktometria – kalibracja pH-metru, pomiar pH, przewodności i temperatury",
+  "czasMinut": 180,
+  "protokol": [
+    {
+      "tytul": "Zadanie egzaminacyjne",
+      "tresc": "Korzystając z zamieszczonej procedury, skalibruj pH-metr, zmierz pH, przewodność elektrolityczną właściwą i temperaturę badanej wody. Oceń jakość wody według wymagań dla wody do spożycia: pH 6,5–9,5; przewodność do 2500 µS/cm.\nWyniki i ocenę zapisz w karcie wyników.\nPamiętaj o zasadach bhp. Po pracy elektrody opłucz wodą destylowaną, mierniki wyłącz i uporządkuj stanowisko.\nCzas na wykonanie zadania: 180 minut."
+    },
+    {
+      "tytul": "Procedura",
+      "tresc": "1. Włączyć miernik. Skalibrować pH-metr buforami pH 7,00 i 4,00 (elektrodę między buforami opłukać wodą destylowaną i osuszyć bibułą).\n2. Do zlewki 100 cm³ odmierzyć ok. 50 cm³ badanej wody. Opłukaną elektrodę zanurzyć w próbce, odczekać do ustalenia wskazania i odczytać pH. Pomiar wykonać trzy razy (wyjmując i ponownie zanurzając elektrodę).\n3. Opłukać elektrodę konduktometryczną, zanurzyć w próbce i odczytać przewodność [µS/cm] oraz temperaturę.\n4. Elektrody opłukać wodą destylowaną, mierniki wyłączyć.\nObliczenia\npH – średnia z trzech pomiarów, z dokładnością do 0,01."
+    },
+    {
+      "tytul": "Skąd ten poziom",
+      "tresc": "Zadanie przewidywane: podstawa programowa 2019 (CHM.04.4, efekty 8–9) wymaga analiz fizykochemicznych wody i oceny jej jakości według norm, a stanowisko CKE ma pH-metr i konduktometr. Wartości norm: rozporządzenie Ministra Zdrowia w sprawie jakości wody przeznaczonej do spożycia przez ludzi. Procedura jest typowa, a nie przepisana z arkusza."
+    }
+  ],
+  "kroki": [
+    {
+      "id": "wlacz",
+      "opis": "Włączono miernik pH/przewodności.",
+      "wymagane": [
+        [
+          "włącz",
+          "uruchom"
+        ],
+        [
+          "miernik",
+          "pehametr",
+          "ph-metr",
+          "phmetr",
+          "konduktometr",
+          "ph"
+        ]
+      ],
+      "wykluczajace": [
+        "=wyłącz"
+      ],
+      "wymaga": [],
+      "podpowiedz": "Włącz miernik.",
+      "dlaczego": "Miernik musi się ustabilizować przed kalibracją.",
+      "sprzet": "zlewka",
+      "animacja": "przycisk",
+      "przyklad": "włączam pehametr"
+    },
+    {
+      "id": "kalibracja",
+      "opis": "pH-metr skalibrowano buforami pH 7,00 i 4,00, opłukując elektrodę między buforami.",
+      "wymagane": [
+        [
+          "kalibr",
+          "wzorcuj",
+          "skalibr",
+          "bufor"
+        ]
+      ],
+      "wymaga": [
+        "wlacz"
+      ],
+      "podpowiedz": "Skalibruj pH-metr buforami pH 7,00 i 4,00; między buforami opłucz i osusz elektrodę.",
+      "dlaczego": "Bez kalibracji wskazanie pH-metru może być obarczone błędem.",
+      "sprzet": "zlewka",
+      "animacja": "siegnij",
+      "przyklad": "kalibruję pehametr buforami pH 7 i 4"
+    },
+    {
+      "id": "elektroda1",
+      "opis": "Elektrodę opłukano wodą destylowaną i osuszono bibułą.",
+      "wymagane": [
+        [
+          "przemy",
+          "opłucz",
+          "opłuk",
+          "płucz",
+          "spłucz",
+          "osusz"
+        ],
+        [
+          "elektrod"
+        ]
+      ],
+      "wykluczajace": [
+        "konduktometr",
+        "przewodn",
+        "po pomiar"
+      ],
+      "wymaga": [
+        "kalibracja"
+      ],
+      "podpowiedz": "Opłucz elektrodę wodą destylowaną i osusz bibułą.",
+      "dlaczego": "Resztki buforu zmieniłyby pH próbki.",
+      "sprzet": "zlewka",
+      "animacja": "siegnij",
+      "przyklad": "opłukuję elektrodę wodą destylowaną i osuszam bibułą"
+    },
+    {
+      "id": "ph",
+      "opis": "Do zlewki odmierzono ok. 50 cm³ wody, zanurzono elektrodę i odczytano pH (trzy pomiary).",
+      "wymagane": [
+        [
+          "zmierz",
+          "mierz",
+          "pomiar",
+          "zanurz",
+          "odczyt",
+          "sprawdz",
+          "odmierz"
+        ],
+        [
+          "ph",
+          "elektrod",
+          "pehametr",
+          "wod",
+          "zlewk"
+        ]
+      ],
+      "wykluczajace": [
+        "przewodn",
+        "konduktometr",
+        "kalibr",
+        "bufor",
+        "opłucz",
+        "osusz"
+      ],
+      "wymaga": [
+        "elektroda1"
+      ],
+      "podpowiedz": "Odmierz do zlewki ok. 50 cm³ wody, zanurz elektrodę i odczytaj pH – trzy razy.",
+      "dlaczego": "Kryterium: zanurzył elektrodę w próbce; wynik zapisujesz w karcie.",
+      "sprzet": "zlewka",
+      "animacja": "siegnij",
+      "stanSceny": {
+        "zlewka": "roztwor"
+      },
+      "przyklad": "odmierzam 50 cm3 wody do zlewki i mierzę pH",
+      "pokaz": [
+        "p1",
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "id": "przewodnosc",
+      "opis": "Elektrodę konduktometryczną opłukano, zanurzono w próbce i odczytano przewodność oraz temperaturę.",
+      "wymagane": [
+        [
+          "zmierz",
+          "mierz",
+          "pomiar",
+          "zanurz",
+          "odczyt",
+          "sprawdz"
+        ],
+        [
+          "przewodn",
+          "konduktometr",
+          "µs",
+          "us",
+          "ms"
+        ]
+      ],
+      "wymaga": [
+        "ph"
+      ],
+      "podpowiedz": "Opłucz elektrodę konduktometryczną, zanurz w próbce i odczytaj przewodność i temperaturę.",
+      "dlaczego": "Przewodność mówi o ilości rozpuszczonych soli w wodzie.",
+      "sprzet": "zlewka",
+      "animacja": "siegnij",
+      "przyklad": "mierzę przewodność konduktometrem",
+      "pokaz": [
+        "k",
+        "t"
+      ]
+    },
+    {
+      "id": "elektroda2",
+      "opis": "Elektrody opłukano wodą destylowaną, mierniki wyłączono.",
+      "wymagane": [
+        [
+          "=wyłącz",
+          "=odłącz",
+          "przemy",
+          "opłucz",
+          "opłuk",
+          "płucz",
+          "spłucz"
+        ],
+        [
+          "elektrod",
+          "miernik",
+          "pehametr",
+          "konduktometr"
+        ]
+      ],
+      "wymaga": [
+        "przewodnosc"
+      ],
+      "podpowiedz": "Opłucz elektrody wodą destylowaną i wyłącz mierniki.",
+      "dlaczego": "Elektrodę pH przechowuje się w roztworze KCl – nie może wyschnąć.",
+      "sprzet": "zlewka",
+      "animacja": "siegnij",
+      "przyklad": "opłukuję elektrody i wyłączam mierniki"
+    },
+    {
+      "id": "odpady",
+      "opis": "Mieszaniny poreakcyjne przelane do pojemnika na odpady ciekłe.",
+      "wymagane": [
+        [
+          "przelej",
+          "przelew",
+          "wylej",
+          "wylew",
+          "zlej",
+          "zlewam",
+          "utyliz",
+          "wyrzuć",
+          "opróżn",
+          "odpad",
+          "pojemnik"
+        ],
+        [
+          "odpad",
+          "pojemnik",
+          "utyliz",
+          "butelk",
+          "mieszanin",
+          "poreakcyj",
+          "roztwor",
+          "resztk",
+          "zawartoś"
+        ]
+      ],
+      "wymaga": [
+        "elektroda2"
+      ],
+      "podpowiedz": "Przelej mieszaniny poreakcyjne do pojemnika na odpady ciekłe.",
+      "dlaczego": "Kryterium porządkowania: mieszaniny poreakcyjne w pojemniku na odpady ciekłe do utylizacji – nigdy do zlewu.",
+      "sprzet": "odpady",
+      "animacja": "przelewanie",
+      "stanSceny": {
+        "kolba": "pusta",
+        "zlewka": "pusta",
+        "kolby": 1,
+        "papierek": "brak",
+        "kolbaMiejsce": "stol"
+      },
+      "przyklad": "przelewam roztwory do pojemnika na odpady ciekłe"
+    },
+    {
+      "id": "myj",
+      "opis": "Szkło laboratoryjne umyte.",
+      "wymagane": [
+        [
+          "umyj",
+          "myj",
+          "myję",
+          "myci",
+          "wypłucz",
+          "wypłuk",
+          "opłucz",
+          "płucz",
+          "płucz"
+        ],
+        [
+          "szkł",
+          "kolb",
+          "zlewk",
+          "biuret",
+          "naczy",
+          "sprzęt",
+          "cylind",
+          "pipet"
+        ]
+      ],
+      "wymaga": [
+        "odpady"
+      ],
+      "podpowiedz": "Umyj szkło laboratoryjne.",
+      "dlaczego": "Kryterium porządkowania: szkło laboratoryjne pozostawione czyste.",
+      "sprzet": "zlew",
+      "animacja": "mycie",
+      "przyklad": "myję szkło laboratoryjne"
+    },
+    {
+      "id": "stol",
+      "opis": "Stół roboczy czysty i suchy.",
+      "wymagane": [
+        [
+          "wytrz",
+          "wycier",
+          "ścier",
+          "przecier",
+          "posprząt",
+          "sprząt",
+          "uporządk",
+          "osusz",
+          "wysusz",
+          "przetrz",
+          "przetar",
+          "porządk",
+          "umyj",
+          "myj",
+          "czyść",
+          "czyszcz"
+        ],
+        [
+          "stół",
+          "stol",
+          "stanowisk",
+          "blat"
+        ]
+      ],
+      "wymaga": [
+        "myj"
+      ],
+      "podpowiedz": "Wytrzyj stół i zostaw stanowisko czyste i suche.",
+      "dlaczego": "Kryterium porządkowania: stół roboczy pozostawiony czysty i suchy.",
+      "sprzet": "stol",
+      "animacja": "mycie",
+      "przyklad": "wycieram stół"
+    }
+  ],
+  "bledy": [
+    {
+      "slowa": [
+        "zlew"
+      ],
+      "wykluczajace": [
+        "zlewk",
+        "zlewc",
+        "zlewek",
+        "zlewam",
+        "zlewać",
+        "odpad",
+        "pojemnik",
+        "myj",
+        "myję",
+        "umyj",
+        "płucz",
+        "wypłucz",
+        "mycie"
+      ],
+      "dokladnie": true,
+      "komunikat": "Mieszanin poreakcyjnych nie wylewa się do zlewu – na egzaminie przelewasz je do pojemnika na odpady ciekłe."
+    },
+    {
+      "slowa": [
+        "kanaliz"
+      ],
+      "komunikat": "Odczynników nie wylewa się do kanalizacji – tylko do pojemnika na odpady ciekłe."
+    },
+    {
+      "slowa": [
+        "ustami"
+      ],
+      "dokladnie": true,
+      "komunikat": "Nigdy nie pipetuje się ustami – zawsze gruszka lub pompka do pipet."
+    }
+  ],
+  "scena": {
+    "titrant": [
+      "bufor",
+      "pH 7,00"
+    ],
+    "wskaznik": [
+      "bufor",
+      "pH 4,00"
+    ],
+    "kartaPo": "przewodnosc",
+    "phmetr": true
+  },
+  "karta": {
+    "tytul": "Karta wyników – pH i przewodność",
+    "losuj": [
+      {
+        "id": "phx",
+        "od": 6.2,
+        "do": 8.6
+      },
+      {
+        "id": "p1",
+        "wzor": "phx",
+        "szum": 0.03,
+        "miejsca": 2
+      },
+      {
+        "id": "p2",
+        "wzor": "phx",
+        "szum": 0.03,
+        "miejsca": 2
+      },
+      {
+        "id": "p3",
+        "wzor": "phx",
+        "szum": 0.03,
+        "miejsca": 2
+      },
+      {
+        "id": "k",
+        "od": 280,
+        "do": 2900,
+        "miejsca": 0
+      },
+      {
+        "id": "t",
+        "wybierz": [
+          19.5,
+          20.1,
+          20.8,
+          21.4,
+          22.0
+        ]
+      }
+    ],
+    "odczyty": [
+      {
+        "typ": "wyswietlacz",
+        "id": "p1",
+        "etykieta": "pH-metr – pomiar 1",
+        "jednostka": "pH",
+        "miejsca": 2
+      },
+      {
+        "typ": "wyswietlacz",
+        "id": "p2",
+        "etykieta": "pH-metr – pomiar 2",
+        "jednostka": "pH",
+        "miejsca": 2
+      },
+      {
+        "typ": "wyswietlacz",
+        "id": "p3",
+        "etykieta": "pH-metr – pomiar 3",
+        "jednostka": "pH",
+        "miejsca": 2
+      },
+      {
+        "typ": "wyswietlacz",
+        "id": "k",
+        "etykieta": "Konduktometr",
+        "jednostka": "µS/cm",
+        "miejsca": 0
+      },
+      {
+        "typ": "wyswietlacz",
+        "id": "t",
+        "etykieta": "Termometr",
+        "jednostka": "°C",
+        "miejsca": 1
+      },
+      {
+        "typ": "info",
+        "etykieta": "Wymagania",
+        "tekst": "pH 6,5–9,5; przewodność ≤ 2500 µS/cm"
+      }
+    ],
+    "sekcje": [
+      {
+        "tytul": "Wyniki i ocena",
+        "pola": [
+          {
+            "id": "p1",
+            "etykieta": "pH₁ =",
+            "szer": "kr"
+          },
+          {
+            "id": "p2",
+            "etykieta": "pH₂ =",
+            "szer": "kr"
+          },
+          {
+            "id": "p3",
+            "etykieta": "pH₃ =",
+            "szer": "kr"
+          },
+          {
+            "id": "psr",
+            "etykieta": "pH średnie =",
+            "szer": "kr"
+          },
+          {
+            "id": "k",
+            "etykieta": "Przewodność =",
+            "szer": "kr",
+            "jednostka": "µS/cm"
+          },
+          {
+            "id": "t",
+            "etykieta": "Temperatura =",
+            "szer": "kr",
+            "jednostka": "°C"
+          },
+          {
+            "id": "oph",
+            "etykieta": "pH (spełnia / nie spełnia) wymaganie:",
+            "szer": "dl"
+          },
+          {
+            "id": "ok",
+            "etykieta": "Przewodność (spełnia / nie spełnia) wymaganie:",
+            "szer": "dl"
+          }
+        ]
+      }
+    ],
+    "kryteria": [
+      {
+        "opis": "Trzy odczyty pH zgodne ze wskazaniami",
+        "uwaga": "Przepisz z wyświetlacza.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "p1",
+            "wzor": "p1",
+            "tol": 0.005
+          },
+          {
+            "typ": "liczba",
+            "pole": "p2",
+            "wzor": "p2",
+            "tol": 0.005
+          },
+          {
+            "typ": "liczba",
+            "pole": "p3",
+            "wzor": "p3",
+            "tol": 0.005
+          }
+        ]
+      },
+      {
+        "opis": "Średnie pH z dokładnością do 0,01",
+        "uwaga": "Średnia z trzech pomiarów.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "psr",
+            "wzor": "sr($p1,$p2,$p3)",
+            "tol": 0.006
+          },
+          {
+            "typ": "miejsca",
+            "pole": "psr",
+            "ile": 2
+          }
+        ],
+        "pokaz": {
+          "wzor": "sr($p1,$p2,$p3)",
+          "miejsca": 2,
+          "jednostka": ""
+        }
+      },
+      {
+        "opis": "Przewodność i temperatura zgodne ze wskazaniami",
+        "uwaga": "Przepisz z konduktometru.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "k",
+            "wzor": "k",
+            "tol": 0.5
+          },
+          {
+            "typ": "liczba",
+            "pole": "t",
+            "wzor": "t",
+            "tol": 0.05
+          }
+        ]
+      },
+      {
+        "opis": "Ocena pH (6,5–9,5)",
+        "uwaga": "Porównaj średnie pH z zakresem.",
+        "sprawdz": [
+          {
+            "typ": "wybor",
+            "pole": "oph",
+            "wzor": "min($psr-6.5,9.5-$psr)+0.000001",
+            "tak": [
+              "spełnia"
+            ],
+            "nie": [
+              "nie spełnia"
+            ]
+          }
+        ]
+      },
+      {
+        "opis": "Ocena przewodności (≤ 2500 µS/cm)",
+        "uwaga": "Porównaj z wartością dopuszczalną.",
+        "sprawdz": [
+          {
+            "typ": "wybor",
+            "pole": "ok",
+            "wzor": "2500-$k+0.000001",
+            "tak": [
+              "spełnia"
+            ],
+            "nie": [
+              "nie spełnia"
+            ]
+          }
+        ]
+      }
+    ],
+    "rozwiazanie": [
+      "1. Średnie pH: ({$p1|2} + {$p2|2} + {$p3|2}) / 3 = {$psr|2}.",
+      "2. Wymaganie pH 6,5–9,5 – pH {$oph}.",
+      "3. Przewodność {$k|0} µS/cm (w {$t|1} °C), wymaganie ≤ 2500 µS/cm – przewodność {$ok}."
+    ]
+  }
+}

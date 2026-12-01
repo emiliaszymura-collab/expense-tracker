@@ -14,7 +14,7 @@ it('zdania z procedur są rozpoznawane', () => {
   for (const p of poziomy) {
     const proc = p.protokol.find((s) => s.tytul === 'Procedura');
     if (!proc) continue;
-    for (const zd of proc.tresc.split(/(?<=\.)\s+|\n/).map((z) => z.trim()).filter((z) => z.length > 12 && CZYNNOSC.test(normalizuj(z)) && !/^(obliczenia|wynik|stężeni|wartości|przeliczyć|poprawka|zawartość cukrów|zawartość delikatnie)/i.test(z) && !z.startsWith('-'))) {
+    for (const zd of proc.tresc.split(/(?<!ok\.)(?<=\.)\s+|\n/).map((z) => z.trim()).filter((z) => z.length > 12 && CZYNNOSC.test(normalizuj(z)) && !z.includes(' = ') && !/^[A-Z][a-z₀-₉]{0,2} – /.test(z) && !/^(obliczenia|wynik|stężeni|wartości|przeliczyć|poprawka|zawartość cukrów|zawartość delikatnie)/i.test(z) && !z.startsWith('-'))) {
       sprawdzone++;
       const ok = wariantyWpisu(zd).some((w) => p.kroki.some((k) => krokPasuje(k, w)));
       if (!ok) nie.push(`${p.id}: ${zd}`);

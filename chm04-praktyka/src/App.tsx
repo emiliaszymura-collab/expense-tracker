@@ -99,11 +99,13 @@ function WyborPoziomu({ onWybierz }: { onWybierz: (id: string, tryb: Tryb) => vo
 const GRUPY: { nazwa: string; opis?: string; poziomy: Poziom[] }[] = (() => {
   const zArkuszy = POZIOMY.filter((p) => !p.grupa);
   const nazwy = [...new Set(POZIOMY.filter((p) => p.grupa).map((p) => p.grupa!))];
+  // badanie wody – najbardziej prawdopodobne na najbliższym egzaminie – zaraz pod zadaniami z arkuszy
+  nazwy.sort((a, b) => Number(b.startsWith('Badanie wody')) - Number(a.startsWith('Badanie wody')));
   return [
     { nazwa: 'Zadania z arkuszy CKE', poziomy: zArkuszy },
     ...nazwy.map((n, i) => ({
       nazwa: `Co może się jeszcze pojawić: ${n}`,
-      opis: i === 0 ? 'Metody z podstawy programowej 2019, których nie było jeszcze w arkuszach – każde typowe zadanie z danym przyrządem.' : undefined,
+      opis: n.startsWith('Badanie wody') ? 'Najbardziej prawdopodobne na najbliższym egzaminie. Wskaźniki jakości wody z podstawy programowej (CHM.04.4, efekty 8–9), ocena według wymagań dla wody do spożycia. W innych grupach są też: tlen rozpuszczony (Winkler, z arkusza) i żelazo (spektrofotometr).' : i === 1 ? 'Metody z podstawy programowej 2019, których nie było jeszcze w arkuszach – każde typowe zadanie z danym przyrządem.' : undefined,
       poziomy: POZIOMY.filter((p) => p.grupa === n),
     })),
   ];

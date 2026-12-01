@@ -1,0 +1,780 @@
+{
+  "id": "20-woda-zasadowosc",
+  "grupa": "Badanie wody (środowiskowe)",
+  "tytul": "Zasadowość wody",
+  "zrodlo": "Poziom przewidywany – badanie wody",
+  "metoda": "Alkacymetria – zasadowość wobec fenoloftaleiny (P) i oranżu metylowego (M), HCl 0,1 mol/dm³",
+  "czasMinut": 180,
+  "protokol": [
+    {
+      "tytul": "Zadanie egzaminacyjne",
+      "tresc": "Korzystając z zamieszczonej procedury, oznacz zasadowość badanej wody wobec fenoloftaleiny (P) i wobec oranżu metylowego (M, zasadowość ogólna). Na podstawie zasadowości ogólnej oblicz twardość węglanową w mg CaCO₃/dm³.\nWykonaj dwa oznaczenia. Wyniki, równanie reakcji i obliczenia zapisz w karcie wyników.\nPamiętaj o zasadach bhp. Po pracy uporządkuj stanowisko.\nCzas na wykonanie zadania: 180 minut."
+    },
+    {
+      "tytul": "Procedura",
+      "tresc": "1. Do kolby stożkowej odmierzyć pipetą 100 cm³ badanej wody, dodać 3 krople fenoloftaleiny. Jeśli pojawi się różowe zabarwienie, miareczkować HCl 0,1 mol/dm³ do odbarwienia (Vp). Jeśli roztwór pozostaje bezbarwny – zasadowość P = 0.\n2. Do tej samej próbki dodać 3 krople oranżu metylowego (barwa żółta) i miareczkować HCl do zmiany barwy na cebulkowopomarańczową. Vm – całkowita objętość HCl.\n3. Oznaczenie wykonać dwa razy.\nObliczenia\nZp = Vp · 0,1 · 1000 / 100 [mmol/dm³]\nZm = Vm · 0,1 · 1000 / 100 [mmol/dm³]\nTwardość węglanowa [mg CaCO₃/dm³] = Zm · 50,04\nWyniki z dokładnością do 0,01 mmol/dm³ i 1 mg/dm³."
+    },
+    {
+      "tytul": "Skąd ten poziom",
+      "tresc": "Zadanie przewidywane: podstawa programowa 2019 (CHM.04.4, efekty 8–9) wymaga analiz fizykochemicznych wody i oceny jej jakości według norm, a stanowisko CKE ma pH-metr i konduktometr. Wartości norm: rozporządzenie Ministra Zdrowia w sprawie jakości wody przeznaczonej do spożycia przez ludzi. Procedura jest typowa, a nie przepisana z arkusza."
+    }
+  ],
+  "kroki": [
+    {
+      "id": "pipeta",
+      "opis": "Do kolby stożkowej odmierzono pipetą 100 cm³ badanej wody.",
+      "wymagane": [
+        [
+          "pobier",
+          "pobrać",
+          "odpipet",
+          "pipetuj",
+          "pipet",
+          "odmierz",
+          "przenoś",
+          "przenieś",
+          "przenos"
+        ],
+        [
+          "100",
+          "wod",
+          "próbk"
+        ]
+      ],
+      "wykluczajace": [
+        "fenol",
+        "oranż",
+        "hcl"
+      ],
+      "wymaga": [],
+      "wymagaBhp": true,
+      "podpowiedz": "Odmierz pipetą 100 cm³ badanej wody do kolby stożkowej 250 cm³.",
+      "dlaczego": "Objętość próbki jest w mianowniku wzoru – musi być odmierzona pipetą jednomiarową.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "stanSceny": {
+        "kolba": "bezbarwny"
+      },
+      "przyklad": "odmierzam pipetą 100 cm3 badanej wody do kolby stożkowej"
+    },
+    {
+      "id": "fenol",
+      "opis": "Dodano 3 krople fenoloftaleiny – roztwór bezbarwny, więc zasadowość P = 0.",
+      "wymagane": [
+        [
+          "fenoloft"
+        ]
+      ],
+      "wymaga": [
+        "pipeta"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Dodaj 3 krople fenoloftaleiny i sprawdź barwę.",
+      "dlaczego": "Bezbarwny roztwór oznacza pH < 8,3 – brak węglanów i wodorotlenków, P = 0.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "przyklad": "dodaję 3 krople fenoloftaleiny"
+    },
+    {
+      "id": "oranz",
+      "opis": "Dodano 3 krople oranżu metylowego – roztwór żółty.",
+      "wymagane": [
+        [
+          "oranż",
+          "metyl"
+        ]
+      ],
+      "wymaga": [
+        "fenol"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Dodaj 3 krople oranżu metylowego.",
+      "dlaczego": "Oranż zmienia barwę w pH ok. 4,3 – wtedy cały HCO₃⁻ jest zobojętniony.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "stanSceny": {
+        "kolba": "zolty"
+      },
+      "przyklad": "dodaję 3 krople oranżu metylowego"
+    },
+    {
+      "id": "montaz",
+      "opis": "Zestaw do miareczkowania zmontowany: statyw, łapa, biureta.",
+      "wymagane": [
+        [
+          "zmont",
+          "montuj",
+          "montaż",
+          "złóż",
+          "składa",
+          "przygotow",
+          "zamocow",
+          "mocuj",
+          "ustaw",
+          "zakład",
+          "wkład",
+          "umieszcz",
+          "przykręc",
+          "zestawi",
+          "zestawiam",
+          "zestawienie"
+        ],
+        [
+          "zestaw",
+          "biuret",
+          "statyw",
+          "łap",
+          "sprzęt",
+          "sprzet",
+          "aparatur"
+        ]
+      ],
+      "wykluczajace": [
+        "rozmont",
+        "demont",
+        "zero",
+        "zera",
+        "menisk",
+        "pęcherz"
+      ],
+      "wymaga": [],
+      "podpowiedz": "Zmontuj zestaw do miareczkowania (statyw, łapa, biureta).",
+      "dlaczego": "Zmontowany zestaw jest osobnym rezultatem ocenianym po zgłoszeniu gotowości.",
+      "sprzet": "statyw",
+      "animacja": "montaz",
+      "stanSceny": {
+        "zestaw": true,
+        "lejek": true
+      },
+      "przyklad": "montuję zestaw do miareczkowania"
+    },
+    {
+      "id": "napelnij",
+      "opis": "Biureta napełniona titrantem – HCl 0,1 mol/dm³ (przez lejek).",
+      "wymagane": [
+        [
+          "napełn",
+          "nalew",
+          "nalej",
+          "wlew",
+          "wlej",
+          "uzupełn",
+          "wypełn"
+        ],
+        [
+          "biuret"
+        ]
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Napełnij biuretę titrantem – HCl 0,1 mol/dm³, używając lejka.",
+      "dlaczego": "Bez titranta nie ma miareczkowania; egzaminator sprawdza, czy biureta jest napełniona.",
+      "sprzet": "statyw",
+      "animacja": "przelewanie",
+      "stanSceny": {
+        "biuretaPoziom": 0.95
+      },
+      "przyklad": "napełniam biuretę titrantem przez lejek",
+      "wymaga": [
+        "montaz"
+      ]
+    },
+    {
+      "id": "lejek",
+      "opis": "Lejek zdjęty z biurety.",
+      "wymagane": [
+        [
+          "zdejm",
+          "wyjm",
+          "usuń",
+          "ściąg",
+          "odstaw",
+          "zabier",
+          "odłóż",
+          "odkład",
+          "zdjąć",
+          "wyjąć"
+        ],
+        [
+          "lejek",
+          "lejk"
+        ]
+      ],
+      "wymaga": [
+        "napelnij"
+      ],
+      "podpowiedz": "Zdejmij lejek z biurety.",
+      "dlaczego": "Lejek pozostawiony w biurecie może dolewać krople titranta i zafałszować odczyt – miareczkuje się bez lejka.",
+      "sprzet": "statyw",
+      "stanSceny": {
+        "lejek": false
+      },
+      "animacja": "siegnij_gora",
+      "przyklad": "zdejmuję lejek z biurety"
+    },
+    {
+      "id": "pecherz",
+      "opis": "Usunięto pęcherzyk powietrza spod kranika biurety.",
+      "wymagane": [
+        [
+          "pęcherz",
+          "powietrz",
+          "odpowietrz"
+        ]
+      ],
+      "wymaga": [
+        "napelnij"
+      ],
+      "podpowiedz": "Usuń pęcherzyk powietrza spod kranika biurety (spuść trochę titranta).",
+      "dlaczego": "Pęcherz w kraniku zwiększa odczytaną objętość – kryterium: brak pęcherza powietrza w kraniku.",
+      "sprzet": "statyw",
+      "animacja": "kranik",
+      "przyklad": "usuwam pęcherzyk powietrza z kranika"
+    },
+    {
+      "id": "zero",
+      "opis": "Poziom titranta ustawiony na 0 cm³ (menisk dolny).",
+      "wymagane": [
+        [
+          "zero",
+          "zera",
+          "0",
+          "kresk",
+          "menisk",
+          "wyzer",
+          "poziom"
+        ]
+      ],
+      "wykluczajace": [
+        "wag",
+        "odczyt",
+        "objętość"
+      ],
+      "wymaga": [
+        "napelnij"
+      ],
+      "podpowiedz": "Ustaw poziom titranta na zero – dolny menisk na kresce 0.",
+      "dlaczego": "Kryteria: biureta napełniona do poziomu 0 i zachowany menisk dolny (dla roztworów bezbarwnych).",
+      "sprzet": "statyw",
+      "stanSceny": {
+        "biuretaPoziom": 1
+      },
+      "animacja": "kranik",
+      "przyklad": "ustawiam menisk na zero"
+    },
+    {
+      "id": "zglos",
+      "opis": "Zgłoszono gotowość do oceny zestawu – egzaminator sprawdza biuretę.",
+      "wymagane": [
+        [
+          "zgłoś",
+          "zgłasz",
+          "podnieś",
+          "podnos",
+          "gotowoś",
+          "zgłoszenie"
+        ]
+      ],
+      "wymaga": [
+        "napelnij",
+        "lejek",
+        "pecherz",
+        "zero"
+      ],
+      "podpowiedz": "Podnieś rękę i zgłoś gotowość do oceny zestawu do miareczkowania.",
+      "dlaczego": "Polecenie z arkusza – bez zgłoszenia egzaminator nie oceni zestawu, a to osobny rezultat.",
+      "animacja": "reka",
+      "przyklad": "zgłaszam gotowość do oceny"
+    },
+    {
+      "id": "miareczkuj",
+      "opis": "Miareczkowano HCl do zmiany barwy z żółtej na cebulkowopomarańczową.",
+      "wymagane": [
+        [
+          "miareczk",
+          "titruj",
+          "titrac"
+        ]
+      ],
+      "wykluczajace": [
+        "zestaw",
+        "montuj"
+      ],
+      "wymaga": [
+        "zglos",
+        "oranz"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Miareczkuj HCl do zmiany barwy z żółtej na cebulkowopomarańczową.",
+      "dlaczego": "HCO₃⁻ + H⁺ → H₂O + CO₂ – zmiana barwy oranżu oznacza koniec reakcji.",
+      "sprzet": "statyw",
+      "animacja": "miareczkowanie",
+      "stanSceny": {
+        "kolba": "pomaranczowy",
+        "biuretaPoziom": 0.6,
+        "kolbaMiejsce": "biureta"
+      },
+      "przyklad": "miareczkuję HCl do zmiany barwy oranżu"
+    },
+    {
+      "id": "odczyt",
+      "opis": "Odczytano objętość HCl (Vm) zużytego do miareczkowania.",
+      "wymagane": [
+        [
+          "odczyt",
+          "zapis",
+          "notuj",
+          "sprawdz"
+        ],
+        [
+          "objętoś",
+          "biuret",
+          "wynik",
+          "cm3",
+          "ml",
+          "menisk",
+          "zużyt"
+        ]
+      ],
+      "wykluczajace": [
+        "pęcherz",
+        "powietrz",
+        "wag",
+        "papier",
+        "ph"
+      ],
+      "wymaga": [
+        "miareczkuj"
+      ],
+      "podpowiedz": "Odczytaj objętość HCl (Vm) z biurety (dolny menisk).",
+      "dlaczego": "Objętość titranta to dane do obliczeń.",
+      "sprzet": "statyw",
+      "animacja": "odczyt",
+      "przyklad": "odczytuję objętość z biurety"
+    },
+    {
+      "id": "powtorz",
+      "opis": "Wykonano drugie oznaczenie z nową porcją wody.",
+      "wymagane": [
+        [
+          "powtórz",
+          "powtarz",
+          "ponown",
+          "jeszcze",
+          "kolejn",
+          "drug",
+          "dwa razy",
+          "dwa oznacz",
+          "dwukrot",
+          "wykonać dwa",
+          "co najmniej",
+          "równoleg",
+          "następn"
+        ]
+      ],
+      "wymaga": [
+        "odczyt"
+      ],
+      "podpowiedz": "Powtórz oznaczenie z nową porcją wody.",
+      "dlaczego": "Wynik to średnia z dwóch zgodnych oznaczeń.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "stanSceny": {
+        "kolby": 2
+      },
+      "przyklad": "powtarzam oznaczenie drugi raz"
+    },
+    {
+      "id": "odpady",
+      "opis": "Mieszaniny poreakcyjne przelane do pojemnika na odpady ciekłe.",
+      "wymagane": [
+        [
+          "przelej",
+          "przelew",
+          "wylej",
+          "wylew",
+          "zlej",
+          "zlewam",
+          "utyliz",
+          "wyrzuć",
+          "opróżn",
+          "odpad",
+          "pojemnik"
+        ],
+        [
+          "odpad",
+          "pojemnik",
+          "utyliz",
+          "butelk",
+          "mieszanin",
+          "poreakcyj",
+          "roztwor",
+          "resztk",
+          "zawartoś"
+        ]
+      ],
+      "wymaga": [
+        "powtorz"
+      ],
+      "podpowiedz": "Przelej mieszaniny poreakcyjne do pojemnika na odpady ciekłe.",
+      "dlaczego": "Kryterium porządkowania: mieszaniny poreakcyjne w pojemniku na odpady ciekłe do utylizacji – nigdy do zlewu.",
+      "sprzet": "odpady",
+      "animacja": "przelewanie",
+      "stanSceny": {
+        "kolba": "pusta",
+        "zlewka": "pusta",
+        "kolby": 1,
+        "papierek": "brak",
+        "kolbaMiejsce": "stol"
+      },
+      "przyklad": "przelewam mieszaniny poreakcyjne do pojemnika na odpady ciekłe"
+    },
+    {
+      "id": "rozmontuj",
+      "opis": "Zestaw do miareczkowania rozmontowany.",
+      "wymagane": [
+        [
+          "rozmont",
+          "zdemont",
+          "demont",
+          "rozkręć",
+          "rozłóż",
+          "rozbier",
+          "rozebr",
+          "rozkład"
+        ],
+        [
+          "zestaw",
+          "biuret",
+          "statyw"
+        ]
+      ],
+      "wymaga": [
+        "powtorz"
+      ],
+      "podpowiedz": "Rozmontuj zestaw do miareczkowania (resztę titranta z biurety też do odpadów).",
+      "dlaczego": "Kryterium porządkowania: zestaw do miareczkowania rozmontowany.",
+      "sprzet": "statyw",
+      "stanSceny": {
+        "zestaw": false,
+        "biuretaPoziom": 0
+      },
+      "animacja": "montaz",
+      "przyklad": "rozmontowuję zestaw do miareczkowania"
+    },
+    {
+      "id": "myj",
+      "opis": "Szkło laboratoryjne umyte.",
+      "wymagane": [
+        [
+          "umyj",
+          "myj",
+          "myję",
+          "myci",
+          "wypłucz",
+          "wypłuk",
+          "opłucz",
+          "płucz",
+          "płucz"
+        ],
+        [
+          "szkł",
+          "kolb",
+          "zlewk",
+          "biuret",
+          "naczy",
+          "sprzęt",
+          "cylind",
+          "pipet"
+        ]
+      ],
+      "wymaga": [
+        "odpady"
+      ],
+      "podpowiedz": "Umyj szkło laboratoryjne.",
+      "dlaczego": "Kryterium porządkowania: szkło laboratoryjne pozostawione czyste.",
+      "sprzet": "zlew",
+      "animacja": "mycie",
+      "przyklad": "myję szkło laboratoryjne"
+    },
+    {
+      "id": "stol",
+      "opis": "Stół roboczy czysty i suchy.",
+      "wymagane": [
+        [
+          "wytrz",
+          "wycier",
+          "ścier",
+          "przecier",
+          "posprząt",
+          "sprząt",
+          "uporządk",
+          "osusz",
+          "wysusz",
+          "przetrz",
+          "przetar",
+          "porządk",
+          "umyj",
+          "myj",
+          "czyść",
+          "czyszcz"
+        ],
+        [
+          "stół",
+          "stol",
+          "stanowisk",
+          "blat"
+        ]
+      ],
+      "wymaga": [
+        "myj",
+        "rozmontuj"
+      ],
+      "podpowiedz": "Wytrzyj stół i zostaw stanowisko czyste i suche.",
+      "dlaczego": "Kryterium porządkowania: stół roboczy pozostawiony czysty i suchy.",
+      "sprzet": "stol",
+      "animacja": "mycie",
+      "przyklad": "wycieram stół"
+    }
+  ],
+  "bledy": [
+    {
+      "slowa": [
+        "zlew"
+      ],
+      "wykluczajace": [
+        "zlewk",
+        "zlewc",
+        "zlewek",
+        "zlewam",
+        "zlewać",
+        "odpad",
+        "pojemnik",
+        "myj",
+        "myję",
+        "umyj",
+        "płucz",
+        "wypłucz",
+        "mycie"
+      ],
+      "dokladnie": true,
+      "komunikat": "Mieszanin poreakcyjnych nie wylewa się do zlewu – na egzaminie przelewasz je do pojemnika na odpady ciekłe."
+    },
+    {
+      "slowa": [
+        "kanaliz"
+      ],
+      "komunikat": "Odczynników nie wylewa się do kanalizacji – tylko do pojemnika na odpady ciekłe."
+    },
+    {
+      "slowa": [
+        "ustami"
+      ],
+      "dokladnie": true,
+      "komunikat": "Nigdy nie pipetuje się ustami – zawsze gruszka lub pompka do pipet."
+    }
+  ],
+  "scena": {
+    "titrant": [
+      "HCl",
+      "0,1 mol/dm³"
+    ],
+    "wskaznik": [
+      "oranż",
+      "metylowy"
+    ],
+    "odczytBiureta": "v1",
+    "kartaPo": "odczyt"
+  },
+  "karta": {
+    "tytul": "Karta wyników – zasadowość wody",
+    "losuj": [
+      {
+        "id": "Z",
+        "od": 1.0,
+        "do": 6.0
+      },
+      {
+        "id": "v1",
+        "wzor": "Z*100/(0.1*1000)",
+        "szum": 0.04,
+        "krok": 0.05,
+        "miejsca": 2
+      },
+      {
+        "id": "v2",
+        "wzor": "Z*100/(0.1*1000)",
+        "szum": 0.04,
+        "krok": 0.05,
+        "miejsca": 2
+      }
+    ],
+    "odczyty": [
+      {
+        "typ": "info",
+        "etykieta": "Fenoloftaleina",
+        "tekst": "roztwór pozostał bezbarwny"
+      },
+      {
+        "typ": "biureta",
+        "id": "v1",
+        "etykieta": "Biureta – oznaczenie 1 (Vm)"
+      },
+      {
+        "typ": "biureta",
+        "id": "v2",
+        "etykieta": "Biureta – oznaczenie 2 (Vm)"
+      }
+    ],
+    "sekcje": [
+      {
+        "tytul": "Wyniki",
+        "pola": [
+          {
+            "id": "zp",
+            "etykieta": "Zasadowość P =",
+            "szer": "kr",
+            "jednostka": "mmol/dm³"
+          },
+          {
+            "id": "v1",
+            "etykieta": "Vm₁ =",
+            "szer": "kr",
+            "jednostka": "cm³"
+          },
+          {
+            "id": "v2",
+            "etykieta": "Vm₂ =",
+            "szer": "kr",
+            "jednostka": "cm³"
+          },
+          {
+            "id": "vsr",
+            "etykieta": "Vm średnie =",
+            "szer": "kr",
+            "jednostka": "cm³"
+          }
+        ]
+      },
+      {
+        "tytul": "Równanie i obliczenia",
+        "pola": [
+          {
+            "id": "r1",
+            "etykieta": "Reakcja wodorowęglanów z HCl (jonowo):",
+            "szer": "max"
+          },
+          {
+            "id": "zm",
+            "etykieta": "Zasadowość ogólna Zm =",
+            "szer": "kr",
+            "jednostka": "mmol/dm³"
+          },
+          {
+            "id": "tw",
+            "etykieta": "Twardość węglanowa =",
+            "szer": "kr",
+            "jednostka": "mg CaCO₃/dm³"
+          }
+        ]
+      }
+    ],
+    "kryteria": [
+      {
+        "opis": "Zasadowość P = 0 (fenoloftaleina bezbarwna)",
+        "uwaga": "Bezbarwny roztwór – Vp = 0, więc P = 0.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "zp",
+            "wzor": "0",
+            "tol": 0.001
+          }
+        ]
+      },
+      {
+        "opis": "Objętości HCl zgodne z odczytem i ich średnia",
+        "uwaga": "Dolny menisk; średnia z dwóch.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "v1",
+            "wzor": "v1",
+            "tol": 0.05
+          },
+          {
+            "typ": "liczba",
+            "pole": "v2",
+            "wzor": "v2",
+            "tol": 0.05
+          },
+          {
+            "typ": "liczba",
+            "pole": "vsr",
+            "wzor": "sr($v1,$v2)",
+            "tol": 0.026
+          }
+        ]
+      },
+      {
+        "opis": "Równanie reakcji",
+        "uwaga": "HCO₃⁻ + H⁺ → H₂O + CO₂",
+        "sprawdz": [
+          {
+            "typ": "rownanie",
+            "pole": "r1",
+            "lewa": [
+              "hco3",
+              "h"
+            ],
+            "prawa": [
+              "h2o",
+              "co2"
+            ]
+          }
+        ]
+      },
+      {
+        "opis": "Zasadowość ogólna",
+        "uwaga": "Zm = Vm · 0,1 · 1000 / 100.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "zm",
+            "wzor": "$vsr*0.1*1000/100",
+            "tol": 0.006
+          }
+        ],
+        "pokaz": {
+          "wzor": "$vsr*0.1*1000/100",
+          "miejsca": 2,
+          "jednostka": " mmol/dm³"
+        }
+      },
+      {
+        "opis": "Twardość węglanowa",
+        "uwaga": "Zm · 50,04.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "tw",
+            "wzor": "$zm*50.04",
+            "tol": 1.1
+          }
+        ],
+        "pokaz": {
+          "wzor": "$zm*50.04",
+          "miejsca": 0,
+          "jednostka": " mg CaCO₃/dm³"
+        }
+      }
+    ],
+    "rozwiazanie": [
+      "1. Fenoloftaleina została bezbarwna – Vp = 0, więc zasadowość P = 0.",
+      "2. Średnia objętość HCl (do oranżu): ({$v1|2} + {$v2|2}) / 2 = {$vsr|2} cm³.",
+      "3. HCO₃⁻ + H⁺ → H₂O + CO₂ – 1 : 1. HCl: {$vsr|2} · 0,1 = {$vsr*0.1|3} mmol w 100 cm³ wody.",
+      "~100 cm³ — {$vsr*0.1|3} mmol | 1000 cm³ — Zm",
+      "Zm = {$zm|2} mmol/dm³",
+      "4. Twardość węglanowa: 1 mmol/dm³ zasadowości odpowiada 50,04 mg CaCO₃: {$zm|2} · 50,04 = {$tw|0} mg CaCO₃/dm³."
+    ]
+  }
+}

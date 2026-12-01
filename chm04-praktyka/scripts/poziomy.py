@@ -940,6 +940,274 @@ P = {
 zapisz('17-spektrofotometria-bialko.json', P)
 print('ok 12-17')
 
+# ═════════════════════════ Badanie wody (środowiskowe) – CHM.04.4 efekty 8–9: wskaźniki jakości wody, ocena według norm
+G_WODA = 'Badanie wody (środowiskowe)'
+UWAGA_W = 'Zadanie przewidywane: podstawa programowa 2019 (CHM.04.4, efekty 8–9) wymaga analiz fizykochemicznych wody i oceny jej jakości według norm, a stanowisko CKE ma pH-metr i konduktometr. Wartości norm: rozporządzenie Ministra Zdrowia w sprawie jakości wody przeznaczonej do spożycia przez ludzi. Procedura jest typowa, a nie przepisana z arkusza.'
+
+def zad_w(tresc, proc):
+    return [{'tytul': 'Zadanie egzaminacyjne', 'tresc': tresc}, {'tytul': 'Procedura', 'tresc': proc}, {'tytul': 'Skąd ten poziom', 'tresc': UWAGA_W}]
+
+def pip_w(id, V, wymaga=None, wykl=None, kolor='bezbarwny', ktora=''):
+    return K(id, f'Do kolby stożkowej odmierzono pipetą {V} cm³ badanej wody{ktora}.', PIPETA + f';{V}|wod|próbk', f'Odmierz pipetą {V} cm³ badanej wody do kolby stożkowej 250 cm³{ktora}.', 'Objętość próbki jest w mianowniku wzoru – musi być odmierzona pipetą jednomiarową.', f'odmierzam pipetą {V} cm3 badanej wody do kolby stożkowej', 'kolba', 'pipetowanie', wymaga or [], True, wykl=wykl, stan={'kolba': kolor})
+
+def dod_w(id, opis, slowa, pod, dla, prz, wymaga, kolor=None, wykl=None, anim='pipetowanie'):
+    return K(id, opis, slowa, pod, dla, prz, 'kolba', anim, wymaga, True, wykl=wykl, stan={'kolba': kolor} if kolor else None)
+
+def miar_w(id, kolor, opis, pod, dla, prz, wymaga, poziom=0.6):
+    return K(id, opis, 'miareczk|titruj|titrac', pod, dla, prz, 'statyw', 'miareczkowanie', wymaga, True, wykl='zestaw|montuj', stan={'kolba': kolor, 'biuretaPoziom': poziom, 'kolbaMiejsce': 'biureta'})
+
+def odczyt_w(id, co, wymaga):
+    return K(id, f'Odczytano objętość {co} zużytego do miareczkowania.', 'odczyt|zapis|notuj|sprawdz;objętoś|biuret|wynik|cm3|ml|menisk|zużyt', f'Odczytaj objętość {co} z biurety (dolny menisk).', 'Objętość titranta to dane do obliczeń.', 'odczytuję objętość z biurety', 'statyw', 'odczyt', wymaga, wykl='pęcherz|powietrz|wag|papier|ph')
+
+def powt_w(wymaga, opis='Wykonano drugie oznaczenie z nową porcją wody.'):
+    return K('powtorz', opis, 'powtórz|powtarz|ponown|jeszcze|kolejn|drug|dwa razy|dwa oznacz|dwukrot|wykonać dwa|co najmniej|równoleg|następn', 'Powtórz oznaczenie z nową porcją wody.', 'Wynik to średnia z dwóch zgodnych oznaczeń.', 'powtarzam oznaczenie drugi raz', 'kolba', 'pipetowanie', wymaga, stan={'kolby': 2})
+
+def norma(et, t): return info(et, t)
+
+# ───────────────────────── 18. Twardość ogólna
+P = {
+ 'id': '18-woda-twardosc', 'grupa': G_WODA, 'tytul': 'Twardość ogólna wody', 'zrodlo': 'Poziom przewidywany – badanie wody', 'metoda': 'Kompleksometria – EDTA, czerń eriochromowa T, bufor amonowy pH 10', 'czasMinut': 180,
+ 'protokol': zad_w(
+  'Korzystając z zamieszczonej procedury, oznacz twardość ogólną badanej wody metodą kompleksometryczną.\nWykonaj dwa oznaczenia. Wynik podaj w mmol/dm³, w mg CaCO₃/dm³ oraz w stopniach niemieckich (°n). Oceń, czy woda spełnia wymaganie dla wody do spożycia: 60–500 mg CaCO₃/dm³.\nWyniki, równanie reakcji, obliczenia i ocenę zapisz w karcie wyników.\nPamiętaj o zasadach bhp – bufor amonowy dodawaj pod włączonym dygestorium. Po pracy uporządkuj stanowisko.\nCzas na wykonanie zadania: 180 minut.\nOcenie podlegać będą:\n- przebieg oznaczenia (pipetowanie próbki, dodanie buforu i wskaźnika, miareczkowanie do zmiany barwy),\n- dokumentacja wyników i obliczeń – karta wyników,\n- uporządkowane stanowisko pracy.',
+  '1. Do kolby stożkowej 250 cm³ odmierzyć pipetą 100 cm³ badanej wody.\n2. Pod dygestorium dodać 5 cm³ buforu amonowego (pH 10) i szczyptę czerni eriochromowej T – roztwór winnoczerwony.\n3. Miareczkować roztworem EDTA o stężeniu 0,02 mol/dm³ do zmiany barwy z winnoczerwonej na niebieską.\n4. Oznaczenie wykonać dwa razy.\nObliczenia\nT = (V · c · 1000) / Vp [mmol/dm³]\n- V – średnia objętość EDTA [cm³]\n- c – stężenie EDTA, 0,02 mol/dm³\n- Vp – objętość próbki, 100 cm³\nT [mg CaCO₃/dm³] = T [mmol/dm³] · 100,09\nT [°n] = T [mmol/dm³] · 5,6\nWyniki z dokładnością do 0,01 mmol/dm³, 1 mg/dm³ i 0,1 °n.'),
+ 'kroki': [
+  pip_w('pipeta', 100, wykl='bufor|czerń|edta'),
+  dod_w('bufor', 'Pod dygestorium dodano 5 cm³ buforu amonowego pH 10.', 'bufor|amonow|amoniak', 'Dodaj 5 cm³ buforu amonowego pH 10 – pod włączonym dygestorium.', 'Kompleksy Ca i Mg z EDTA są trwałe w pH ok. 10; amoniak ma drażniące opary.', 'dodaję 5 cm3 buforu amonowego pod dygestorium', ['pipeta'], anim='przelewanie'),
+  dod_w('czern', 'Dodano szczyptę czerni eriochromowej T – roztwór winnoczerwony.', 'czerń|czerni|eriochrom|wskaźnik', 'Dodaj szczyptę czerni eriochromowej T.', 'Wskaźnik z jonami Ca²⁺ i Mg²⁺ jest winnoczerwony, wolny – niebieski.', 'dodaję szczyptę czerni eriochromowej T', ['bufor'], kolor='czerwony'),
+  *zestaw('EDTA 0,02 mol/dm³'),
+  miar_w('miareczkuj', 'niebieski', 'Miareczkowano EDTA do zmiany barwy z winnoczerwonej na niebieską.', 'Miareczkuj roztworem EDTA do zmiany barwy na niebieską.', 'EDTA wiąże Ca²⁺ i Mg²⁺ – gdy zabraknie jonów, wskaźnik wraca do barwy niebieskiej.', 'miareczkuję EDTA do niebieskiej barwy', ['zglos', 'czern']),
+  odczyt_w('odczyt', 'EDTA', ['miareczkuj']),
+  powt_w(['odczyt']),
+  *porzadki(['powtorz'], waga=False),
+ ],
+ 'bledy': BLEDY,
+ 'scena': {'titrant': ['EDTA', '0,02 mol/dm³'], 'wskaznik': ['czerń', 'eriochromowa T'], 'odczytBiureta': 'v1', 'kartaPo': 'odczyt'},
+ 'karta': {
+  'tytul': 'Karta wyników – twardość ogólna wody',
+  'losuj': [{'id': 'T', 'od': 1.2, 'do': 5.6}] + [{'id': f'v{i}', 'wzor': 'T*100/(0.02*1000)', 'szum': 0.05, 'krok': 0.05, 'miejsca': 2} for i in (1, 2)],
+  'odczyty': [biur('v1', 'Biureta – oznaczenie 1'), biur('v2', 'Biureta – oznaczenie 2'), norma('Wymaganie dla wody do spożycia', '60–500 mg CaCO₃/dm³')],
+  'sekcje': [
+   {'tytul': 'Wyniki miareczkowania', 'pola': [pole('v1', 'V₁ EDTA =', 'cm³', 'kr'), pole('v2', 'V₂ EDTA =', 'cm³', 'kr'), pole('vsr', 'V średnie =', 'cm³', 'kr')]},
+   {'tytul': 'Równanie reakcji', 'opis': 'EDTA zapisz jako H₂Y²⁻ (jon), np. Ca²⁺ + H₂Y²⁻ → …', 'pola': [pole('r1', 'Reakcja jonów wapnia z EDTA:', szer='max')]},
+   {'tytul': 'Obliczenia i ocena', 'pola': [pole('tm', 'Twardość ogólna T =', 'mmol/dm³', 'kr'), pole('tc', 'T =', 'mg CaCO₃/dm³', 'kr'), pole('tn', 'T =', '°n', 'kr'), pole('wniosek', 'Woda (spełnia / nie spełnia) wymaganie:', szer='dl')]}],
+  'brudnopis': ['1 mol EDTA wiąże 1 mol jonów Ca²⁺ lub Mg²⁺.'],
+  'kryteria': [
+   kr('Objętości EDTA zgodne z odczytem', 'Dolny menisk, ±0,05 cm³.', liczba('v1', 'v1', 0.05), liczba('v2', 'v2', 0.05)),
+   kr('Średnia objętość (wyniki różnią się najwyżej o 0,2 cm³)', 'Średnia z dwóch oznaczeń.', {'typ': 'rozrzut', 'pola': ['v1', 'v2'], 'max': 0.2}, liczba('vsr', 'sr($v1,$v2)', 0.026)),
+   kr('Równanie reakcji kompleksowania', 'Ca²⁺ + H₂Y²⁻ → CaY²⁻ + 2H⁺', rown('r1', ['ca', 'h2y'], ['cay', '2h'])),
+   kr('Twardość w mmol/dm³', 'T = V · 0,02 · 1000 / 100.', liczba('tm', '$vsr*0.02*1000/100', 0.006), pokaz=('$vsr*0.02*1000/100', 2, ' mmol/dm³')),
+   kr('Twardość w mg CaCO₃/dm³', 'Pomnóż mmol/dm³ przez 100,09.', liczba('tc', '$tm*100.09', 1.1), pokaz=('$tm*100.09', 0, ' mg/dm³')),
+   kr('Twardość w °n', 'Pomnóż mmol/dm³ przez 5,6.', liczba('tn', '$tm*5.6', 0.06), pokaz=('$tm*5.6', 1, ' °n')),
+   kr('Ocena spójna z wynikiem (60–500 mg CaCO₃/dm³)', 'Porównaj z zakresem.', {'typ': 'wybor', 'pole': 'wniosek', 'wzor': 'min($tc-60,500-$tc)+0.000001', 'tak': ['spełnia'], 'nie': ['nie spełnia']}),
+  ]},
+}
+zapisz('18-woda-twardosc.json', P)
+
+# ───────────────────────── 19. Twardość wapniowa i magnezowa
+P = {
+ 'id': '19-woda-wapn-magnez', 'grupa': G_WODA, 'tytul': 'Wapń i magnez w wodzie', 'zrodlo': 'Poziom przewidywany – badanie wody', 'metoda': 'Kompleksometria – twardość ogólna (czerń eriochromowa T) i wapniowa (mureksyd, pH 12)', 'czasMinut': 180,
+ 'protokol': zad_w(
+  'Korzystając z zamieszczonej procedury, oznacz w badanej wodzie twardość ogólną i twardość wapniową, a następnie oblicz zawartość wapnia i magnezu w mg/dm³.\nWykonaj po jednym oznaczeniu każdego rodzaju (próbki po 50 cm³). Oceń, czy zawartość magnezu nie przekracza 125 mg/dm³ (wartość dopuszczalna dla wody do spożycia).\nWyniki, obliczenia i ocenę zapisz w karcie wyników.\nPamiętaj o zasadach bhp – NaOH jest żrący, bufor amonowy dodawaj pod dygestorium.\nCzas na wykonanie zadania: 180 minut.',
+  '1. Twardość ogólna: do kolby odmierzyć pipetą 50 cm³ wody, dodać 2 cm³ buforu amonowego pH 10 i szczyptę czerni eriochromowej T. Miareczkować EDTA 0,02 mol/dm³ do barwy niebieskiej (V₁).\n2. Twardość wapniowa: do drugiej kolby odmierzyć 50 cm³ wody, dodać 2 cm³ NaOH 2 mol/dm³ (pH ok. 12 – magnez wytrąca się jako Mg(OH)₂) i szczyptę mureksydu. Miareczkować EDTA do zmiany barwy z różowej na fioletową (V₂).\nObliczenia\nCa [mg/dm³] = V₂ · 0,02 · 40,08 · 1000 / 50\nMg [mg/dm³] = (V₁ − V₂) · 0,02 · 24,31 · 1000 / 50\nWyniki z dokładnością do 0,1 mg/dm³.'),
+ 'kroki': [
+  pip_w('pipeta', 50, wykl='bufor|czerń|edta|naoh|mureksyd|drug'),
+  dod_w('bufor', 'Pod dygestorium dodano 2 cm³ buforu amonowego pH 10.', 'bufor|amonow|amoniak', 'Dodaj 2 cm³ buforu amonowego pH 10 – pod dygestorium.', 'W pH 10 EDTA wiąże jednocześnie wapń i magnez – to twardość ogólna.', 'dodaję 2 cm3 buforu amonowego pod dygestorium', ['pipeta'], anim='przelewanie'),
+  dod_w('czern', 'Dodano czerń eriochromową T – roztwór winnoczerwony.', 'czerń|czerni|eriochrom', 'Dodaj szczyptę czerni eriochromowej T.', 'Czerń eriochromowa T reaguje z Mg²⁺ i Ca²⁺.', 'dodaję szczyptę czerni eriochromowej T', ['bufor'], kolor='czerwony'),
+  *zestaw('EDTA 0,02 mol/dm³'),
+  miar_w('miareczkuj', 'niebieski', 'Miareczkowano EDTA do barwy niebieskiej (twardość ogólna, V₁).', 'Miareczkuj EDTA do zmiany barwy na niebieską.', 'Niebieska barwa – wszystkie jony Ca²⁺ i Mg²⁺ związane przez EDTA.', 'miareczkuję EDTA do niebieskiej barwy', ['zglos', 'czern'], 0.7),
+  odczyt_w('odczyt', 'EDTA (V₁)', ['miareczkuj']),
+  K('pipeta2', 'Do drugiej kolby odmierzono pipetą 50 cm³ badanej wody.', PIPETA + '|drug;50|wod|próbk|kolb', 'Odmierz pipetą 50 cm³ wody do drugiej kolby stożkowej.', 'Twardość wapniową oznacza się w osobnej porcji wody.', 'odmierzam pipetą 50 cm3 wody do drugiej kolby', 'kolba', 'pipetowanie', ['odczyt'], True, wykl='bufor|czerń', stan={'kolba': 'bezbarwny', 'kolby': 2}),
+  dod_w('naoh', 'Dodano 2 cm³ NaOH 2 mol/dm³ – pH ok. 12, magnez wytrącony jako Mg(OH)₂.', 'naoh|wodorotlen|zasad', 'Dodaj 2 cm³ roztworu NaOH 2 mol/dm³.', 'W pH 12 magnez wytrąca się jako Mg(OH)₂ i EDTA wiąże już tylko wapń.', 'dodaję 2 cm3 NaOH 2 mol/dm3', ['pipeta2'], anim='przelewanie'),
+  dod_w('mureksyd', 'Dodano szczyptę mureksydu – roztwór różowy.', 'mureksyd|wskaźnik', 'Dodaj szczyptę mureksydu.', 'Mureksyd z Ca²⁺ jest różowy, wolny (pH 12) – fioletowy.', 'dodaję szczyptę mureksydu', ['naoh'], kolor='rozowy'),
+  miar_w('miareczkuj2', 'fioletowy', 'Miareczkowano EDTA do zmiany barwy z różowej na fioletową (twardość wapniowa, V₂).', 'Miareczkuj EDTA do zmiany barwy z różowej na fioletową.', 'Fioletowa barwa – cały wapń związany przez EDTA.', 'miareczkuję drugą próbkę do fioletowej barwy', ['mureksyd'], 0.45),
+  odczyt_w('odczyt2', 'EDTA (V₂)', ['miareczkuj2']) | {'id': 'odczyt2'},
+  *porzadki(['odczyt2'], waga=False),
+ ],
+ 'bledy': BLEDY,
+ 'scena': {'titrant': ['EDTA', '0,02 mol/dm³'], 'wskaznik': ['mureksyd', 'czerń ET'], 'odczytBiureta': 'v1', 'kartaPo': 'odczyt'},
+ 'karta': {
+  'tytul': 'Karta wyników – wapń i magnez',
+  'losuj': [{'id': 'ca', 'od': 30, 'do': 110}, {'id': 'mg', 'od': 8, 'do': 40}, {'id': 'v2', 'wzor': 'ca*50/(0.02*40.08*1000)', 'szum': 0.04, 'krok': 0.05, 'miejsca': 2}, {'id': 'v1', 'wzor': 'v2+mg*50/(0.02*24.31*1000)', 'szum': 0.04, 'krok': 0.05, 'miejsca': 2}],
+  'odczyty': [biur('v1', 'Biureta – twardość ogólna (V₁)'), biur('v2', 'Biureta – twardość wapniowa (V₂)'), norma('Magnez – wartość dopuszczalna', '125 mg/dm³')],
+  'sekcje': [{'tytul': 'Wyniki i obliczenia', 'pola': [pole('v1', 'V₁ (ogólna) =', 'cm³', 'kr'), pole('v2', 'V₂ (wapniowa) =', 'cm³', 'kr'), pole('ca', 'Wapń =', 'mg/dm³', 'kr'), pole('mg', 'Magnez =', 'mg/dm³', 'kr'), pole('wniosek', 'Zawartość magnezu (spełnia / nie spełnia) wymaganie:', szer='dl')]}],
+  'kryteria': [
+   kr('Objętości V₁ i V₂ zgodne z odczytem', 'Dolny menisk.', liczba('v1', 'v1', 0.05), liczba('v2', 'v2', 0.05)),
+   kr('Zawartość wapnia', 'Ca = V₂ · 0,02 · 40,08 · 1000 / 50.', liczba('ca', '$v2*0.02*40.08*1000/50', 0.6), miejsca('ca', 1), pokaz=('$v2*0.02*40.08*1000/50', 1, ' mg/dm³')),
+   kr('Zawartość magnezu (z różnicy V₁ − V₂)', 'Mg = (V₁ − V₂) · 0,02 · 24,31 · 1000 / 50.', liczba('mg', '($v1-$v2)*0.02*24.31*1000/50', 0.6), miejsca('mg', 1), pokaz=('($v1-$v2)*0.02*24.31*1000/50', 1, ' mg/dm³')),
+   kr('Ocena spójna z wynikiem (Mg ≤ 125 mg/dm³)', 'Porównaj z wartością dopuszczalną.', {'typ': 'wybor', 'pole': 'wniosek', 'wzor': '125-$mg+0.000001', 'tak': ['spełnia'], 'nie': ['nie spełnia']}),
+  ]},
+}
+zapisz('19-woda-wapn-magnez.json', P)
+
+# ───────────────────────── 20. Zasadowość (P i M) – twardość węglanowa
+P = {
+ 'id': '20-woda-zasadowosc', 'grupa': G_WODA, 'tytul': 'Zasadowość wody', 'zrodlo': 'Poziom przewidywany – badanie wody', 'metoda': 'Alkacymetria – zasadowość wobec fenoloftaleiny (P) i oranżu metylowego (M), HCl 0,1 mol/dm³', 'czasMinut': 180,
+ 'protokol': zad_w(
+  'Korzystając z zamieszczonej procedury, oznacz zasadowość badanej wody wobec fenoloftaleiny (P) i wobec oranżu metylowego (M, zasadowość ogólna). Na podstawie zasadowości ogólnej oblicz twardość węglanową w mg CaCO₃/dm³.\nWykonaj dwa oznaczenia. Wyniki, równanie reakcji i obliczenia zapisz w karcie wyników.\nPamiętaj o zasadach bhp. Po pracy uporządkuj stanowisko.\nCzas na wykonanie zadania: 180 minut.',
+  '1. Do kolby stożkowej odmierzyć pipetą 100 cm³ badanej wody, dodać 3 krople fenoloftaleiny. Jeśli pojawi się różowe zabarwienie, miareczkować HCl 0,1 mol/dm³ do odbarwienia (Vp). Jeśli roztwór pozostaje bezbarwny – zasadowość P = 0.\n2. Do tej samej próbki dodać 3 krople oranżu metylowego (barwa żółta) i miareczkować HCl do zmiany barwy na cebulkowopomarańczową. Vm – całkowita objętość HCl.\n3. Oznaczenie wykonać dwa razy.\nObliczenia\nZp = Vp · 0,1 · 1000 / 100 [mmol/dm³]\nZm = Vm · 0,1 · 1000 / 100 [mmol/dm³]\nTwardość węglanowa [mg CaCO₃/dm³] = Zm · 50,04\nWyniki z dokładnością do 0,01 mmol/dm³ i 1 mg/dm³.'),
+ 'kroki': [
+  pip_w('pipeta', 100, wykl='fenol|oranż|hcl'),
+  dod_w('fenol', 'Dodano 3 krople fenoloftaleiny – roztwór bezbarwny, więc zasadowość P = 0.', 'fenoloft', 'Dodaj 3 krople fenoloftaleiny i sprawdź barwę.', 'Bezbarwny roztwór oznacza pH < 8,3 – brak węglanów i wodorotlenków, P = 0.', 'dodaję 3 krople fenoloftaleiny', ['pipeta']),
+  dod_w('oranz', 'Dodano 3 krople oranżu metylowego – roztwór żółty.', 'oranż|metyl', 'Dodaj 3 krople oranżu metylowego.', 'Oranż zmienia barwę w pH ok. 4,3 – wtedy cały HCO₃⁻ jest zobojętniony.', 'dodaję 3 krople oranżu metylowego', ['fenol'], kolor='zolty'),
+  *zestaw('HCl 0,1 mol/dm³'),
+  miar_w('miareczkuj', 'pomaranczowy', 'Miareczkowano HCl do zmiany barwy z żółtej na cebulkowopomarańczową.', 'Miareczkuj HCl do zmiany barwy z żółtej na cebulkowopomarańczową.', 'HCO₃⁻ + H⁺ → H₂O + CO₂ – zmiana barwy oranżu oznacza koniec reakcji.', 'miareczkuję HCl do zmiany barwy oranżu', ['zglos', 'oranz']),
+  odczyt_w('odczyt', 'HCl (Vm)', ['miareczkuj']),
+  powt_w(['odczyt']),
+  *porzadki(['powtorz'], waga=False),
+ ],
+ 'bledy': BLEDY,
+ 'scena': {'titrant': ['HCl', '0,1 mol/dm³'], 'wskaznik': ['oranż', 'metylowy'], 'odczytBiureta': 'v1', 'kartaPo': 'odczyt'},
+ 'karta': {
+  'tytul': 'Karta wyników – zasadowość wody',
+  'losuj': [{'id': 'Z', 'od': 1.0, 'do': 6.0}] + [{'id': f'v{i}', 'wzor': 'Z*100/(0.1*1000)', 'szum': 0.04, 'krok': 0.05, 'miejsca': 2} for i in (1, 2)],
+  'odczyty': [info('Fenoloftaleina', 'roztwór pozostał bezbarwny'), biur('v1', 'Biureta – oznaczenie 1 (Vm)'), biur('v2', 'Biureta – oznaczenie 2 (Vm)')],
+  'sekcje': [
+   {'tytul': 'Wyniki', 'pola': [pole('zp', 'Zasadowość P =', 'mmol/dm³', 'kr'), pole('v1', 'Vm₁ =', 'cm³', 'kr'), pole('v2', 'Vm₂ =', 'cm³', 'kr'), pole('vsr', 'Vm średnie =', 'cm³', 'kr')]},
+   {'tytul': 'Równanie i obliczenia', 'pola': [pole('r1', 'Reakcja wodorowęglanów z HCl (jonowo):', szer='max'), pole('zm', 'Zasadowość ogólna Zm =', 'mmol/dm³', 'kr'), pole('tw', 'Twardość węglanowa =', 'mg CaCO₃/dm³', 'kr')]}],
+  'kryteria': [
+   kr('Zasadowość P = 0 (fenoloftaleina bezbarwna)', 'Bezbarwny roztwór – Vp = 0, więc P = 0.', liczba('zp', '0', 0.001)),
+   kr('Objętości HCl zgodne z odczytem i ich średnia', 'Dolny menisk; średnia z dwóch.', liczba('v1', 'v1', 0.05), liczba('v2', 'v2', 0.05), liczba('vsr', 'sr($v1,$v2)', 0.026)),
+   kr('Równanie reakcji', 'HCO₃⁻ + H⁺ → H₂O + CO₂', rown('r1', ['hco3', 'h'], ['h2o', 'co2'])),
+   kr('Zasadowość ogólna', 'Zm = Vm · 0,1 · 1000 / 100.', liczba('zm', '$vsr*0.1*1000/100', 0.006), pokaz=('$vsr*0.1*1000/100', 2, ' mmol/dm³')),
+   kr('Twardość węglanowa', 'Zm · 50,04.', liczba('tw', '$zm*50.04', 1.1), pokaz=('$zm*50.04', 0, ' mg CaCO₃/dm³')),
+  ]},
+}
+zapisz('20-woda-zasadowosc.json', P)
+
+# ───────────────────────── 21. Kwasowość
+P = {
+ 'id': '21-woda-kwasowosc', 'grupa': G_WODA, 'tytul': 'Kwasowość wody', 'zrodlo': 'Poziom przewidywany – badanie wody', 'metoda': 'Alkacymetria – kwasowość mineralna (oranż metylowy) i ogólna (fenoloftaleina), NaOH 0,05 mol/dm³', 'czasMinut': 180,
+ 'protokol': zad_w(
+  'Korzystając z zamieszczonej procedury, oznacz kwasowość mineralną i ogólną badanej wody.\nWykonaj dwa oznaczenia kwasowości ogólnej. Wyniki, obliczenia i wniosek zapisz w karcie wyników.\nPamiętaj o zasadach bhp. Po pracy uporządkuj stanowisko.\nCzas na wykonanie zadania: 180 minut.',
+  '1. Do kolby stożkowej odmierzyć pipetą 100 cm³ badanej wody, dodać 3 krople oranżu metylowego. Barwa żółta oznacza brak kwasowości mineralnej (Km = 0).\n2. Do drugiej porcji 100 cm³ wody dodać 5 kropli fenoloftaleiny i miareczkować NaOH 0,05 mol/dm³ do słabo różowego zabarwienia, utrzymującego się 30 sekund (V).\n3. Oznaczenie kwasowości ogólnej wykonać dwa razy.\nObliczenia\nKo = V · 0,05 · 1000 / 100 [mmol/dm³]\nWynik z dokładnością do 0,01 mmol/dm³.'),
+ 'kroki': [
+  pip_w('pipeta', 100, wykl='fenol|oranż|naoh'),
+  dod_w('oranz', 'Dodano oranż metylowy – barwa żółta, kwasowość mineralna Km = 0.', 'oranż|metyl', 'Dodaj 3 krople oranżu metylowego i oceń barwę.', 'Żółta barwa (pH > 4,3) – w wodzie nie ma mocnych kwasów mineralnych.', 'dodaję 3 krople oranżu metylowego', ['pipeta'], kolor='zolty'),
+  K('pipeta2', 'Do drugiej kolby odmierzono pipetą 100 cm³ badanej wody.', PIPETA + '|drug;100|wod|próbk|kolb', 'Odmierz pipetą 100 cm³ wody do drugiej kolby stożkowej.', 'Kwasowość ogólną oznacza się w osobnej porcji.', 'odmierzam pipetą 100 cm3 wody do drugiej kolby', 'kolba', 'pipetowanie', ['oranz'], True, wykl='oranż|fenol', stan={'kolba': 'bezbarwny', 'kolby': 2}),
+  dod_w('fenol', 'Dodano 5 kropli fenoloftaleiny – roztwór bezbarwny.', 'fenoloft', 'Dodaj 5 kropli fenoloftaleiny.', 'Fenoloftaleina zmienia barwę w pH ok. 8,3 – wtedy zobojętnione są wszystkie kwasy, także CO₂.', 'dodaję 5 kropli fenoloftaleiny', ['pipeta2']),
+  *zestaw('NaOH 0,05 mol/dm³'),
+  miar_w('miareczkuj', 'rozowy', 'Miareczkowano NaOH do słabo różowej barwy utrzymującej się 30 s.', 'Miareczkuj NaOH do słabo różowej barwy utrzymującej się 30 sekund.', 'CO₂ + OH⁻ → HCO₃⁻ – różowa barwa oznacza nadmiar zasady.', 'miareczkuję NaOH do różowej barwy', ['zglos', 'fenol']),
+  odczyt_w('odczyt', 'NaOH', ['miareczkuj']),
+  powt_w(['odczyt']),
+  *porzadki(['powtorz'], waga=False),
+ ],
+ 'bledy': BLEDY,
+ 'scena': {'titrant': ['NaOH', '0,05 mol/dm³'], 'wskaznik': ['fenoloftaleina', '1%'], 'odczytBiureta': 'v1', 'kartaPo': 'odczyt'},
+ 'karta': {
+  'tytul': 'Karta wyników – kwasowość wody',
+  'losuj': [{'id': 'K', 'od': 0.2, 'do': 1.6}] + [{'id': f'v{i}', 'wzor': 'K*100/(0.05*1000)', 'szum': 0.04, 'krok': 0.05, 'miejsca': 2} for i in (1, 2)],
+  'odczyty': [info('Oranż metylowy', 'barwa żółta'), biur('v1', 'Biureta – oznaczenie 1'), biur('v2', 'Biureta – oznaczenie 2')],
+  'sekcje': [{'tytul': 'Wyniki i obliczenia', 'pola': [pole('km', 'Kwasowość mineralna Km =', 'mmol/dm³', 'kr'), pole('v1', 'V₁ NaOH =', 'cm³', 'kr'), pole('v2', 'V₂ NaOH =', 'cm³', 'kr'), pole('vsr', 'V średnie =', 'cm³', 'kr'), pole('ko', 'Kwasowość ogólna Ko =', 'mmol/dm³', 'kr')]}],
+  'kryteria': [
+   kr('Kwasowość mineralna = 0 (oranż żółty)', 'Żółta barwa oranżu – brak kwasów mineralnych.', liczba('km', '0', 0.001)),
+   kr('Objętości NaOH zgodne z odczytem i średnia', 'Dolny menisk; średnia z dwóch.', liczba('v1', 'v1', 0.05), liczba('v2', 'v2', 0.05), liczba('vsr', 'sr($v1,$v2)', 0.026)),
+   kr('Kwasowość ogólna z dokładnością do 0,01', 'Ko = V · 0,05 · 1000 / 100.', liczba('ko', '$vsr*0.05*1000/100', 0.006), miejsca('ko', 2), pokaz=('$vsr*0.05*1000/100', 2, ' mmol/dm³')),
+  ]},
+}
+zapisz('21-woda-kwasowosc.json', P)
+
+# ───────────────────────── 22. pH i przewodność
+P = {
+ 'id': '22-woda-ph-przewodnosc', 'grupa': G_WODA, 'tytul': 'pH i przewodność wody', 'zrodlo': 'Poziom przewidywany – badanie wody', 'metoda': 'Potencjometria i konduktometria – kalibracja pH-metru, pomiar pH, przewodności i temperatury', 'czasMinut': 180,
+ 'protokol': zad_w(
+  'Korzystając z zamieszczonej procedury, skalibruj pH-metr, zmierz pH, przewodność elektrolityczną właściwą i temperaturę badanej wody. Oceń jakość wody według wymagań dla wody do spożycia: pH 6,5–9,5; przewodność do 2500 µS/cm.\nWyniki i ocenę zapisz w karcie wyników.\nPamiętaj o zasadach bhp. Po pracy elektrody opłucz wodą destylowaną, mierniki wyłącz i uporządkuj stanowisko.\nCzas na wykonanie zadania: 180 minut.',
+  '1. Włączyć miernik. Skalibrować pH-metr buforami pH 7,00 i 4,00 (elektrodę między buforami opłukać wodą destylowaną i osuszyć bibułą).\n2. Do zlewki 100 cm³ odmierzyć ok. 50 cm³ badanej wody. Opłukaną elektrodę zanurzyć w próbce, odczekać do ustalenia wskazania i odczytać pH. Pomiar wykonać trzy razy (wyjmując i ponownie zanurzając elektrodę).\n3. Opłukać elektrodę konduktometryczną, zanurzyć w próbce i odczytać przewodność [µS/cm] oraz temperaturę.\n4. Elektrody opłukać wodą destylowaną, mierniki wyłączyć.\nObliczenia\npH – średnia z trzech pomiarów, z dokładnością do 0,01.'),
+ 'kroki': [
+  K('wlacz', 'Włączono miernik pH/przewodności.', 'włącz|uruchom;miernik|pehametr|ph-metr|phmetr|konduktometr|ph', 'Włącz miernik.', 'Miernik musi się ustabilizować przed kalibracją.', 'włączam pehametr', 'zlewka', 'przycisk', wykl='=wyłącz'),
+  K('kalibracja', 'pH-metr skalibrowano buforami pH 7,00 i 4,00, opłukując elektrodę między buforami.', 'kalibr|wzorcuj|skalibr|bufor', 'Skalibruj pH-metr buforami pH 7,00 i 4,00; między buforami opłucz i osusz elektrodę.', 'Bez kalibracji wskazanie pH-metru może być obarczone błędem.', 'kalibruję pehametr buforami pH 7 i 4', 'zlewka', 'siegnij', ['wlacz']),
+  K('elektroda1', 'Elektrodę opłukano wodą destylowaną i osuszono bibułą.', 'przemy|opłucz|opłuk|płucz|spłucz|osusz;elektrod', 'Opłucz elektrodę wodą destylowaną i osusz bibułą.', 'Resztki buforu zmieniłyby pH próbki.', 'opłukuję elektrodę wodą destylowaną i osuszam bibułą', 'zlewka', 'siegnij', ['kalibracja'], wykl='konduktometr|przewodn|po pomiar'),
+  K('ph', 'Do zlewki odmierzono ok. 50 cm³ wody, zanurzono elektrodę i odczytano pH (trzy pomiary).', 'zmierz|mierz|pomiar|zanurz|odczyt|sprawdz|odmierz;ph|elektrod|pehametr|wod|zlewk', 'Odmierz do zlewki ok. 50 cm³ wody, zanurz elektrodę i odczytaj pH – trzy razy.', 'Kryterium: zanurzył elektrodę w próbce; wynik zapisujesz w karcie.', 'odmierzam 50 cm3 wody do zlewki i mierzę pH', 'zlewka', 'siegnij', ['elektroda1'], wykl='przewodn|konduktometr|kalibr|bufor|opłucz|osusz', stan={'zlewka': 'roztwor'}),
+  K('przewodnosc', 'Elektrodę konduktometryczną opłukano, zanurzono w próbce i odczytano przewodność oraz temperaturę.', 'zmierz|mierz|pomiar|zanurz|odczyt|sprawdz;przewodn|konduktometr|µs|us|ms', 'Opłucz elektrodę konduktometryczną, zanurz w próbce i odczytaj przewodność i temperaturę.', 'Przewodność mówi o ilości rozpuszczonych soli w wodzie.', 'mierzę przewodność konduktometrem', 'zlewka', 'siegnij', ['ph']),
+  K('elektroda2', 'Elektrody opłukano wodą destylowaną, mierniki wyłączono.', '=wyłącz|=odłącz|przemy|opłucz|opłuk|płucz|spłucz;elektrod|miernik|pehametr|konduktometr', 'Opłucz elektrody wodą destylowaną i wyłącz mierniki.', 'Elektrodę pH przechowuje się w roztworze KCl – nie może wyschnąć.', 'opłukuję elektrody i wyłączam mierniki', 'zlewka', 'siegnij', ['przewodnosc']),
+  W('odpady', 'przelewam roztwory do pojemnika na odpady ciekłe', wymaga=['elektroda2']), W('myj', 'myję szkło laboratoryjne'), W('stol', 'wycieram stół', wymaga=['myj']),
+ ],
+ 'bledy': BLEDY,
+ 'scena': {'titrant': ['bufor', 'pH 7,00'], 'wskaznik': ['bufor', 'pH 4,00'], 'kartaPo': 'przewodnosc', 'phmetr': True},
+ 'karta': {
+  'tytul': 'Karta wyników – pH i przewodność',
+  'losuj': [{'id': 'phx', 'od': 6.2, 'do': 8.6}] + [{'id': f'p{i}', 'wzor': 'phx', 'szum': 0.03, 'miejsca': 2} for i in (1, 2, 3)] + [{'id': 'k', 'od': 280, 'do': 2900, 'miejsca': 0}, {'id': 't', 'wybierz': [19.5, 20.1, 20.8, 21.4, 22.0]}],
+  'odczyty': [wysw('p1', 'pH-metr – pomiar 1', 2, 'pH'), wysw('p2', 'pH-metr – pomiar 2', 2, 'pH'), wysw('p3', 'pH-metr – pomiar 3', 2, 'pH'), wysw('k', 'Konduktometr', 0, 'µS/cm'), wysw('t', 'Termometr', 1, '°C'), norma('Wymagania', 'pH 6,5–9,5; przewodność ≤ 2500 µS/cm')],
+  'sekcje': [{'tytul': 'Wyniki i ocena', 'pola': [pole('p1', 'pH₁ =', None, 'kr'), pole('p2', 'pH₂ =', None, 'kr'), pole('p3', 'pH₃ =', None, 'kr'), pole('psr', 'pH średnie =', None, 'kr'), pole('k', 'Przewodność =', 'µS/cm', 'kr'), pole('t', 'Temperatura =', '°C', 'kr'), pole('oph', 'pH (spełnia / nie spełnia) wymaganie:', szer='dl'), pole('ok', 'Przewodność (spełnia / nie spełnia) wymaganie:', szer='dl')]}],
+  'kryteria': [
+   kr('Trzy odczyty pH zgodne ze wskazaniami', 'Przepisz z wyświetlacza.', *[liczba(f'p{i}', f'p{i}', 0.005) for i in (1, 2, 3)]),
+   kr('Średnie pH z dokładnością do 0,01', 'Średnia z trzech pomiarów.', liczba('psr', 'sr($p1,$p2,$p3)', 0.006), miejsca('psr', 2), pokaz=('sr($p1,$p2,$p3)', 2, '')),
+   kr('Przewodność i temperatura zgodne ze wskazaniami', 'Przepisz z konduktometru.', liczba('k', 'k', 0.5), liczba('t', 't', 0.05)),
+   kr('Ocena pH (6,5–9,5)', 'Porównaj średnie pH z zakresem.', {'typ': 'wybor', 'pole': 'oph', 'wzor': 'min($psr-6.5,9.5-$psr)+0.000001', 'tak': ['spełnia'], 'nie': ['nie spełnia']}),
+   kr('Ocena przewodności (≤ 2500 µS/cm)', 'Porównaj z wartością dopuszczalną.', {'typ': 'wybor', 'pole': 'ok', 'wzor': '2500-$k+0.000001', 'tak': ['spełnia'], 'nie': ['nie spełnia']}),
+  ]},
+}
+zapisz('22-woda-ph-przewodnosc.json', P)
+
+# ───────────────────────── 23. Chlorki w wodzie (Mohr, ślepa próba)
+P = {
+ 'id': '23-woda-chlorki', 'grupa': G_WODA, 'tytul': 'Chlorki w wodzie', 'zrodlo': 'Poziom przewidywany – badanie wody', 'metoda': 'Argentometria – metoda Mohra z próbą ślepą, AgNO₃ 0,05 mol/dm³', 'czasMinut': 180,
+ 'protokol': zad_w(
+  'Korzystając z zamieszczonej procedury, oznacz zawartość chlorków w badanej wodzie metodą Mohra. Wykonaj próbę ślepą i dwa oznaczenia.\nOceń, czy woda spełnia wymaganie dla wody do spożycia: chlorki do 250 mg/dm³.\nWyniki, równanie reakcji, obliczenia i ocenę zapisz w karcie wyników.\nPamiętaj o zasadach bhp – AgNO₃ brudzi skórę, chromian(VI) potasu jest toksyczny. Mieszaniny przelej do pojemnika na odpady.\nCzas na wykonanie zadania: 180 minut.',
+  '1. Sprawdzić papierkiem wskaźnikowym, czy pH wody mieści się w zakresie 6,5–10 (warunek metody Mohra).\n2. Do kolby stożkowej odmierzyć pipetą 100 cm³ badanej wody, dodać 1 cm³ roztworu K₂CrO₄ 10% i miareczkować AgNO₃ 0,05 mol/dm³ do pierwszego trwałego ceglastego zabarwienia (V). Wykonać dwa oznaczenia.\n3. Próba ślepa: 100 cm³ wody destylowanej z 1 cm³ K₂CrO₄ miareczkować tak samo (V₀).\nObliczenia\nCl⁻ [mg/dm³] = (V − V₀) · 0,05 · 35,45 · 1000 / 100\nWynik z dokładnością do 0,1 mg/dm³.'),
+ 'kroki': [
+  K('papierek', 'Papierkiem wskaźnikowym sprawdzono pH wody – mieści się w zakresie 6,5–10.', 'papier|odczyn|ph', 'Sprawdź papierkiem wskaźnikowym odczyn badanej wody.', 'W odczynie kwasowym chromian przechodzi w dichromian, a w silnie zasadowym strąca się Ag₂O.', 'sprawdzam papierkiem wskaźnikowym odczyn wody', 'zlewka', 'odczyt', [], wykl='miareczk', stan={'zlewka': 'roztwor', 'papierek': 'zielony'}),
+  pip_w('pipeta', 100, wymaga=['papierek'], wykl='chromian|k2cro4|ślep|destylowan'),
+  dod_w('chromian', 'Dodano 1 cm³ roztworu K₂CrO₄ 10% – roztwór żółty.', 'chromian|k2cro4|chromianu', 'Dodaj 1 cm³ roztworu chromianu(VI) potasu 10%.', 'Po strąceniu AgCl nadmiar Ag⁺ tworzy ceglasty Ag₂CrO₄ – to koniec miareczkowania.', 'dodaję 1 cm3 chromianu potasu', ['pipeta'], kolor='zolty', wykl='ślep|destylowan'),
+  *zestaw('AgNO₃ 0,05 mol/dm³'),
+  miar_w('miareczkuj', 'ceglasty', 'Miareczkowano AgNO₃ do pierwszego trwałego ceglastego zabarwienia.', 'Miareczkuj AgNO₃ do pierwszej trwałej ceglastej barwy.', 'Najpierw strąca się biały AgCl, potem ceglasty Ag₂CrO₄.', 'miareczkuję azotanem srebra do ceglastej barwy', ['zglos', 'chromian'], 0.7),
+  odczyt_w('odczyt', 'AgNO₃', ['miareczkuj']),
+  powt_w(['odczyt']),
+  K('slepa', 'Wykonano próbę ślepą: 100 cm³ wody destylowanej z K₂CrO₄ miareczkowano do ceglastej barwy (V₀).', 'ślep|destylowan', 'Wykonaj próbę ślepą z 100 cm³ wody destylowanej.', 'Do ceglastej barwy potrzebny jest mały nadmiar AgNO₃ – próbę ślepą odejmuje się od wyniku.', 'wykonuję próbę ślepą z wodą destylowaną', 'kolba', 'miareczkowanie', ['powtorz'], True, stan={'kolba': 'ceglasty'}),
+  *porzadki(['slepa'], waga=False),
+ ],
+ 'bledy': BLEDY,
+ 'scena': {'titrant': ['AgNO₃', '0,05 mol/dm³'], 'wskaznik': ['K₂CrO₄', '10%'], 'odczytBiureta': 'v1', 'kartaPo': 'odczyt'},
+ 'karta': {
+  'tytul': 'Karta wyników – chlorki w wodzie',
+  'losuj': [{'id': 'cl', 'od': 60, 'do': 320}, {'id': 'v0', 'wybierz': [0.15, 0.2, 0.25]}] + [{'id': f'v{i}', 'wzor': 'v0+cl*100/(0.05*35.45*1000)', 'szum': 0.04, 'krok': 0.05, 'miejsca': 2} for i in (1, 2)] + [{'id': 'ph', 'wybierz': [7, 8]}],
+  'odczyty': [{'typ': 'papierek', 'id': 'ph', 'etykieta': 'Papierek wskaźnikowy'}, biur('v1', 'Biureta – oznaczenie 1'), biur('v2', 'Biureta – oznaczenie 2'), wysw('v0', 'Próba ślepa – zużyte AgNO₃', 2, 'cm³'), norma('Wymaganie', 'chlorki ≤ 250 mg/dm³')],
+  'sekcje': [
+   {'tytul': 'Wyniki', 'pola': [pole('ph', 'pH wody (papierek) =', None, 'kr'), pole('v1', 'V₁ =', 'cm³', 'kr'), pole('v2', 'V₂ =', 'cm³', 'kr'), pole('vsr', 'V średnie =', 'cm³', 'kr'), pole('v0', 'V₀ (próba ślepa) =', 'cm³', 'kr')]},
+   {'tytul': 'Równanie, obliczenia, ocena', 'pola': [pole('r1', 'Reakcja oznaczania (jonowo):', szer='max'), pole('cl', 'Chlorki =', 'mg/dm³', 'kr'), pole('wniosek', 'Woda (spełnia / nie spełnia) wymaganie:', szer='dl')]}],
+  'kryteria': [
+   kr('pH z papierka adekwatne do barwy', 'Porównaj barwę ze skalą.', liczba('ph', 'ph', 1)),
+   kr('Objętości AgNO₃ i próby ślepej zgodne z odczytem', 'Dolny menisk.', liczba('v1', 'v1', 0.05), liczba('v2', 'v2', 0.05), liczba('v0', 'v0', 0.005), liczba('vsr', 'sr($v1,$v2)', 0.026)),
+   kr('Równanie reakcji', 'Ag⁺ + Cl⁻ → AgCl↓', rown('r1', ['ag', 'cl'], ['agcl'])),
+   kr('Zawartość chlorków (z odjęciem próby ślepej)', 'Cl⁻ = (V − V₀) · 0,05 · 35,45 · 1000 / 100.', liczba('cl', '($vsr-$v0)*0.05*35.45*1000/100', 0.6), miejsca('cl', 1), pokaz=('($vsr-$v0)*0.05*35.45*1000/100', 1, ' mg/dm³')),
+   kr('Ocena spójna z wynikiem (≤ 250 mg/dm³)', 'Porównaj z wymaganiem.', {'typ': 'wybor', 'pole': 'wniosek', 'wzor': '250-$cl+0.000001', 'tak': ['spełnia'], 'nie': ['nie spełnia']}),
+  ]},
+}
+zapisz('23-woda-chlorki.json', P)
+
+# ───────────────────────── 24. Utlenialność (metoda nadmanganianowa, Kubla)
+P = {
+ 'id': '24-woda-utlenialnosc', 'grupa': G_WODA, 'tytul': 'Utlenialność wody', 'zrodlo': 'Poziom przewidywany – badanie wody', 'metoda': 'Manganometria – utlenialność (metoda Kubla), KMnO₄ 0,002 mol/dm³', 'czasMinut': 180,
+ 'protokol': zad_w(
+  'Korzystając z zamieszczonej procedury, oznacz utlenialność (indeks nadmanganianowy) badanej wody metodą Kubla. Wykonaj oznaczenie i próbę ślepą.\nOceń, czy woda spełnia wymaganie dla wody do spożycia: utlenialność do 5 mg O₂/dm³.\nWyniki, obliczenia i ocenę zapisz w karcie wyników.\nPamiętaj o zasadach bhp – stężony kwas siarkowy, gorące roztwory (rękawice, okulary). Po pracy uporządkuj stanowisko.\nCzas na wykonanie zadania: 180 minut.',
+  '1. Do kolby stożkowej odmierzyć pipetą 100 cm³ badanej wody, dodać 5 cm³ H₂SO₄ (1 : 3) i 20 cm³ KMnO₄ 0,002 mol/dm³.\n2. Ogrzać do wrzenia i gotować dokładnie 10 minut.\n3. Do gorącego roztworu dodać 20 cm³ kwasu szczawiowego 0,005 mol/dm³ – roztwór się odbarwi.\n4. Gorący roztwór miareczkować KMnO₄ 0,002 mol/dm³ do słabo różowego zabarwienia (V₁).\n5. Próba ślepa: to samo z 100 cm³ wody destylowanej (V₀).\nObliczenia\nUtlenialność [mg O₂/dm³] = (V₁ − V₀) · 0,08 · 1000 / 100\n(1 cm³ KMnO₄ 0,002 mol/dm³ odpowiada 0,08 mg O₂.) Wynik z dokładnością do 0,1.'),
+ 'kroki': [
+  pip_w('pipeta', 100, wykl='kwas|kmno4|ślep|destylowan|szczaw'),
+  dod_w('kwas', 'Dodano 5 cm³ H₂SO₄ (1 : 3).', 'h2so4|siarkow|kwas', 'Dodaj 5 cm³ kwasu siarkowego (1 : 3).', 'KMnO₄ utlenia w środowisku kwasowym – redukuje się do Mn²⁺.', 'dodaję 5 cm3 kwasu siarkowego', ['pipeta'], wykl='szczaw', anim='przelewanie'),
+  dod_w('kmno4', 'Dodano 20 cm³ KMnO₄ 0,002 mol/dm³ – roztwór różowy.', 'kmno4|nadmangan|manganian', 'Dodaj pipetą 20 cm³ KMnO₄ 0,002 mol/dm³.', 'Nadmiar KMnO₄ utlenia związki organiczne w wodzie.', 'dodaję 20 cm3 nadmanganianu potasu', ['kwas'], kolor='rozowy', wykl='miareczk'),
+  K('gotuj', 'Roztwór ogrzano do wrzenia i gotowano dokładnie 10 minut.', 'ogrzew|ogrzej|gotuj|gotow|wrzen|podgrzew|podgrzej', 'Ogrzej do wrzenia i gotuj dokładnie 10 minut.', 'Czas gotowania jest częścią metody – inny czas da inny wynik.', 'ogrzewam do wrzenia i gotuję 10 minut', 'kolba', 'mieszanie', ['kmno4'], True),
+  dod_w('szczaw', 'Do gorącego roztworu dodano 20 cm³ kwasu szczawiowego – roztwór odbarwił się.', 'szczaw|c2h2o4|h2c2o4', 'Do gorącego roztworu dodaj 20 cm³ kwasu szczawiowego 0,005 mol/dm³.', 'Kwas szczawiowy redukuje pozostały KMnO₄; jego nadmiar odmiareczkowuje się KMnO₄.', 'dodaję 20 cm3 kwasu szczawiowego', ['gotuj'], kolor='bezbarwny'),
+  *zestaw('KMnO₄ 0,002 mol/dm³'),
+  miar_w('miareczkuj', 'rozowy', 'Gorący roztwór miareczkowano KMnO₄ do słabo różowego zabarwienia.', 'Miareczkuj gorący roztwór KMnO₄ do słabo różowej barwy.', 'Różowa barwa – pierwszy nadmiar KMnO₄; KMnO₄ jest sam swoim wskaźnikiem.', 'miareczkuję nadmanganianem do różowej barwy', ['zglos', 'szczaw']),
+  odczyt_w('odczyt', 'KMnO₄', ['miareczkuj']),
+  K('slepa', 'Wykonano próbę ślepą ze 100 cm³ wody destylowanej (V₀).', 'ślep|destylowan', 'Wykonaj próbę ślepą ze 100 cm³ wody destylowanej, tak samo jak oznaczenie.', 'Próba ślepa uwzględnia KMnO₄ zużyty przez odczynniki i wodę destylowaną.', 'wykonuję próbę ślepą z wodą destylowaną', 'kolba', 'miareczkowanie', ['odczyt'], True, stan={'kolba': 'rozowy'}),
+  *porzadki(['slepa'], waga=False),
+ ],
+ 'bledy': BLEDY,
+ 'scena': {'titrant': ['KMnO₄', '0,002 mol/dm³'], 'wskaznik': ['kwas', 'szczawiowy'], 'odczytBiureta': 'v1', 'kartaPo': 'odczyt'},
+ 'karta': {
+  'tytul': 'Karta wyników – utlenialność wody',
+  'losuj': [{'id': 'u', 'od': 1.5, 'do': 7.0}, {'id': 'v0', 'wybierz': [0.3, 0.4, 0.5]}, {'id': 'v1', 'wzor': 'v0+u*100/(0.08*1000)', 'szum': 0.04, 'krok': 0.05, 'miejsca': 2}],
+  'odczyty': [biur('v1', 'Biureta – oznaczenie (V₁)'), wysw('v0', 'Próba ślepa – zużyte KMnO₄', 2, 'cm³'), norma('Wymaganie', 'utlenialność ≤ 5 mg O₂/dm³')],
+  'sekcje': [{'tytul': 'Wyniki i ocena', 'pola': [pole('v1', 'V₁ =', 'cm³', 'kr'), pole('v0', 'V₀ =', 'cm³', 'kr'), pole('ut', 'Utlenialność =', 'mg O₂/dm³', 'kr'), pole('wniosek', 'Woda (spełnia / nie spełnia) wymaganie:', szer='dl')]}],
+  'kryteria': [
+   kr('Objętości V₁ i V₀ zgodne z odczytem', 'Dolny menisk.', liczba('v1', 'v1', 0.05), liczba('v0', 'v0', 0.005)),
+   kr('Utlenialność z dokładnością do 0,1', '(V₁ − V₀) · 0,08 · 1000 / 100.', liczba('ut', '($v1-$v0)*0.08*1000/100', 0.06), miejsca('ut', 1), pokaz=('($v1-$v0)*0.08*1000/100', 1, ' mg O₂/dm³')),
+   kr('Ocena spójna z wynikiem (≤ 5 mg O₂/dm³)', 'Porównaj z wymaganiem.', {'typ': 'wybor', 'pole': 'wniosek', 'wzor': '5-$ut+0.000001', 'tak': ['spełnia'], 'nie': ['nie spełnia']}),
+  ]},
+}
+zapisz('24-woda-utlenialnosc.json', P)
+print('ok woda 18-24')
+
 # Oryginalne arkusze CKE (strony jako obrazy w public/zasoby/arkusze/<id>/s-N.jpg) – cały arkusz z wszystkimi tabelami.
 for plik in sorted(os.listdir(KAT)):
     if not plik.endswith('.json'): continue
@@ -1080,6 +1348,53 @@ R = {
   '2. Surowicę rozcieńczono 10 razy: {$mp|2} · 10 = {$cs|1} mg/cm³ = {$cs|1} g/dm³.',
   '3. Norma 60–80 g/dm³ – wynik {$wniosek}.'],
 }
+
+R.update({
+ '18-woda-twardosc': [
+  '1. Średnia objętość EDTA: ({$v1|2} + {$v2|2}) / 2 = {$vsr|2} cm³.',
+  '2. EDTA reaguje z Ca²⁺ i Mg²⁺ w stosunku 1 : 1 (Ca²⁺ + H₂Y²⁻ → CaY²⁻ + 2H⁺). Moli EDTA = {$vsr|2} cm³ · 0,02 mmol/cm³ = {$vsr*0.02|4} mmol w 100 cm³ wody.',
+  '~100 cm³ wody — {$vsr*0.02|4} mmol | 1000 cm³ — T',
+  'T = {$tm|2} mmol/dm³',
+  '3. W mg CaCO₃ (1 mmol CaCO₃ = 100,09 mg): {$tm|2} · 100,09 = {$tc|0} mg CaCO₃/dm³.',
+  '4. W stopniach niemieckich (1 mmol/dm³ = 5,6 °n): {$tm|2} · 5,6 = {$tn|1} °n.',
+  '5. Wymaganie 60–500 mg CaCO₃/dm³ – woda {$wniosek}.'],
+ '19-woda-wapn-magnez': [
+  '1. Wapń – z V₂ (EDTA wiąże tylko Ca²⁺, bo Mg wytrącony): {$v2|2} cm³ · 0,02 = {$v2*0.02|4} mmol Ca w 50 cm³.',
+  '~1 mmol Ca — 40,08 mg | {$v2*0.02|4} mmol — a',
+  'a = {$v2*0.02*40.08|2} mg w 50 cm³, czyli w 1000 cm³: · 20 = {$ca|1} mg/dm³.',
+  '2. Magnez – z różnicy: V₁ − V₂ = {$v1|2} − {$v2|2} = {$v1-$v2|2} cm³ → {$(v1-v2)*0.02|4} mmol Mg.'.replace('{$(v1-v2)*0.02|4}', '{($v1-$v2)*0.02|4}'),
+  '~1 mmol Mg — 24,31 mg | {($v1-$v2)*0.02|4} mmol — b',
+  'b = {($v1-$v2)*0.02*24.31|2} mg w 50 cm³ → · 20 = {$mg|1} mg/dm³.',
+  '3. Magnez ≤ 125 mg/dm³ – woda {$wniosek}.'],
+ '20-woda-zasadowosc': [
+  '1. Fenoloftaleina została bezbarwna – Vp = 0, więc zasadowość P = 0.',
+  '2. Średnia objętość HCl (do oranżu): ({$v1|2} + {$v2|2}) / 2 = {$vsr|2} cm³.',
+  '3. HCO₃⁻ + H⁺ → H₂O + CO₂ – 1 : 1. HCl: {$vsr|2} · 0,1 = {$vsr*0.1|3} mmol w 100 cm³ wody.',
+  '~100 cm³ — {$vsr*0.1|3} mmol | 1000 cm³ — Zm',
+  'Zm = {$zm|2} mmol/dm³',
+  '4. Twardość węglanowa: 1 mmol/dm³ zasadowości odpowiada 50,04 mg CaCO₃: {$zm|2} · 50,04 = {$tw|0} mg CaCO₃/dm³.'],
+ '21-woda-kwasowosc': [
+  '1. Oranż metylowy żółty – kwasowość mineralna Km = 0.',
+  '2. Średnia objętość NaOH: ({$v1|2} + {$v2|2}) / 2 = {$vsr|2} cm³.',
+  '3. NaOH: {$vsr|2} · 0,05 = {$vsr*0.05|4} mmol w 100 cm³ wody.',
+  '~100 cm³ — {$vsr*0.05|4} mmol | 1000 cm³ — Ko',
+  'Ko = {$ko|2} mmol/dm³'],
+ '22-woda-ph-przewodnosc': [
+  '1. Średnie pH: ({$p1|2} + {$p2|2} + {$p3|2}) / 3 = {$psr|2}.',
+  '2. Wymaganie pH 6,5–9,5 – pH {$oph}.',
+  '3. Przewodność {$k|0} µS/cm (w {$t|1} °C), wymaganie ≤ 2500 µS/cm – przewodność {$ok}.'],
+ '23-woda-chlorki': [
+  '1. Średnia objętość AgNO₃: ({$v1|2} + {$v2|2}) / 2 = {$vsr|2} cm³; odejmujesz próbę ślepą: {$vsr|2} − {$v0|2} = {$vsr-$v0|2} cm³.',
+  '2. Ag⁺ + Cl⁻ → AgCl↓ – 1 : 1. AgNO₃: {$vsr-$v0|2} · 0,05 = {($vsr-$v0)*0.05|4} mmol Cl⁻ w 100 cm³.',
+  '~1 mmol Cl⁻ — 35,45 mg | {($vsr-$v0)*0.05|4} mmol — a',
+  'a = {($vsr-$v0)*0.05*35.45|2} mg w 100 cm³ → w 1000 cm³: · 10 = {$cl|1} mg/dm³.',
+  '3. Wymaganie ≤ 250 mg/dm³ – woda {$wniosek}.'],
+ '24-woda-utlenialnosc': [
+  '1. Odejmujesz próbę ślepą: V₁ − V₀ = {$v1|2} − {$v0|2} = {$v1-$v0|2} cm³ KMnO₄.',
+  '~1 cm³ KMnO₄ — 0,08 mg O₂ | {$v1-$v0|2} cm³ — a',
+  'a = {($v1-$v0)*0.08|3} mg O₂ w 100 cm³ → w 1000 cm³: · 10 = {$ut|1} mg O₂/dm³.',
+  '2. Wymaganie ≤ 5 mg O₂/dm³ – woda {$wniosek}.'],
+})
 for plik in sorted(os.listdir(KAT)):
     if not plik.endswith('.json'): continue
     d = json.load(open(os.path.join(KAT, plik), encoding='utf-8'))
@@ -1101,6 +1416,9 @@ POKAZ = {
  '13-refraktometria-identyfikacja': {'odczyt': ['t']},
  '16-spektrofotometria-kmno4': {'widmo': ['W1', 'W2', 'W3', 'W4', 'W5', 'W6'], 'pomiar_wz': ['A1', 'A2', 'A3', 'A4', 'A5'], 'odczyt': ['Ax']},
  '17-spektrofotometria-bialko': {'pomiar_wz': ['A1', 'A2', 'A3', 'A4', 'A5'], 'odczyt': ['Ax']},
+ '22-woda-ph-przewodnosc': {'ph': ['p1', 'p2', 'p3'], 'przewodnosc': ['k', 't']},
+ '23-woda-chlorki': {'papierek': ['ph'], 'slepa': ['v0']},
+ '24-woda-utlenialnosc': {'slepa': ['v0']},
 }
 for plik in sorted(os.listdir(KAT)):
     if not plik.endswith('.json'): continue

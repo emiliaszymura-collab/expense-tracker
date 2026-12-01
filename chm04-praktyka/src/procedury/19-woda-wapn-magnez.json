@@ -1,0 +1,882 @@
+{
+  "id": "19-woda-wapn-magnez",
+  "grupa": "Badanie wody (środowiskowe)",
+  "tytul": "Wapń i magnez w wodzie",
+  "zrodlo": "Poziom przewidywany – badanie wody",
+  "metoda": "Kompleksometria – twardość ogólna (czerń eriochromowa T) i wapniowa (mureksyd, pH 12)",
+  "czasMinut": 180,
+  "protokol": [
+    {
+      "tytul": "Zadanie egzaminacyjne",
+      "tresc": "Korzystając z zamieszczonej procedury, oznacz w badanej wodzie twardość ogólną i twardość wapniową, a następnie oblicz zawartość wapnia i magnezu w mg/dm³.\nWykonaj po jednym oznaczeniu każdego rodzaju (próbki po 50 cm³). Oceń, czy zawartość magnezu nie przekracza 125 mg/dm³ (wartość dopuszczalna dla wody do spożycia).\nWyniki, obliczenia i ocenę zapisz w karcie wyników.\nPamiętaj o zasadach bhp – NaOH jest żrący, bufor amonowy dodawaj pod dygestorium.\nCzas na wykonanie zadania: 180 minut."
+    },
+    {
+      "tytul": "Procedura",
+      "tresc": "1. Twardość ogólna: do kolby odmierzyć pipetą 50 cm³ wody, dodać 2 cm³ buforu amonowego pH 10 i szczyptę czerni eriochromowej T. Miareczkować EDTA 0,02 mol/dm³ do barwy niebieskiej (V₁).\n2. Twardość wapniowa: do drugiej kolby odmierzyć 50 cm³ wody, dodać 2 cm³ NaOH 2 mol/dm³ (pH ok. 12 – magnez wytrąca się jako Mg(OH)₂) i szczyptę mureksydu. Miareczkować EDTA do zmiany barwy z różowej na fioletową (V₂).\nObliczenia\nCa [mg/dm³] = V₂ · 0,02 · 40,08 · 1000 / 50\nMg [mg/dm³] = (V₁ − V₂) · 0,02 · 24,31 · 1000 / 50\nWyniki z dokładnością do 0,1 mg/dm³."
+    },
+    {
+      "tytul": "Skąd ten poziom",
+      "tresc": "Zadanie przewidywane: podstawa programowa 2019 (CHM.04.4, efekty 8–9) wymaga analiz fizykochemicznych wody i oceny jej jakości według norm, a stanowisko CKE ma pH-metr i konduktometr. Wartości norm: rozporządzenie Ministra Zdrowia w sprawie jakości wody przeznaczonej do spożycia przez ludzi. Procedura jest typowa, a nie przepisana z arkusza."
+    }
+  ],
+  "kroki": [
+    {
+      "id": "pipeta",
+      "opis": "Do kolby stożkowej odmierzono pipetą 50 cm³ badanej wody.",
+      "wymagane": [
+        [
+          "pobier",
+          "pobrać",
+          "odpipet",
+          "pipetuj",
+          "pipet",
+          "odmierz",
+          "przenoś",
+          "przenieś",
+          "przenos"
+        ],
+        [
+          "50",
+          "wod",
+          "próbk"
+        ]
+      ],
+      "wykluczajace": [
+        "bufor",
+        "czerń",
+        "edta",
+        "naoh",
+        "mureksyd",
+        "drug"
+      ],
+      "wymaga": [],
+      "wymagaBhp": true,
+      "podpowiedz": "Odmierz pipetą 50 cm³ badanej wody do kolby stożkowej 250 cm³.",
+      "dlaczego": "Objętość próbki jest w mianowniku wzoru – musi być odmierzona pipetą jednomiarową.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "stanSceny": {
+        "kolba": "bezbarwny"
+      },
+      "przyklad": "odmierzam pipetą 50 cm3 badanej wody do kolby stożkowej"
+    },
+    {
+      "id": "bufor",
+      "opis": "Pod dygestorium dodano 2 cm³ buforu amonowego pH 10.",
+      "wymagane": [
+        [
+          "bufor",
+          "amonow",
+          "amoniak"
+        ]
+      ],
+      "wymaga": [
+        "pipeta"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Dodaj 2 cm³ buforu amonowego pH 10 – pod dygestorium.",
+      "dlaczego": "W pH 10 EDTA wiąże jednocześnie wapń i magnez – to twardość ogólna.",
+      "sprzet": "kolba",
+      "animacja": "przelewanie",
+      "przyklad": "dodaję 2 cm3 buforu amonowego pod dygestorium"
+    },
+    {
+      "id": "czern",
+      "opis": "Dodano czerń eriochromową T – roztwór winnoczerwony.",
+      "wymagane": [
+        [
+          "czerń",
+          "czerni",
+          "eriochrom"
+        ]
+      ],
+      "wymaga": [
+        "bufor"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Dodaj szczyptę czerni eriochromowej T.",
+      "dlaczego": "Czerń eriochromowa T reaguje z Mg²⁺ i Ca²⁺.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "stanSceny": {
+        "kolba": "czerwony"
+      },
+      "przyklad": "dodaję szczyptę czerni eriochromowej T"
+    },
+    {
+      "id": "montaz",
+      "opis": "Zestaw do miareczkowania zmontowany: statyw, łapa, biureta.",
+      "wymagane": [
+        [
+          "zmont",
+          "montuj",
+          "montaż",
+          "złóż",
+          "składa",
+          "przygotow",
+          "zamocow",
+          "mocuj",
+          "ustaw",
+          "zakład",
+          "wkład",
+          "umieszcz",
+          "przykręc",
+          "zestawi",
+          "zestawiam",
+          "zestawienie"
+        ],
+        [
+          "zestaw",
+          "biuret",
+          "statyw",
+          "łap",
+          "sprzęt",
+          "sprzet",
+          "aparatur"
+        ]
+      ],
+      "wykluczajace": [
+        "rozmont",
+        "demont",
+        "zero",
+        "zera",
+        "menisk",
+        "pęcherz"
+      ],
+      "wymaga": [],
+      "podpowiedz": "Zmontuj zestaw do miareczkowania (statyw, łapa, biureta).",
+      "dlaczego": "Zmontowany zestaw jest osobnym rezultatem ocenianym po zgłoszeniu gotowości.",
+      "sprzet": "statyw",
+      "animacja": "montaz",
+      "stanSceny": {
+        "zestaw": true,
+        "lejek": true
+      },
+      "przyklad": "montuję zestaw do miareczkowania"
+    },
+    {
+      "id": "napelnij",
+      "opis": "Biureta napełniona titrantem – EDTA 0,02 mol/dm³ (przez lejek).",
+      "wymagane": [
+        [
+          "napełn",
+          "nalew",
+          "nalej",
+          "wlew",
+          "wlej",
+          "uzupełn",
+          "wypełn"
+        ],
+        [
+          "biuret"
+        ]
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Napełnij biuretę titrantem – EDTA 0,02 mol/dm³, używając lejka.",
+      "dlaczego": "Bez titranta nie ma miareczkowania; egzaminator sprawdza, czy biureta jest napełniona.",
+      "sprzet": "statyw",
+      "animacja": "przelewanie",
+      "stanSceny": {
+        "biuretaPoziom": 0.95
+      },
+      "przyklad": "napełniam biuretę titrantem przez lejek",
+      "wymaga": [
+        "montaz"
+      ]
+    },
+    {
+      "id": "lejek",
+      "opis": "Lejek zdjęty z biurety.",
+      "wymagane": [
+        [
+          "zdejm",
+          "wyjm",
+          "usuń",
+          "ściąg",
+          "odstaw",
+          "zabier",
+          "odłóż",
+          "odkład",
+          "zdjąć",
+          "wyjąć"
+        ],
+        [
+          "lejek",
+          "lejk"
+        ]
+      ],
+      "wymaga": [
+        "napelnij"
+      ],
+      "podpowiedz": "Zdejmij lejek z biurety.",
+      "dlaczego": "Lejek pozostawiony w biurecie może dolewać krople titranta i zafałszować odczyt – miareczkuje się bez lejka.",
+      "sprzet": "statyw",
+      "stanSceny": {
+        "lejek": false
+      },
+      "animacja": "siegnij_gora",
+      "przyklad": "zdejmuję lejek z biurety"
+    },
+    {
+      "id": "pecherz",
+      "opis": "Usunięto pęcherzyk powietrza spod kranika biurety.",
+      "wymagane": [
+        [
+          "pęcherz",
+          "powietrz",
+          "odpowietrz"
+        ]
+      ],
+      "wymaga": [
+        "napelnij"
+      ],
+      "podpowiedz": "Usuń pęcherzyk powietrza spod kranika biurety (spuść trochę titranta).",
+      "dlaczego": "Pęcherz w kraniku zwiększa odczytaną objętość – kryterium: brak pęcherza powietrza w kraniku.",
+      "sprzet": "statyw",
+      "animacja": "kranik",
+      "przyklad": "usuwam pęcherzyk powietrza z kranika"
+    },
+    {
+      "id": "zero",
+      "opis": "Poziom titranta ustawiony na 0 cm³ (menisk dolny).",
+      "wymagane": [
+        [
+          "zero",
+          "zera",
+          "0",
+          "kresk",
+          "menisk",
+          "wyzer",
+          "poziom"
+        ]
+      ],
+      "wykluczajace": [
+        "wag",
+        "odczyt",
+        "objętość"
+      ],
+      "wymaga": [
+        "napelnij"
+      ],
+      "podpowiedz": "Ustaw poziom titranta na zero – dolny menisk na kresce 0.",
+      "dlaczego": "Kryteria: biureta napełniona do poziomu 0 i zachowany menisk dolny (dla roztworów bezbarwnych).",
+      "sprzet": "statyw",
+      "stanSceny": {
+        "biuretaPoziom": 1
+      },
+      "animacja": "kranik",
+      "przyklad": "ustawiam menisk na zero"
+    },
+    {
+      "id": "zglos",
+      "opis": "Zgłoszono gotowość do oceny zestawu – egzaminator sprawdza biuretę.",
+      "wymagane": [
+        [
+          "zgłoś",
+          "zgłasz",
+          "podnieś",
+          "podnos",
+          "gotowoś",
+          "zgłoszenie"
+        ]
+      ],
+      "wymaga": [
+        "napelnij",
+        "lejek",
+        "pecherz",
+        "zero"
+      ],
+      "podpowiedz": "Podnieś rękę i zgłoś gotowość do oceny zestawu do miareczkowania.",
+      "dlaczego": "Polecenie z arkusza – bez zgłoszenia egzaminator nie oceni zestawu, a to osobny rezultat.",
+      "animacja": "reka",
+      "przyklad": "zgłaszam gotowość do oceny"
+    },
+    {
+      "id": "miareczkuj",
+      "opis": "Miareczkowano EDTA do barwy niebieskiej (twardość ogólna, V₁).",
+      "wymagane": [
+        [
+          "miareczk",
+          "titruj",
+          "titrac"
+        ]
+      ],
+      "wykluczajace": [
+        "zestaw",
+        "montuj"
+      ],
+      "wymaga": [
+        "zglos",
+        "czern"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Miareczkuj EDTA do zmiany barwy na niebieską.",
+      "dlaczego": "Niebieska barwa – wszystkie jony Ca²⁺ i Mg²⁺ związane przez EDTA.",
+      "sprzet": "statyw",
+      "animacja": "miareczkowanie",
+      "stanSceny": {
+        "kolba": "niebieski",
+        "biuretaPoziom": 0.7,
+        "kolbaMiejsce": "biureta"
+      },
+      "przyklad": "miareczkuję EDTA do niebieskiej barwy"
+    },
+    {
+      "id": "odczyt",
+      "opis": "Odczytano objętość EDTA (V₁) zużytego do miareczkowania.",
+      "wymagane": [
+        [
+          "odczyt",
+          "zapis",
+          "notuj",
+          "sprawdz"
+        ],
+        [
+          "objętoś",
+          "biuret",
+          "wynik",
+          "cm3",
+          "ml",
+          "menisk",
+          "zużyt"
+        ]
+      ],
+      "wykluczajace": [
+        "pęcherz",
+        "powietrz",
+        "wag",
+        "papier",
+        "ph"
+      ],
+      "wymaga": [
+        "miareczkuj"
+      ],
+      "podpowiedz": "Odczytaj objętość EDTA (V₁) z biurety (dolny menisk).",
+      "dlaczego": "Objętość titranta to dane do obliczeń.",
+      "sprzet": "statyw",
+      "animacja": "odczyt",
+      "przyklad": "odczytuję objętość z biurety"
+    },
+    {
+      "id": "pipeta2",
+      "opis": "Do drugiej kolby odmierzono pipetą 50 cm³ badanej wody.",
+      "wymagane": [
+        [
+          "pobier",
+          "pobrać",
+          "odpipet",
+          "pipetuj",
+          "pipet",
+          "odmierz",
+          "przenoś",
+          "przenieś",
+          "przenos",
+          "drug"
+        ],
+        [
+          "50",
+          "wod",
+          "próbk",
+          "kolb"
+        ]
+      ],
+      "wykluczajace": [
+        "bufor",
+        "czerń"
+      ],
+      "wymaga": [
+        "odczyt"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Odmierz pipetą 50 cm³ wody do drugiej kolby stożkowej.",
+      "dlaczego": "Twardość wapniową oznacza się w osobnej porcji wody.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "stanSceny": {
+        "kolba": "bezbarwny",
+        "kolby": 2
+      },
+      "przyklad": "odmierzam pipetą 50 cm3 wody do drugiej kolby"
+    },
+    {
+      "id": "naoh",
+      "opis": "Dodano 2 cm³ NaOH 2 mol/dm³ – pH ok. 12, magnez wytrącony jako Mg(OH)₂.",
+      "wymagane": [
+        [
+          "naoh",
+          "wodorotlen",
+          "zasad"
+        ]
+      ],
+      "wymaga": [
+        "pipeta2"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Dodaj 2 cm³ roztworu NaOH 2 mol/dm³.",
+      "dlaczego": "W pH 12 magnez wytrąca się jako Mg(OH)₂ i EDTA wiąże już tylko wapń.",
+      "sprzet": "kolba",
+      "animacja": "przelewanie",
+      "przyklad": "dodaję 2 cm3 NaOH 2 mol/dm3"
+    },
+    {
+      "id": "mureksyd",
+      "opis": "Dodano szczyptę mureksydu – roztwór różowy.",
+      "wymagane": [
+        [
+          "mureksyd",
+          "wskaźnik"
+        ]
+      ],
+      "wymaga": [
+        "naoh"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Dodaj szczyptę mureksydu.",
+      "dlaczego": "Mureksyd z Ca²⁺ jest różowy, wolny (pH 12) – fioletowy.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "stanSceny": {
+        "kolba": "rozowy"
+      },
+      "przyklad": "dodaję szczyptę mureksydu"
+    },
+    {
+      "id": "miareczkuj2",
+      "opis": "Miareczkowano EDTA do zmiany barwy z różowej na fioletową (twardość wapniowa, V₂).",
+      "wymagane": [
+        [
+          "miareczk",
+          "titruj",
+          "titrac"
+        ]
+      ],
+      "wykluczajace": [
+        "zestaw",
+        "montuj"
+      ],
+      "wymaga": [
+        "mureksyd"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Miareczkuj EDTA do zmiany barwy z różowej na fioletową.",
+      "dlaczego": "Fioletowa barwa – cały wapń związany przez EDTA.",
+      "sprzet": "statyw",
+      "animacja": "miareczkowanie",
+      "stanSceny": {
+        "kolba": "fioletowy",
+        "biuretaPoziom": 0.45,
+        "kolbaMiejsce": "biureta"
+      },
+      "przyklad": "miareczkuję drugą próbkę do fioletowej barwy"
+    },
+    {
+      "id": "odczyt2",
+      "opis": "Odczytano objętość EDTA (V₂) zużytego do miareczkowania.",
+      "wymagane": [
+        [
+          "odczyt",
+          "zapis",
+          "notuj",
+          "sprawdz"
+        ],
+        [
+          "objętoś",
+          "biuret",
+          "wynik",
+          "cm3",
+          "ml",
+          "menisk",
+          "zużyt"
+        ]
+      ],
+      "wykluczajace": [
+        "pęcherz",
+        "powietrz",
+        "wag",
+        "papier",
+        "ph"
+      ],
+      "wymaga": [
+        "miareczkuj2"
+      ],
+      "podpowiedz": "Odczytaj objętość EDTA (V₂) z biurety (dolny menisk).",
+      "dlaczego": "Objętość titranta to dane do obliczeń.",
+      "sprzet": "statyw",
+      "animacja": "odczyt",
+      "przyklad": "odczytuję objętość z biurety"
+    },
+    {
+      "id": "odpady",
+      "opis": "Mieszaniny poreakcyjne przelane do pojemnika na odpady ciekłe.",
+      "wymagane": [
+        [
+          "przelej",
+          "przelew",
+          "wylej",
+          "wylew",
+          "zlej",
+          "zlewam",
+          "utyliz",
+          "wyrzuć",
+          "opróżn",
+          "odpad",
+          "pojemnik"
+        ],
+        [
+          "odpad",
+          "pojemnik",
+          "utyliz",
+          "butelk",
+          "mieszanin",
+          "poreakcyj",
+          "roztwor",
+          "resztk",
+          "zawartoś"
+        ]
+      ],
+      "wymaga": [
+        "odczyt2"
+      ],
+      "podpowiedz": "Przelej mieszaniny poreakcyjne do pojemnika na odpady ciekłe.",
+      "dlaczego": "Kryterium porządkowania: mieszaniny poreakcyjne w pojemniku na odpady ciekłe do utylizacji – nigdy do zlewu.",
+      "sprzet": "odpady",
+      "animacja": "przelewanie",
+      "stanSceny": {
+        "kolba": "pusta",
+        "zlewka": "pusta",
+        "kolby": 1,
+        "papierek": "brak",
+        "kolbaMiejsce": "stol"
+      },
+      "przyklad": "przelewam mieszaniny poreakcyjne do pojemnika na odpady ciekłe"
+    },
+    {
+      "id": "rozmontuj",
+      "opis": "Zestaw do miareczkowania rozmontowany.",
+      "wymagane": [
+        [
+          "rozmont",
+          "zdemont",
+          "demont",
+          "rozkręć",
+          "rozłóż",
+          "rozbier",
+          "rozebr",
+          "rozkład"
+        ],
+        [
+          "zestaw",
+          "biuret",
+          "statyw"
+        ]
+      ],
+      "wymaga": [
+        "odczyt2"
+      ],
+      "podpowiedz": "Rozmontuj zestaw do miareczkowania (resztę titranta z biurety też do odpadów).",
+      "dlaczego": "Kryterium porządkowania: zestaw do miareczkowania rozmontowany.",
+      "sprzet": "statyw",
+      "stanSceny": {
+        "zestaw": false,
+        "biuretaPoziom": 0
+      },
+      "animacja": "montaz",
+      "przyklad": "rozmontowuję zestaw do miareczkowania"
+    },
+    {
+      "id": "myj",
+      "opis": "Szkło laboratoryjne umyte.",
+      "wymagane": [
+        [
+          "umyj",
+          "myj",
+          "myję",
+          "myci",
+          "wypłucz",
+          "wypłuk",
+          "opłucz",
+          "płucz",
+          "płucz"
+        ],
+        [
+          "szkł",
+          "kolb",
+          "zlewk",
+          "biuret",
+          "naczy",
+          "sprzęt",
+          "cylind",
+          "pipet"
+        ]
+      ],
+      "wymaga": [
+        "odpady"
+      ],
+      "podpowiedz": "Umyj szkło laboratoryjne.",
+      "dlaczego": "Kryterium porządkowania: szkło laboratoryjne pozostawione czyste.",
+      "sprzet": "zlew",
+      "animacja": "mycie",
+      "przyklad": "myję szkło laboratoryjne"
+    },
+    {
+      "id": "stol",
+      "opis": "Stół roboczy czysty i suchy.",
+      "wymagane": [
+        [
+          "wytrz",
+          "wycier",
+          "ścier",
+          "przecier",
+          "posprząt",
+          "sprząt",
+          "uporządk",
+          "osusz",
+          "wysusz",
+          "przetrz",
+          "przetar",
+          "porządk",
+          "umyj",
+          "myj",
+          "czyść",
+          "czyszcz"
+        ],
+        [
+          "stół",
+          "stol",
+          "stanowisk",
+          "blat"
+        ]
+      ],
+      "wymaga": [
+        "myj",
+        "rozmontuj"
+      ],
+      "podpowiedz": "Wytrzyj stół i zostaw stanowisko czyste i suche.",
+      "dlaczego": "Kryterium porządkowania: stół roboczy pozostawiony czysty i suchy.",
+      "sprzet": "stol",
+      "animacja": "mycie",
+      "przyklad": "wycieram stół"
+    }
+  ],
+  "bledy": [
+    {
+      "slowa": [
+        "zlew"
+      ],
+      "wykluczajace": [
+        "zlewk",
+        "zlewc",
+        "zlewek",
+        "zlewam",
+        "zlewać",
+        "odpad",
+        "pojemnik",
+        "myj",
+        "myję",
+        "umyj",
+        "płucz",
+        "wypłucz",
+        "mycie"
+      ],
+      "dokladnie": true,
+      "komunikat": "Mieszanin poreakcyjnych nie wylewa się do zlewu – na egzaminie przelewasz je do pojemnika na odpady ciekłe."
+    },
+    {
+      "slowa": [
+        "kanaliz"
+      ],
+      "komunikat": "Odczynników nie wylewa się do kanalizacji – tylko do pojemnika na odpady ciekłe."
+    },
+    {
+      "slowa": [
+        "ustami"
+      ],
+      "dokladnie": true,
+      "komunikat": "Nigdy nie pipetuje się ustami – zawsze gruszka lub pompka do pipet."
+    }
+  ],
+  "scena": {
+    "titrant": [
+      "EDTA",
+      "0,02 mol/dm³"
+    ],
+    "wskaznik": [
+      "mureksyd",
+      "czerń ET"
+    ],
+    "odczytBiureta": "v1",
+    "kartaPo": "odczyt"
+  },
+  "karta": {
+    "tytul": "Karta wyników – wapń i magnez",
+    "losuj": [
+      {
+        "id": "ca",
+        "od": 30,
+        "do": 110
+      },
+      {
+        "id": "mg",
+        "od": 8,
+        "do": 40
+      },
+      {
+        "id": "v2",
+        "wzor": "ca*50/(0.02*40.08*1000)",
+        "szum": 0.04,
+        "krok": 0.05,
+        "miejsca": 2
+      },
+      {
+        "id": "v1",
+        "wzor": "v2+mg*50/(0.02*24.31*1000)",
+        "szum": 0.04,
+        "krok": 0.05,
+        "miejsca": 2
+      }
+    ],
+    "odczyty": [
+      {
+        "typ": "biureta",
+        "id": "v1",
+        "etykieta": "Biureta – twardość ogólna (V₁)"
+      },
+      {
+        "typ": "biureta",
+        "id": "v2",
+        "etykieta": "Biureta – twardość wapniowa (V₂)"
+      },
+      {
+        "typ": "info",
+        "etykieta": "Magnez – wartość dopuszczalna",
+        "tekst": "125 mg/dm³"
+      }
+    ],
+    "sekcje": [
+      {
+        "tytul": "Wyniki i obliczenia",
+        "pola": [
+          {
+            "id": "v1",
+            "etykieta": "V₁ (ogólna) =",
+            "szer": "kr",
+            "jednostka": "cm³"
+          },
+          {
+            "id": "v2",
+            "etykieta": "V₂ (wapniowa) =",
+            "szer": "kr",
+            "jednostka": "cm³"
+          },
+          {
+            "id": "ca",
+            "etykieta": "Wapń =",
+            "szer": "kr",
+            "jednostka": "mg/dm³"
+          },
+          {
+            "id": "mg",
+            "etykieta": "Magnez =",
+            "szer": "kr",
+            "jednostka": "mg/dm³"
+          },
+          {
+            "id": "wniosek",
+            "etykieta": "Zawartość magnezu (spełnia / nie spełnia) wymaganie:",
+            "szer": "dl"
+          }
+        ]
+      }
+    ],
+    "kryteria": [
+      {
+        "opis": "Objętości V₁ i V₂ zgodne z odczytem",
+        "uwaga": "Dolny menisk.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "v1",
+            "wzor": "v1",
+            "tol": 0.05
+          },
+          {
+            "typ": "liczba",
+            "pole": "v2",
+            "wzor": "v2",
+            "tol": 0.05
+          }
+        ]
+      },
+      {
+        "opis": "Zawartość wapnia",
+        "uwaga": "Ca = V₂ · 0,02 · 40,08 · 1000 / 50.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "ca",
+            "wzor": "$v2*0.02*40.08*1000/50",
+            "tol": 0.6
+          },
+          {
+            "typ": "miejsca",
+            "pole": "ca",
+            "ile": 1
+          }
+        ],
+        "pokaz": {
+          "wzor": "$v2*0.02*40.08*1000/50",
+          "miejsca": 1,
+          "jednostka": " mg/dm³"
+        }
+      },
+      {
+        "opis": "Zawartość magnezu (z różnicy V₁ − V₂)",
+        "uwaga": "Mg = (V₁ − V₂) · 0,02 · 24,31 · 1000 / 50.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "mg",
+            "wzor": "($v1-$v2)*0.02*24.31*1000/50",
+            "tol": 0.6
+          },
+          {
+            "typ": "miejsca",
+            "pole": "mg",
+            "ile": 1
+          }
+        ],
+        "pokaz": {
+          "wzor": "($v1-$v2)*0.02*24.31*1000/50",
+          "miejsca": 1,
+          "jednostka": " mg/dm³"
+        }
+      },
+      {
+        "opis": "Ocena spójna z wynikiem (Mg ≤ 125 mg/dm³)",
+        "uwaga": "Porównaj z wartością dopuszczalną.",
+        "sprawdz": [
+          {
+            "typ": "wybor",
+            "pole": "wniosek",
+            "wzor": "125-$mg+0.000001",
+            "tak": [
+              "spełnia"
+            ],
+            "nie": [
+              "nie spełnia"
+            ]
+          }
+        ]
+      }
+    ],
+    "rozwiazanie": [
+      "1. Wapń – z V₂ (EDTA wiąże tylko Ca²⁺, bo Mg wytrącony): {$v2|2} cm³ · 0,02 = {$v2*0.02|4} mmol Ca w 50 cm³.",
+      "~1 mmol Ca — 40,08 mg | {$v2*0.02|4} mmol — a",
+      "a = {$v2*0.02*40.08|2} mg w 50 cm³, czyli w 1000 cm³: · 20 = {$ca|1} mg/dm³.",
+      "2. Magnez – z różnicy: V₁ − V₂ = {$v1|2} − {$v2|2} = {$v1-$v2|2} cm³ → {($v1-$v2)*0.02|4} mmol Mg.",
+      "~1 mmol Mg — 24,31 mg | {($v1-$v2)*0.02|4} mmol — b",
+      "b = {($v1-$v2)*0.02*24.31|2} mg w 50 cm³ → · 20 = {$mg|1} mg/dm³.",
+      "3. Magnez ≤ 125 mg/dm³ – woda {$wniosek}."
+    ]
+  }
+}
