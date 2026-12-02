@@ -913,7 +913,47 @@
     ],
     "sekcje": [
       {
-        "tytul": "Wyniki oznaczenia zawartości NaOH",
+        "tytul": "Tabela 1. Wykaz sprzętu laboratoryjnego i odczynników chemicznych – sprzęt",
+        "opis": "Sprzęt niezbędny do oznaczenia zawartości wodorotlenku sodu w próbce mydła. Przy sprzęcie miarowym podaj pojemność.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 8,
+          "kolumny": [
+            {
+              "naglowek": "Miarowy – należy podać pojemność",
+              "pole": "sm{i}"
+            },
+            {
+              "naglowek": "Pomocniczy",
+              "pole": "sp{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 1. Wykaz sprzętu laboratoryjnego i odczynników chemicznych – odczynniki",
+        "opis": "Odczynniki chemiczne i substancje pomocnicze niezbędne do oznaczenia.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 4,
+          "kolumny": [
+            {
+              "naglowek": "Nazwa",
+              "pole": "on{i}"
+            },
+            {
+              "naglowek": "Wzór chemiczny",
+              "pole": "ow{i}"
+            },
+            {
+              "naglowek": "Stężenie – jeżeli dotyczy",
+              "pole": "os{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 2. Dokumentacja z przeprowadzonych badań analitycznych – oznaczenie NaOH",
         "tabela": {
           "wiersze": 3,
           "kolumny": [
@@ -945,7 +985,7 @@
         ]
       },
       {
-        "tytul": "Wyniki badania odczynu",
+        "tytul": "Tabela 2. – badanie odczynu",
         "pola": [
           {
             "id": "barwa",
@@ -965,7 +1005,7 @@
         ]
       },
       {
-        "tytul": "Równanie reakcji podczas miareczkowania",
+        "tytul": "Tabela 3. Równanie reakcji chemicznej",
         "opis": "Strzałkę możesz zapisać jako -> albo =, ładunki jako + i -.",
         "pola": [
           {
@@ -1267,6 +1307,278 @@
             ]
           }
         ]
+      },
+      {
+        "opis": "Sprzęt miarowy: biureta 50 cm³",
+        "uwaga": "Biureta z pojemnością w kolumnie „Miarowy”.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "sm1"
+              ],
+              [
+                "sm2"
+              ],
+              [
+                "sm3"
+              ],
+              [
+                "sm4"
+              ]
+            ],
+            "zawiera": [
+              "biuret"
+            ],
+            "oraz": [
+              "50"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Sprzęt miarowy: cylinder miarowy 100 cm³",
+        "uwaga": "Cylinder z pojemnością.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "sm1"
+              ],
+              [
+                "sm2"
+              ],
+              [
+                "sm3"
+              ],
+              [
+                "sm4"
+              ]
+            ],
+            "zawiera": [
+              "cylind"
+            ],
+            "oraz": [
+              "100"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Sprzęt pomocniczy: waga laboratoryjna",
+        "uwaga": "Wpisz wagę w kolumnie „Pomocniczy”.",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "sp1",
+              "sp2",
+              "sp3",
+              "sp4",
+              "sp5",
+              "sp6",
+              "sp7",
+              "sp8"
+            ],
+            "pozycje": [
+              [
+                "wag"
+              ]
+            ],
+            "min": 1
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Sprzęt pomocniczy: kolba stożkowa / kolby stożkowe",
+        "uwaga": "Kolba stożkowa w kolumnie „Pomocniczy”.",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "sp1",
+              "sp2",
+              "sp3",
+              "sp4",
+              "sp5",
+              "sp6",
+              "sp7",
+              "sp8"
+            ],
+            "pozycje": [
+              [
+                "kolb"
+              ]
+            ],
+            "min": 1
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Co najmniej 4 z: zlewka, statyw, łapa, lejek, pipeta wkraplająca, tryskawka, bagietka",
+        "uwaga": "Dopisz sprzęt pomocniczy do miareczkowania.",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "sp1",
+              "sp2",
+              "sp3",
+              "sp4",
+              "sp5",
+              "sp6",
+              "sp7",
+              "sp8"
+            ],
+            "pozycje": [
+              [
+                "zlewk"
+              ],
+              [
+                "statyw"
+              ],
+              [
+                "łap"
+              ],
+              [
+                "lejek"
+              ],
+              [
+                "wkrapla",
+                "pipeta wkra"
+              ],
+              [
+                "tryskawk"
+              ],
+              [
+                "bagietk"
+              ]
+            ],
+            "min": 4
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: kwas solny, HCl, 0,01 mol/dm³",
+        "uwaga": "Nazwa lub wzór i stężenie w jednym wierszu.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "on1",
+                "ow1",
+                "os1"
+              ],
+              [
+                "on2",
+                "ow2",
+                "os2"
+              ],
+              [
+                "on3",
+                "ow3",
+                "os3"
+              ],
+              [
+                "on4",
+                "ow4",
+                "os4"
+              ]
+            ],
+            "zawiera": [
+              "kwas soln",
+              "hcl"
+            ],
+            "oraz": [
+              "0.01"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: oranż metylowy, 0,1%",
+        "uwaga": "Wskaźnik ze stężeniem.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "on1",
+                "ow1",
+                "os1"
+              ],
+              [
+                "on2",
+                "ow2",
+                "os2"
+              ],
+              [
+                "on3",
+                "ow3",
+                "os3"
+              ],
+              [
+                "on4",
+                "ow4",
+                "os4"
+              ]
+            ],
+            "zawiera": [
+              "oranż",
+              "c14h14n3nao3s"
+            ],
+            "oraz": [
+              "0.1"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: woda destylowana, H₂O",
+        "uwaga": "Woda też jest odczynnikiem.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "on1",
+                "ow1",
+                "os1"
+              ],
+              [
+                "on2",
+                "ow2",
+                "os2"
+              ],
+              [
+                "on3",
+                "ow3",
+                "os3"
+              ],
+              [
+                "on4",
+                "ow4",
+                "os4"
+              ]
+            ],
+            "zawiera": [
+              "wod",
+              "h2o"
+            ],
+            "oraz": []
+          }
+        ],
+        "wykaz": true
       }
     ],
     "rozwiazanie": [

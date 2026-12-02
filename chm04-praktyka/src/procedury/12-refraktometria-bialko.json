@@ -8,7 +8,7 @@
   "protokol": [
     {
       "tytul": "Zadanie egzaminacyjne",
-      "tresc": "Korzystając z zamieszczonej procedury, oznacz stężenie białka (albuminy) w badanym roztworze metodą refraktometryczną z krzywą wzorcową.\nSporządź cztery roztwory wzorcowe albuminy, zmierz ich współczynniki załamania nD i wyznacz współczynnik kierunkowy krzywej wzorcowej.\nWykonaj trzy pomiary nD badanego roztworu, oblicz stężenie białka i oceń, czy zgadza się z deklaracją producenta: 6,0 g/100 cm³ (dopuszczalna różnica ±0,3 g/100 cm³).\nWyniki, obliczenia i ocenę zapisz w karcie wyników.\nPamiętaj o zasadach bhp. Po pracy umyj i osusz pryzmaty oraz uporządkuj stanowisko.\nCzas na wykonanie zadania: 180 minut.\nOcenie podlegać będą:\n- przebieg sporządzania wzorców i pomiarów (sprawdzenie przyrządu, nanoszenie próbek, ustawienie granicy pól, odczyt nD),\n- dokumentacja pomiarów i obliczeń – karta wyników z krzywą wzorcową,\n- uporządkowane stanowisko pracy."
+      "tresc": "Korzystając z zamieszczonej procedury, oznacz stężenie białka (albuminy) w badanym roztworze metodą refraktometryczną z krzywą wzorcową.\nW tabeli 1 karty wyników sporządź wykaz sprzętu laboratoryjnego (sprzęt miarowy z pojemnością) i odczynników chemicznych niezbędnych do wykonania oznaczenia.\nSporządź cztery roztwory wzorcowe albuminy, zmierz ich współczynniki załamania nD i wyznacz współczynnik kierunkowy krzywej wzorcowej.\nWykonaj trzy pomiary nD badanego roztworu, oblicz stężenie białka i oceń, czy zgadza się z deklaracją producenta: 6,0 g/100 cm³ (dopuszczalna różnica ±0,3 g/100 cm³).\nWyniki, obliczenia i ocenę zapisz w karcie wyników.\nPamiętaj o zasadach bhp. Po pracy umyj i osusz pryzmaty oraz uporządkuj stanowisko.\nCzas na wykonanie zadania: 180 minut.\nOcenie podlegać będą:\n- przebieg sporządzania wzorców i pomiarów (sprawdzenie przyrządu, nanoszenie próbek, ustawienie granicy pól, odczyt nD),\n- dokumentacja pomiarów i obliczeń – karta wyników z krzywą wzorcową,\n- uporządkowane stanowisko pracy."
     },
     {
       "tytul": "Procedura",
@@ -620,6 +620,46 @@
     ],
     "sekcje": [
       {
+        "tytul": "Tabela 1. Wykaz sprzętu laboratoryjnego – sprzęt",
+        "opis": "Sprzęt niezbędny do wykonania oznaczenia. Przy sprzęcie miarowym podaj pojemność.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 7,
+          "kolumny": [
+            {
+              "naglowek": "Miarowy – należy podać pojemność",
+              "pole": "wm{i}"
+            },
+            {
+              "naglowek": "Pomocniczy / aparatura",
+              "pole": "wp{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 1. Wykaz odczynników chemicznych",
+        "opis": "Nazwa, wzór chemiczny i stężenie – jeżeli dotyczy.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 3,
+          "kolumny": [
+            {
+              "naglowek": "Nazwa",
+              "pole": "won{i}"
+            },
+            {
+              "naglowek": "Wzór chemiczny",
+              "pole": "wow{i}"
+            },
+            {
+              "naglowek": "Stężenie – jeżeli dotyczy",
+              "pole": "wos{i}"
+            }
+          ]
+        }
+      },
+      {
         "tytul": "Krzywa wzorcowa",
         "opis": "Wzorce kolejno: 2, 4, 6 i 8 g/100 cm³. nD – 4 miejsca, a – 6 miejsc po przecinku.",
         "tabela": {
@@ -884,6 +924,164 @@
             ]
           }
         ]
+      },
+      {
+        "opis": "Sprzęt miarowy: pipeta jednomiarowa 20 cm³",
+        "uwaga": "Sprzęt miarowy wpisz razem z pojemnością.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "wm1"
+              ],
+              [
+                "wm2"
+              ],
+              [
+                "wm3"
+              ]
+            ],
+            "zawiera": [
+              "pipet"
+            ],
+            "oraz": [
+              "20"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Sprzęt miarowy: kolba miarowa 25 cm³",
+        "uwaga": "Sprzęt miarowy wpisz razem z pojemnością.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "wm1"
+              ],
+              [
+                "wm2"
+              ],
+              [
+                "wm3"
+              ]
+            ],
+            "zawiera": [
+              "kolb"
+            ],
+            "oraz": [
+              "25"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Sprzęt pomocniczy i aparatura – co najmniej 4 pozycji",
+        "uwaga": "Wypisz przyrząd, na którym mierzysz, i sprzęt pomocniczy.",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "wp1",
+              "wp2",
+              "wp3",
+              "wp4",
+              "wp5",
+              "wp6",
+              "wp7"
+            ],
+            "pozycje": [
+              [
+                "refraktometr"
+              ],
+              [
+                "bagietk"
+              ],
+              [
+                "bibuł"
+              ],
+              [
+                "zlewk"
+              ],
+              [
+                "gruszk",
+                "pompk"
+              ]
+            ],
+            "min": 4
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: albumin, 10",
+        "uwaga": "Nazwa lub wzór i stężenie w jednym wierszu.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "won1",
+                "wow1",
+                "wos1"
+              ],
+              [
+                "won2",
+                "wow2",
+                "wos2"
+              ],
+              [
+                "won3",
+                "wow3",
+                "wos3"
+              ]
+            ],
+            "zawiera": [
+              "albumin",
+              "białk"
+            ],
+            "oraz": [
+              "10"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: wod",
+        "uwaga": "Nazwa lub wzór w jednym wierszu.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "won1",
+                "wow1",
+                "wos1"
+              ],
+              [
+                "won2",
+                "wow2",
+                "wos2"
+              ],
+              [
+                "won3",
+                "wow3",
+                "wos3"
+              ]
+            ],
+            "zawiera": [
+              "wod",
+              "h2o"
+            ],
+            "oraz": []
+          }
+        ],
+        "wykaz": true
       }
     ],
     "rozwiazanie": [

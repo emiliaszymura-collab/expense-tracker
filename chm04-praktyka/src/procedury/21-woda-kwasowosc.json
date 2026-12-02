@@ -8,7 +8,7 @@
   "protokol": [
     {
       "tytul": "Zadanie egzaminacyjne",
-      "tresc": "Korzystając z zamieszczonej procedury, oznacz kwasowość mineralną i ogólną badanej wody.\nWykonaj dwa oznaczenia kwasowości ogólnej. Wyniki, obliczenia i wniosek zapisz w karcie wyników.\nPamiętaj o zasadach bhp. Po pracy uporządkuj stanowisko.\nCzas na wykonanie zadania: 180 minut."
+      "tresc": "Korzystając z zamieszczonej procedury, oznacz kwasowość mineralną i ogólną badanej wody.\nW tabeli 1 karty wyników sporządź wykaz sprzętu laboratoryjnego (sprzęt miarowy z pojemnością) i odczynników chemicznych niezbędnych do wykonania oznaczenia.\nWykonaj dwa oznaczenia kwasowości ogólnej. Wyniki, obliczenia i wniosek zapisz w karcie wyników.\nPamiętaj o zasadach bhp. Po pracy uporządkuj stanowisko.\nCzas na wykonanie zadania: 180 minut."
     },
     {
       "tytul": "Procedura",
@@ -668,6 +668,46 @@
     ],
     "sekcje": [
       {
+        "tytul": "Tabela 1. Wykaz sprzętu laboratoryjnego – sprzęt",
+        "opis": "Sprzęt niezbędny do wykonania oznaczenia. Przy sprzęcie miarowym podaj pojemność.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 7,
+          "kolumny": [
+            {
+              "naglowek": "Miarowy – należy podać pojemność",
+              "pole": "wm{i}"
+            },
+            {
+              "naglowek": "Pomocniczy / aparatura",
+              "pole": "wp{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 1. Wykaz odczynników chemicznych",
+        "opis": "Nazwa, wzór chemiczny i stężenie – jeżeli dotyczy.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 4,
+          "kolumny": [
+            {
+              "naglowek": "Nazwa",
+              "pole": "won{i}"
+            },
+            {
+              "naglowek": "Wzór chemiczny",
+              "pole": "wow{i}"
+            },
+            {
+              "naglowek": "Stężenie – jeżeli dotyczy",
+              "pole": "wos{i}"
+            }
+          ]
+        }
+      },
+      {
         "tytul": "Wyniki i obliczenia",
         "pola": [
           {
@@ -761,6 +801,208 @@
           "miejsca": 2,
           "jednostka": " mmol/dm³"
         }
+      },
+      {
+        "opis": "Sprzęt miarowy: pipeta jednomiarowa 100 cm³",
+        "uwaga": "Sprzęt miarowy wpisz razem z pojemnością.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "wm1"
+              ],
+              [
+                "wm2"
+              ],
+              [
+                "wm3"
+              ]
+            ],
+            "zawiera": [
+              "pipet"
+            ],
+            "oraz": [
+              "100"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Sprzęt miarowy: biureta 25 cm³",
+        "uwaga": "Sprzęt miarowy wpisz razem z pojemnością.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "wm1"
+              ],
+              [
+                "wm2"
+              ],
+              [
+                "wm3"
+              ]
+            ],
+            "zawiera": [
+              "biuret"
+            ],
+            "oraz": [
+              "25"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Sprzęt pomocniczy i aparatura – co najmniej 4 pozycji",
+        "uwaga": "Wypisz przyrząd, na którym mierzysz, i sprzęt pomocniczy.",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "wp1",
+              "wp2",
+              "wp3",
+              "wp4",
+              "wp5",
+              "wp6",
+              "wp7"
+            ],
+            "pozycje": [
+              [
+                "kolb"
+              ],
+              [
+                "statyw"
+              ],
+              [
+                "łap"
+              ],
+              [
+                "lejek"
+              ],
+              [
+                "zlewk"
+              ]
+            ],
+            "min": 4
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: naoh, 0,05",
+        "uwaga": "Nazwa lub wzór i stężenie w jednym wierszu.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "won1",
+                "wow1",
+                "wos1"
+              ],
+              [
+                "won2",
+                "wow2",
+                "wos2"
+              ],
+              [
+                "won3",
+                "wow3",
+                "wos3"
+              ],
+              [
+                "won4",
+                "wow4",
+                "wos4"
+              ]
+            ],
+            "zawiera": [
+              "naoh",
+              "wodorotlen"
+            ],
+            "oraz": [
+              "0.05"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: fenoloft",
+        "uwaga": "Nazwa lub wzór w jednym wierszu.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "won1",
+                "wow1",
+                "wos1"
+              ],
+              [
+                "won2",
+                "wow2",
+                "wos2"
+              ],
+              [
+                "won3",
+                "wow3",
+                "wos3"
+              ],
+              [
+                "won4",
+                "wow4",
+                "wos4"
+              ]
+            ],
+            "zawiera": [
+              "fenoloft"
+            ],
+            "oraz": []
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: oranż",
+        "uwaga": "Nazwa lub wzór w jednym wierszu.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "won1",
+                "wow1",
+                "wos1"
+              ],
+              [
+                "won2",
+                "wow2",
+                "wos2"
+              ],
+              [
+                "won3",
+                "wow3",
+                "wos3"
+              ],
+              [
+                "won4",
+                "wow4",
+                "wos4"
+              ]
+            ],
+            "zawiera": [
+              "oranż"
+            ],
+            "oraz": []
+          }
+        ],
+        "wykaz": true
       }
     ],
     "rozwiazanie": [

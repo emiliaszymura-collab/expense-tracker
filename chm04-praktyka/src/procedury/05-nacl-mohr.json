@@ -880,7 +880,7 @@
     ],
     "sekcje": [
       {
-        "tytul": "Część A",
+        "tytul": "Tabela 1. Dokumentacja z wykonania oznaczenia zawartości soli – część A",
         "opis": "Strzałkę zapisz jako -> albo =. Osad możesz oznaczyć strzałką w dół lub pominąć.",
         "pola": [
           {
@@ -921,7 +921,7 @@
         ]
       },
       {
-        "tytul": "Część B",
+        "tytul": "Tabela 1. – część B: wyniki badań analitycznych",
         "tabela": {
           "wiersze": 3,
           "kolumny": [

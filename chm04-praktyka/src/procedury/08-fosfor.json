@@ -935,7 +935,75 @@
     ],
     "sekcje": [
       {
-        "tytul": "Tabela 2. Dokumentacja z badań",
+        "tytul": "Tabela 1. Wykaz sprzętu i odczynników – przygotowanie próbki do badań",
+        "opis": "Sprzęt miarowy podaj wraz z pojemnością.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 10,
+          "kolumny": [
+            {
+              "naglowek": "Sprzęt miarowy (z pojemnością)",
+              "pole": "am{i}"
+            },
+            {
+              "naglowek": "Sprzęt pomocniczy",
+              "pole": "ap{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 1. – badanie odczynu",
+        "opis": "",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 3,
+          "kolumny": [
+            {
+              "naglowek": "Sprzęt miarowy (z pojemnością)",
+              "pole": "bm{i}"
+            },
+            {
+              "naglowek": "Sprzęt pomocniczy",
+              "pole": "bp{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 1. – wykonanie oznaczenia zawartości fosforu",
+        "opis": "",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 8,
+          "kolumny": [
+            {
+              "naglowek": "Sprzęt miarowy (z pojemnością)",
+              "pole": "cm{i}"
+            },
+            {
+              "naglowek": "Sprzęt pomocniczy",
+              "pole": "cp{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 1. – odczynniki i substancje pomocnicze",
+        "opis": "Nazwa i stężenie – jeżeli dotyczy.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 6,
+          "kolumny": [
+            {
+              "naglowek": "Odczynnik (nazwa, stężenie)",
+              "pole": "od{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 2. Dokumentacja z przeprowadzonych badań analitycznych",
         "pola": [
           {
             "id": "m",
@@ -973,7 +1041,7 @@
         ]
       },
       {
-        "tytul": "Tabela 3. Obliczenia zawartości fosforu",
+        "tytul": "Tabela 3. Dokumentacja z obliczeń zawartości fosforu",
         "pola": [
           {
             "id": "x1",
@@ -1134,6 +1202,467 @@
             "ile": 1
           }
         ]
+      },
+      {
+        "opis": "Przygotowanie: kolba miarowa 250 cm³ i cylinder 250 cm³",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "am1"
+              ],
+              [
+                "am2"
+              ],
+              [
+                "am3"
+              ]
+            ],
+            "zawiera": [
+              "kolb"
+            ],
+            "oraz": [
+              "250"
+            ]
+          },
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "am1"
+              ],
+              [
+                "am2"
+              ],
+              [
+                "am3"
+              ]
+            ],
+            "zawiera": [
+              "cylind"
+            ],
+            "oraz": [
+              "250"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Przygotowanie – co najmniej 6 sprzętów pomocniczych, w tym waga i mieszadło magnetyczne",
+        "uwaga": "Np. waga, łyżeczka, zestaw do sączenia, moździerz, naczynko wagowe, mieszadło, zlewki, szkiełko zegarkowe, lejek, bagietka, tryskawka.",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "ap1",
+              "ap2",
+              "ap3",
+              "ap4",
+              "ap5",
+              "ap6",
+              "ap7",
+              "ap8",
+              "ap9",
+              "ap10"
+            ],
+            "pozycje": [
+              [
+                "wag"
+              ],
+              [
+                "łyżecz"
+              ],
+              [
+                "sącz",
+                "pierścień"
+              ],
+              [
+                "moździerz"
+              ],
+              [
+                "naczynk"
+              ],
+              [
+                "mieszadł"
+              ],
+              [
+                "zlewk"
+              ],
+              [
+                "szkiełk"
+              ],
+              [
+                "lejek"
+              ],
+              [
+                "bagietk"
+              ],
+              [
+                "tryskawk"
+              ]
+            ],
+            "min": 6
+          },
+          {
+            "typ": "lista",
+            "pola": [
+              "ap1",
+              "ap2",
+              "ap3",
+              "ap4",
+              "ap5",
+              "ap6",
+              "ap7",
+              "ap8",
+              "ap9",
+              "ap10"
+            ],
+            "pozycje": [
+              [
+                "wag"
+              ],
+              [
+                "mieszadł"
+              ]
+            ],
+            "min": 2
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Badanie odczynu: cylinder 25 cm³ i zlewka",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "bm1"
+              ],
+              [
+                "bm2"
+              ]
+            ],
+            "zawiera": [
+              "cylind"
+            ],
+            "oraz": [
+              "25"
+            ]
+          },
+          {
+            "typ": "lista",
+            "pola": [
+              "bp1",
+              "bp2",
+              "bp3"
+            ],
+            "pozycje": [
+              [
+                "zlewk"
+              ]
+            ],
+            "min": 1
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Wykonanie oznaczenia: pipeta jednomiarowa 50 cm³, cylinder 250 cm³, biureta 25 cm³",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "cm1"
+              ],
+              [
+                "cm2"
+              ],
+              [
+                "cm3"
+              ],
+              [
+                "cm4"
+              ]
+            ],
+            "zawiera": [
+              "pipet"
+            ],
+            "oraz": [
+              "50"
+            ]
+          },
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "cm1"
+              ],
+              [
+                "cm2"
+              ],
+              [
+                "cm3"
+              ],
+              [
+                "cm4"
+              ]
+            ],
+            "zawiera": [
+              "cylind"
+            ],
+            "oraz": [
+              "250"
+            ]
+          },
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "cm1"
+              ],
+              [
+                "cm2"
+              ],
+              [
+                "cm3"
+              ],
+              [
+                "cm4"
+              ]
+            ],
+            "zawiera": [
+              "biuret"
+            ],
+            "oraz": [
+              "25"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Wykonanie oznaczenia – co najmniej 4 z: zlewki, mieszadło, statyw, łapa, gruszka/pompka, lejek, tryskawka",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "cp1",
+              "cp2",
+              "cp3",
+              "cp4",
+              "cp5",
+              "cp6",
+              "cp7",
+              "cp8"
+            ],
+            "pozycje": [
+              [
+                "zlewk"
+              ],
+              [
+                "mieszadł"
+              ],
+              [
+                "statyw"
+              ],
+              [
+                "łap"
+              ],
+              [
+                "gruszk",
+                "pompk"
+              ],
+              [
+                "lejek"
+              ],
+              [
+                "tryskawk"
+              ]
+            ],
+            "min": 4
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: wodorotlenek sodu 0,1 mol/dm³ i 0,5 mol/dm³",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "od1"
+              ],
+              [
+                "od2"
+              ],
+              [
+                "od3"
+              ],
+              [
+                "od4"
+              ],
+              [
+                "od5"
+              ],
+              [
+                "od6"
+              ]
+            ],
+            "zawiera": [
+              "wodorotlen",
+              "naoh"
+            ],
+            "oraz": [
+              "0.1"
+            ]
+          },
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "od1"
+              ],
+              [
+                "od2"
+              ],
+              [
+                "od3"
+              ],
+              [
+                "od4"
+              ],
+              [
+                "od5"
+              ],
+              [
+                "od6"
+              ]
+            ],
+            "zawiera": [
+              "wodorotlen",
+              "naoh"
+            ],
+            "oraz": [
+              "0.5"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: oranż metylowy",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "od1"
+              ],
+              [
+                "od2"
+              ],
+              [
+                "od3"
+              ],
+              [
+                "od4"
+              ],
+              [
+                "od5"
+              ],
+              [
+                "od6"
+              ]
+            ],
+            "zawiera": [
+              "oranż"
+            ],
+            "oraz": []
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: fenoloftaleina",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "od1"
+              ],
+              [
+                "od2"
+              ],
+              [
+                "od3"
+              ],
+              [
+                "od4"
+              ],
+              [
+                "od5"
+              ],
+              [
+                "od6"
+              ]
+            ],
+            "zawiera": [
+              "fenoloft"
+            ],
+            "oraz": []
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: chlorek wapnia, CaCl₂, 30%",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "od1"
+              ],
+              [
+                "od2"
+              ],
+              [
+                "od3"
+              ],
+              [
+                "od4"
+              ],
+              [
+                "od5"
+              ],
+              [
+                "od6"
+              ]
+            ],
+            "zawiera": [
+              "chlorek wap",
+              "cacl2"
+            ],
+            "oraz": [
+              "30"
+            ]
+          }
+        ],
+        "wykaz": true
       }
     ],
     "rozwiazanie": [

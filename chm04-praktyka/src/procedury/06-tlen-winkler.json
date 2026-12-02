@@ -875,7 +875,57 @@
     ],
     "sekcje": [
       {
-        "tytul": "Tabela 3. Dokumentacja z badań",
+        "tytul": "Tabela 1. Wykaz sprzętu – oznaczenie tlenu rozpuszczonego metodą Winklera",
+        "opis": "Sprzęt miarowy podaj z pojemnością.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 8,
+          "kolumny": [
+            {
+              "naglowek": "Sprzęt miarowy (z pojemnością)",
+              "pole": "sm{i}"
+            },
+            {
+              "naglowek": "Pozostały sprzęt",
+              "pole": "sp{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 1. Wykaz sprzętu – oznaczenie pH badanej wody",
+        "opis": "",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 4,
+          "kolumny": [
+            {
+              "naglowek": "Sprzęt miarowy (z pojemnością)",
+              "pole": "sn{i}"
+            },
+            {
+              "naglowek": "Pozostały sprzęt",
+              "pole": "sq{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 2. Wykaz odczynników chemicznych – oznaczenie tlenu rozpuszczonego",
+        "opis": "Nazwa lub wzór sumaryczny / stężenie.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 6,
+          "kolumny": [
+            {
+              "naglowek": "Odczynniki (nazwa lub wzór / stężenie)",
+              "pole": "od{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 3. Dokumentacja z przeprowadzonych badań analitycznych",
         "pola": [
           {
             "id": "vp",
@@ -933,7 +983,7 @@
         ]
       },
       {
-        "tytul": "Tabela 4. Ocena wody",
+        "tytul": "Tabela 4. Ocena badanej próbki wody na podstawie uzyskanych wyników i norm",
         "opis": "Klasę wpisz cyfrą od 1 do 5.",
         "pola": [
           {
@@ -1138,6 +1188,468 @@
             "tol": 0.1
           }
         ]
+      },
+      {
+        "opis": "Sprzęt miarowy: biureta 10 cm³",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "sm1"
+              ],
+              [
+                "sm2"
+              ],
+              [
+                "sm3"
+              ],
+              [
+                "sm4"
+              ],
+              [
+                "sm5"
+              ]
+            ],
+            "zawiera": [
+              "biuret"
+            ],
+            "oraz": [
+              "10"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Sprzęt miarowy: pipeta jednomiarowa 100 cm³",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "sm1"
+              ],
+              [
+                "sm2"
+              ],
+              [
+                "sm3"
+              ],
+              [
+                "sm4"
+              ],
+              [
+                "sm5"
+              ]
+            ],
+            "zawiera": [
+              "pipet"
+            ],
+            "oraz": [
+              "100"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Sprzęt miarowy: pipeta 2 cm³",
+        "uwaga": "Do wprowadzania odczynników pod powierzchnię wody.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "sm1"
+              ],
+              [
+                "sm2"
+              ],
+              [
+                "sm3"
+              ],
+              [
+                "sm4"
+              ],
+              [
+                "sm5"
+              ]
+            ],
+            "zawiera": [
+              "pipet"
+            ],
+            "oraz": [
+              "2"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Sprzęt miarowy: pipeta wielomiarowa 5 cm³",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "sm1"
+              ],
+              [
+                "sm2"
+              ],
+              [
+                "sm3"
+              ],
+              [
+                "sm4"
+              ],
+              [
+                "sm5"
+              ]
+            ],
+            "zawiera": [
+              "pipet"
+            ],
+            "oraz": [
+              "5"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Pozostały sprzęt: kolba stożkowa",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "sp1",
+              "sp2",
+              "sp3",
+              "sp4",
+              "sp5",
+              "sp6",
+              "sp7",
+              "sp8"
+            ],
+            "pozycje": [
+              [
+                "kolb"
+              ]
+            ],
+            "min": 1
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Pozostały sprzęt – co najmniej 3 z: butelka z korkiem na szlif, statyw, łapa, łącznik, gruszka/pompka, termometr",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "sp1",
+              "sp2",
+              "sp3",
+              "sp4",
+              "sp5",
+              "sp6",
+              "sp7",
+              "sp8"
+            ],
+            "pozycje": [
+              [
+                "butelk"
+              ],
+              [
+                "statyw"
+              ],
+              [
+                "łap"
+              ],
+              [
+                "łącznik"
+              ],
+              [
+                "gruszk",
+                "pompk"
+              ],
+              [
+                "termometr"
+              ]
+            ],
+            "min": 3
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "pH: cylinder miarowy 50 cm³",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "sn1"
+              ],
+              [
+                "sn2"
+              ],
+              [
+                "sn3"
+              ]
+            ],
+            "zawiera": [
+              "cylind"
+            ],
+            "oraz": [
+              "50"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "pH: pehametr z elektrodą",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "sq1",
+              "sq2",
+              "sq3",
+              "sq4"
+            ],
+            "pozycje": [
+              [
+                "pehametr",
+                "ph-metr",
+                "phmetr",
+                "miernik"
+              ],
+              [
+                "elektrod"
+              ]
+            ],
+            "min": 2
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "pH: zlewka i tryskawka",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "sq1",
+              "sq2",
+              "sq3",
+              "sq4"
+            ],
+            "pozycje": [
+              [
+                "zlewk"
+              ],
+              [
+                "tryskawk"
+              ]
+            ],
+            "min": 2
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: (zasadowy roztwór) jodku potasu, KI",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "od1"
+              ],
+              [
+                "od2"
+              ],
+              [
+                "od3"
+              ],
+              [
+                "od4"
+              ],
+              [
+                "od5"
+              ],
+              [
+                "od6"
+              ]
+            ],
+            "zawiera": [
+              "ki",
+              "jodek",
+              "jodk"
+            ],
+            "oraz": []
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: siarczan(VI) manganu(II), MnSO₄",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "od1"
+              ],
+              [
+                "od2"
+              ],
+              [
+                "od3"
+              ],
+              [
+                "od4"
+              ],
+              [
+                "od5"
+              ],
+              [
+                "od6"
+              ]
+            ],
+            "zawiera": [
+              "mnso4",
+              "siarczan mangan",
+              "siarczanu mangan",
+              "mangan"
+            ],
+            "oraz": []
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: kwas siarkowy(VI), H₂SO₄ – stężony (95%)",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "od1"
+              ],
+              [
+                "od2"
+              ],
+              [
+                "od3"
+              ],
+              [
+                "od4"
+              ],
+              [
+                "od5"
+              ],
+              [
+                "od6"
+              ]
+            ],
+            "zawiera": [
+              "h2so4",
+              "siarkow"
+            ],
+            "oraz": []
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: tiosiarczan sodu, Na₂S₂O₃, 0,0250 mol/dm³",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "od1"
+              ],
+              [
+                "od2"
+              ],
+              [
+                "od3"
+              ],
+              [
+                "od4"
+              ],
+              [
+                "od5"
+              ],
+              [
+                "od6"
+              ]
+            ],
+            "zawiera": [
+              "na2s2o3",
+              "tiosiarczan"
+            ],
+            "oraz": [
+              "0.025"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: skrobia, 0,5%",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "od1"
+              ],
+              [
+                "od2"
+              ],
+              [
+                "od3"
+              ],
+              [
+                "od4"
+              ],
+              [
+                "od5"
+              ],
+              [
+                "od6"
+              ]
+            ],
+            "zawiera": [
+              "skrobi",
+              "c6h10o5"
+            ],
+            "oraz": [
+              "0.5"
+            ]
+          }
+        ],
+        "wykaz": true
       }
     ],
     "rozwiazanie": [

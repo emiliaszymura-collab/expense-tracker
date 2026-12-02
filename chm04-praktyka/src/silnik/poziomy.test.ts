@@ -71,3 +71,14 @@ describe.each(poziomy.filter((p) => p.karta).map((p) => [p.id, p] as const))('ka
     }
   });
 });
+
+describe.each(poziomy.filter((p) => p.karta).map((p) => [p.id, p] as const))('pola karty %s', (_, poziom) => {
+  it('każde pole w karcie występuje tylko raz', () => {
+    const ids: string[] = [];
+    for (const s of poziom.karta!.sekcje) {
+      for (const k of s.tabela?.kolumny ?? []) for (let i = 1; i <= s.tabela!.wiersze; i++) ids.push(k.pole.replace('{i}', String(i)));
+      for (const p of s.pola ?? []) ids.push(p.id);
+    }
+    expect(ids.filter((x, i) => ids.indexOf(x) !== i)).toEqual([]);
+  });
+});

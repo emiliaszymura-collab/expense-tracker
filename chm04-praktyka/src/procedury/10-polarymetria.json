@@ -7,7 +7,7 @@
   "protokol": [
     {
       "tytul": "Zadanie egzaminacyjne",
-      "tresc": "Korzystając z zamieszczonej procedury, oznacz stężenie sacharozy w syropie metodą polarymetryczną.\nPrzygotuj rozcieńczenie próbki syropu w kolbie miarowej. Wyzeruj polarymetr na wodzie destylowanej, a następnie wykonaj trzy odczyty kąta skręcenia płaszczyzny polaryzacji dla badanego roztworu.\nOblicz stężenie sacharozy w roztworze mierzonym i w syropie (uwzględnij rozcieńczenie). Porównaj wynik z deklaracją producenta: 60 g sacharozy w 100 cm³ syropu (dopuszczalna różnica ±2 g/100 cm³).\nWyniki, obliczenia i wniosek zapisz w karcie wyników.\nPamiętaj o zasadach bhp. Po pracy umyj rurkę polarymetryczną, wyłącz lampę i uporządkuj stanowisko.\nCzas na wykonanie zadania: 180 minut.\nOcenie podlegać będą:\n- przebieg przygotowania próbki i pomiarów (rozcieńczenie, zerowanie, napełnienie rurki bez pęcherzyka, odczyt),\n- dokumentacja pomiarów i obliczeń – karta wyników,\n- uporządkowane stanowisko pracy."
+      "tresc": "Korzystając z zamieszczonej procedury, oznacz stężenie sacharozy w syropie metodą polarymetryczną.\nW tabeli 1 karty wyników sporządź wykaz sprzętu laboratoryjnego (sprzęt miarowy z pojemnością) i odczynników chemicznych niezbędnych do wykonania oznaczenia.\nPrzygotuj rozcieńczenie próbki syropu w kolbie miarowej. Wyzeruj polarymetr na wodzie destylowanej, a następnie wykonaj trzy odczyty kąta skręcenia płaszczyzny polaryzacji dla badanego roztworu.\nOblicz stężenie sacharozy w roztworze mierzonym i w syropie (uwzględnij rozcieńczenie). Porównaj wynik z deklaracją producenta: 60 g sacharozy w 100 cm³ syropu (dopuszczalna różnica ±2 g/100 cm³).\nWyniki, obliczenia i wniosek zapisz w karcie wyników.\nPamiętaj o zasadach bhp. Po pracy umyj rurkę polarymetryczną, wyłącz lampę i uporządkuj stanowisko.\nCzas na wykonanie zadania: 180 minut.\nOcenie podlegać będą:\n- przebieg przygotowania próbki i pomiarów (rozcieńczenie, zerowanie, napełnienie rurki bez pęcherzyka, odczyt),\n- dokumentacja pomiarów i obliczeń – karta wyników,\n- uporządkowane stanowisko pracy."
     },
     {
       "tytul": "Procedura",
@@ -496,6 +496,46 @@
     ],
     "sekcje": [
       {
+        "tytul": "Tabela 1. Wykaz sprzętu laboratoryjnego – sprzęt",
+        "opis": "Sprzęt niezbędny do wykonania oznaczenia. Przy sprzęcie miarowym podaj pojemność.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 8,
+          "kolumny": [
+            {
+              "naglowek": "Miarowy – należy podać pojemność",
+              "pole": "wm{i}"
+            },
+            {
+              "naglowek": "Pomocniczy / aparatura",
+              "pole": "wp{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 1. Wykaz odczynników chemicznych",
+        "opis": "Nazwa, wzór chemiczny i stężenie – jeżeli dotyczy.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 2,
+          "kolumny": [
+            {
+              "naglowek": "Nazwa",
+              "pole": "won{i}"
+            },
+            {
+              "naglowek": "Wzór chemiczny",
+              "pole": "wow{i}"
+            },
+            {
+              "naglowek": "Stężenie – jeżeli dotyczy",
+              "pole": "wos{i}"
+            }
+          ]
+        }
+      },
+      {
         "tytul": "Dokumentacja z pomiarów",
         "pola": [
           {
@@ -660,6 +700,129 @@
             ]
           }
         ]
+      },
+      {
+        "opis": "Sprzęt miarowy: pipeta jednomiarowa 25 cm³",
+        "uwaga": "Sprzęt miarowy wpisz razem z pojemnością.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "wm1"
+              ],
+              [
+                "wm2"
+              ],
+              [
+                "wm3"
+              ]
+            ],
+            "zawiera": [
+              "pipet"
+            ],
+            "oraz": [
+              "25"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Sprzęt miarowy: kolba miarowa 100 cm³",
+        "uwaga": "Sprzęt miarowy wpisz razem z pojemnością.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "wm1"
+              ],
+              [
+                "wm2"
+              ],
+              [
+                "wm3"
+              ]
+            ],
+            "zawiera": [
+              "kolb"
+            ],
+            "oraz": [
+              "100"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Sprzęt pomocniczy i aparatura – co najmniej 5 pozycji",
+        "uwaga": "Wypisz przyrząd, na którym mierzysz, i sprzęt pomocniczy.",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "wp1",
+              "wp2",
+              "wp3",
+              "wp4",
+              "wp5",
+              "wp6",
+              "wp7",
+              "wp8"
+            ],
+            "pozycje": [
+              [
+                "polarymetr"
+              ],
+              [
+                "rurk"
+              ],
+              [
+                "zlewk"
+              ],
+              [
+                "lejek"
+              ],
+              [
+                "tryskawk"
+              ],
+              [
+                "gruszk",
+                "pompk"
+              ]
+            ],
+            "min": 5
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: wod",
+        "uwaga": "Nazwa lub wzór w jednym wierszu.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "won1",
+                "wow1",
+                "wos1"
+              ],
+              [
+                "won2",
+                "wow2",
+                "wos2"
+              ]
+            ],
+            "zawiera": [
+              "wod",
+              "h2o"
+            ],
+            "oraz": []
+          }
+        ],
+        "wykaz": true
       }
     ],
     "rozwiazanie": [

@@ -8,7 +8,7 @@
   "protokol": [
     {
       "tytul": "Zadanie egzaminacyjne",
-      "tresc": "Korzystając z zamieszczonej procedury, oznacz utlenialność (indeks nadmanganianowy) badanej wody metodą Kubla. Wykonaj oznaczenie i próbę ślepą.\nOceń, czy woda spełnia wymaganie dla wody do spożycia: utlenialność do 5 mg O₂/dm³.\nWyniki, obliczenia i ocenę zapisz w karcie wyników.\nPamiętaj o zasadach bhp – stężony kwas siarkowy, gorące roztwory (rękawice, okulary). Po pracy uporządkuj stanowisko.\nCzas na wykonanie zadania: 180 minut."
+      "tresc": "Korzystając z zamieszczonej procedury, oznacz utlenialność (indeks nadmanganianowy) badanej wody metodą Kubla. Wykonaj oznaczenie i próbę ślepą.\nW tabeli 1 karty wyników sporządź wykaz sprzętu laboratoryjnego (sprzęt miarowy z pojemnością) i odczynników chemicznych niezbędnych do wykonania oznaczenia.\nOceń, czy woda spełnia wymaganie dla wody do spożycia: utlenialność do 5 mg O₂/dm³.\nWyniki, obliczenia i ocenę zapisz w karcie wyników.\nPamiętaj o zasadach bhp – stężony kwas siarkowy, gorące roztwory (rękawice, okulary). Po pracy uporządkuj stanowisko.\nCzas na wykonanie zadania: 180 minut."
     },
     {
       "tytul": "Procedura",
@@ -685,6 +685,46 @@
     ],
     "sekcje": [
       {
+        "tytul": "Tabela 1. Wykaz sprzętu laboratoryjnego – sprzęt",
+        "opis": "Sprzęt niezbędny do wykonania oznaczenia. Przy sprzęcie miarowym podaj pojemność.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 7,
+          "kolumny": [
+            {
+              "naglowek": "Miarowy – należy podać pojemność",
+              "pole": "wm{i}"
+            },
+            {
+              "naglowek": "Pomocniczy / aparatura",
+              "pole": "wp{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 1. Wykaz odczynników chemicznych",
+        "opis": "Nazwa, wzór chemiczny i stężenie – jeżeli dotyczy.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 4,
+          "kolumny": [
+            {
+              "naglowek": "Nazwa",
+              "pole": "won{i}"
+            },
+            {
+              "naglowek": "Wzór chemiczny",
+              "pole": "wow{i}"
+            },
+            {
+              "naglowek": "Stężenie – jeżeli dotyczy",
+              "pole": "wos{i}"
+            }
+          ]
+        }
+      },
+      {
         "tytul": "Wyniki i ocena",
         "pola": [
           {
@@ -770,6 +810,252 @@
             ]
           }
         ]
+      },
+      {
+        "opis": "Sprzęt miarowy: pipeta jednomiarowa 100 cm³",
+        "uwaga": "Sprzęt miarowy wpisz razem z pojemnością.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "wm1"
+              ],
+              [
+                "wm2"
+              ],
+              [
+                "wm3"
+              ],
+              [
+                "wm4"
+              ]
+            ],
+            "zawiera": [
+              "pipet"
+            ],
+            "oraz": [
+              "100"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Sprzęt miarowy: pipeta jednomiarowa 20 cm³",
+        "uwaga": "Sprzęt miarowy wpisz razem z pojemnością.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "wm1"
+              ],
+              [
+                "wm2"
+              ],
+              [
+                "wm3"
+              ],
+              [
+                "wm4"
+              ]
+            ],
+            "zawiera": [
+              "pipet"
+            ],
+            "oraz": [
+              "20"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Sprzęt miarowy: biureta 25 cm³",
+        "uwaga": "Sprzęt miarowy wpisz razem z pojemnością.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "wm1"
+              ],
+              [
+                "wm2"
+              ],
+              [
+                "wm3"
+              ],
+              [
+                "wm4"
+              ]
+            ],
+            "zawiera": [
+              "biuret"
+            ],
+            "oraz": [
+              "25"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Sprzęt pomocniczy i aparatura – co najmniej 4 pozycji",
+        "uwaga": "Wypisz przyrząd, na którym mierzysz, i sprzęt pomocniczy.",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "wp1",
+              "wp2",
+              "wp3",
+              "wp4",
+              "wp5",
+              "wp6",
+              "wp7"
+            ],
+            "pozycje": [
+              [
+                "kolb"
+              ],
+              [
+                "płyt",
+                "łaźni",
+                "palnik"
+              ],
+              [
+                "statyw"
+              ],
+              [
+                "łap"
+              ],
+              [
+                "zlewk"
+              ]
+            ],
+            "min": 4
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: kmno4, 0,002",
+        "uwaga": "Nazwa lub wzór i stężenie w jednym wierszu.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "won1",
+                "wow1",
+                "wos1"
+              ],
+              [
+                "won2",
+                "wow2",
+                "wos2"
+              ],
+              [
+                "won3",
+                "wow3",
+                "wos3"
+              ],
+              [
+                "won4",
+                "wow4",
+                "wos4"
+              ]
+            ],
+            "zawiera": [
+              "kmno4",
+              "nadmangan",
+              "manganian"
+            ],
+            "oraz": [
+              "0.002"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: h2so4",
+        "uwaga": "Nazwa lub wzór w jednym wierszu.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "won1",
+                "wow1",
+                "wos1"
+              ],
+              [
+                "won2",
+                "wow2",
+                "wos2"
+              ],
+              [
+                "won3",
+                "wow3",
+                "wos3"
+              ],
+              [
+                "won4",
+                "wow4",
+                "wos4"
+              ]
+            ],
+            "zawiera": [
+              "h2so4",
+              "siarkow"
+            ],
+            "oraz": []
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: szczaw, 0,005",
+        "uwaga": "Nazwa lub wzór i stężenie w jednym wierszu.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "won1",
+                "wow1",
+                "wos1"
+              ],
+              [
+                "won2",
+                "wow2",
+                "wos2"
+              ],
+              [
+                "won3",
+                "wow3",
+                "wos3"
+              ],
+              [
+                "won4",
+                "wow4",
+                "wos4"
+              ]
+            ],
+            "zawiera": [
+              "szczaw",
+              "c2h2o4",
+              "h2c2o4"
+            ],
+            "oraz": [
+              "0.005"
+            ]
+          }
+        ],
+        "wykaz": true
       }
     ],
     "rozwiazanie": [

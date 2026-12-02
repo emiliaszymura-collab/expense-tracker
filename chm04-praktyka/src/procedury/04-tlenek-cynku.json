@@ -1047,7 +1047,7 @@
     ],
     "sekcje": [
       {
-        "tytul": "Wyniki miareczkowania",
+        "tytul": "Tabela 1. Dokumentacja z oznaczania zawartości tlenku cynku w próbce pasty cynkowej – wyniki miareczkowania",
         "opis": "cm³ – jedno miejsce po przecinku, dm³ – cztery miejsca.",
         "tabela": {
           "wiersze": 2,
@@ -1064,7 +1064,7 @@
         }
       },
       {
-        "tytul": "Dane do obliczeń",
+        "tytul": "Tabela 1. – dane do obliczeń",
         "pola": [
           {
             "id": "vsr",
@@ -1098,7 +1098,7 @@
         ]
       },
       {
-        "tytul": "Obliczenia i ocena",
+        "tytul": "Tabela 1. – obliczenia i ocena",
         "pola": [
           {
             "id": "mzno",

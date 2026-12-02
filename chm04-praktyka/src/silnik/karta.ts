@@ -25,6 +25,14 @@ const miejsca = (s: string | undefined) => {
 };
 const fmt = (x: number, n: number) => x.toFixed(n).replace('.', ',');
 const bezZnakow = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l');
+/** Do wykazów: przecinek dziesiętny = kropka, „cm³” = „cm3”, „2 %” = „2%”, indeksy dolne = cyfry. */
+const doWykazu = (s: string) =>
+  bezZnakow(s)
+    .replace(/[₀-₉]/g, (c) => String('₀₁₂₃₄₅₆₇₈₉'.indexOf(c)))
+    .replace(/³/g, '3')
+    .replace(/(\d),(\d)/g, '$1.$2')
+    .replace(/\s+%/g, '%')
+    .replace(/\s+/g, ' ');
 
 export function losujPomiary(spec: KartaSpec, los: () => number = Math.random): Pomiary {
   const p: Pomiary = {};
@@ -109,6 +117,15 @@ function sprawdz(s: Sprawdzenie, p: Pomiary, o: Odpowiedzi): boolean {
       // pełna nazwa innej opcji w odpowiedzi = zła identyfikacja (np. „glukoza” zamiast „sacharoza”)
       return s.opcje[n].some((x) => t.includes(bezZnakow(x))) && !inne.some((x) => t.includes(bezZnakow(x)) && !s.opcje[n].some((y) => bezZnakow(y).includes(bezZnakow(x))));
     }
+    case 'wiersz':
+      return s.wiersze.some((w) => {
+        const t = doWykazu(w.map((id) => o[id] ?? '').join(' '));
+        return s.zawiera.some((x) => t.includes(doWykazu(x))) && s.oraz.every((x) => t.includes(doWykazu(x)));
+      });
+    case 'lista': {
+      const t = doWykazu(s.pola.map((id) => o[id] ?? '').join(' | '));
+      return s.pozycje.filter((p) => p.some((x) => t.includes(doWykazu(x)))).length >= s.min;
+    }
     case 'niepuste':
       return (o[s.pole] ?? '').trim().length > 0;
   }
@@ -125,6 +142,26 @@ export function ocenKarte(spec: KartaSpec, p: Pomiary, o: Odpowiedzi): Kryterium
     return { opis: k.opis, ok, uwaga: ok ? undefined : uwaga };
   });
 }
+
+/** Pełne nazwy do arkusza wzorcowego (klucz = rdzeń używany w kryteriach wykazów). */
+const NAZWY: Record<string, string> = {
+  biuret: 'biureta', cylind: 'cylinder miarowy', pipet: 'pipeta jednomiarowa', kolb: 'kolba stożkowa', wag: 'waga laboratoryjna',
+  zlewk: 'zlewka', 'łap': 'łapa', lejek: 'lejek', wkrapla: 'wkraplacz', tryskawk: 'tryskawka', bagietk: 'bagietka', statyw: 'statyw',
+  'łącznik': 'łącznik', gruszk: 'gruszka do pipet', 'mieszadł': 'mieszadło magnetyczne', 'moździerz': 'moździerz z tłuczkiem',
+  'łyżecz': 'łyżeczka', naczynk: 'naczynko wagowe', 'szkiełk': 'szkiełko zegarkowe', 'tłucz': 'tłuczek', termometr: 'termometr',
+  butelk: 'butelka z korkiem na szlif', pehametr: 'pehametr', elektrod: 'elektroda', czujnik: 'czujnik temperatury', 'sącz': 'zestaw do sączenia',
+  'kwas soln': 'kwas solny HCl', 'oranż': 'oranż metylowy', wod: 'woda destylowana H₂O', fenoloft: 'fenoloftaleina', wodorotlen: 'wodorotlenek sodu NaOH',
+  etanol: 'etanol C₂H₅OH', nurofen: 'nurofen forte 400 mg', ki: 'jodek potasu KI', mnso4: 'siarczan(VI) manganu(II) MnSO₄', h2so4: 'kwas siarkowy(VI) H₂SO₄ stężony',
+  na2s2o3: 'tiosiarczan sodu Na₂S₂O₃', skrobi: 'skrobia', 'chlorek wap': 'chlorek wapnia CaCl₂', zestaw: 'zestaw',
+  'bibuł': 'bibuła', rurk: 'rurka polarymetryczna', kuwet: 'kuweta', 'probówk': 'probówki', dygestor: 'dygestorium', papier: 'papierek wskaźnikowy',
+  'płyt': 'płyta grzewcza', sacharoz: 'sacharoza', 'żelaz': 'roztwór wzorcowy żelaza(III)', rodan: 'rodanek potasu KSCN', albumin: 'albumina',
+  edta: 'EDTA', bufor: 'bufor', 'czerń': 'czerń eriochromowa T', naoh: 'NaOH', hcl: 'HCl', agno3: 'azotan(V) srebra AgNO₃', k2cro4: 'chromian(VI) potasu K₂CrO₄',
+  kmno4: 'nadmanganian potasu KMnO₄', szczaw: 'kwas szczawiowy', amoniak: 'amoniak NH₃', konduktometr: 'konduktometr', refraktometr: 'refraktometr Abbego',
+  polarymetr: 'polarymetr', spektrofotometr: 'spektrofotometr', mureksyd: 'mureksyd', 'odczynnik biuret': 'odczynnik biuretowy',
+};
+const MIAROWE = ['biuret', 'cylind', 'pipet', 'kolb'];
+const nazwa = (rdzen: string) => NAZWY[rdzen] ?? rdzen;
+const liczbaPl = (x: string) => x.replace('.', ',');
 
 /** Arkusz wzorcowy: każde pole policzone ze wzorów kryteriów i zaokrąglone tak, jak wymaga karta. */
 export function wzorcoweWypelnienie(spec: KartaSpec, p: Pomiary): Odpowiedzi {
@@ -150,6 +187,30 @@ export function wzorcoweWypelnienie(spec: KartaSpec, p: Pomiary): Odpowiedzi {
       else if (s.typ === 'wybor') {
         const w = oblicz(s.wzor, z);
         if (Number.isFinite(w)) o[s.pole] = w > 0 ? s.tak[0] : s.nie[0];
+      } else if (s.typ === 'wiersz') {
+        const juz = s.wiersze.some((w) => {
+          const t = doWykazu(w.map((id) => o[id] ?? '').join(' '));
+          return s.zawiera.some((x) => t.includes(doWykazu(x))) && s.oraz.every((x) => t.includes(doWykazu(x)));
+        });
+        const wolny = s.wiersze.find((w) => w.every((id) => !o[id]));
+        if (!juz && wolny) {
+          if (wolny.length >= 3) {
+            o[wolny[0]] = nazwa(s.zawiera[0]);
+            o[wolny[wolny.length - 1]] = s.oraz.map(liczbaPl).join(' ') || '–';
+          } else {
+            const jedn = MIAROWE.includes(s.zawiera[0]) && s.oraz.length ? ' cm³' : '';
+            const n = s.zawiera[0] === 'kolb' && s.oraz.length ? 'kolba miarowa' : nazwa(s.zawiera[0]);
+            o[wolny[0]] = [n, ...s.oraz.map(liczbaPl)].join(' ') + jedn;
+          }
+        }
+      } else if (s.typ === 'lista') {
+        const t = () => doWykazu(s.pola.map((id) => o[id] ?? '').join(' | '));
+        for (const poz of s.pozycje) {
+          if (s.pozycje.filter((p) => p.some((x) => t().includes(doWykazu(x)))).length >= s.min) break;
+          if (poz.some((x) => t().includes(doWykazu(x)))) continue;
+          const wolne = s.pola.find((id) => !o[id]);
+          if (wolne) o[wolne] = nazwa(poz[0]);
+        }
       } else if (s.typ === 'tekstWg') {
         const n = Math.round(oblicz(s.wzor, z));
         if (n >= 0 && n < s.opcje.length) o[s.pole] = s.opcje[n][0];
@@ -165,8 +226,8 @@ export function wzorcoweWypelnienie(spec: KartaSpec, p: Pomiary): Odpowiedzi {
 
 /** Pola, których dotyczy kryterium (do zaznaczania błędów w arkuszu). */
 export function polaKryterium(s: Sprawdzenie): string[] {
-  const x = s as unknown as { pole?: string; pola?: string[] };
-  return [...(x.pole ? [x.pole] : []), ...(x.pola ?? [])];
+  const x = s as unknown as { pole?: string; pola?: string[]; wiersze?: string[][] };
+  return [...(x.pole ? [x.pole] : []), ...(x.pola ?? []), ...(x.wiersze ?? []).flat()];
 }
 
 /** Wstawia liczby do linii rozwiązania: {wzór|miejsca}. */

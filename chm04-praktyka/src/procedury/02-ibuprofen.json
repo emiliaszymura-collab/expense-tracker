@@ -908,6 +908,98 @@
         }
       },
       {
+        "tytul": "Tabela 2. Wykaz sprzętu i odczynników – przygotowanie próbki do badania",
+        "opis": "Dla sprzętu miarowego podaj pojemność; dla odczynników nazwę, wzór i stężenie.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 6,
+          "kolumny": [
+            {
+              "naglowek": "Sprzęt",
+              "pole": "ps{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 2. – przygotowanie próbki: próbka / odczynniki",
+        "opis": "",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 2,
+          "kolumny": [
+            {
+              "naglowek": "Nazwa",
+              "pole": "qpn{i}"
+            },
+            {
+              "naglowek": "Wzór chemiczny",
+              "pole": "qpw{i}"
+            },
+            {
+              "naglowek": "Stężenie – jeżeli dotyczy",
+              "pole": "qps{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 2. – wykonanie oznaczenia: sprzęt",
+        "opis": "",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 10,
+          "kolumny": [
+            {
+              "naglowek": "Sprzęt",
+              "pole": "ws{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 2. – wykonanie oznaczenia: odczynniki",
+        "opis": "",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 4,
+          "kolumny": [
+            {
+              "naglowek": "Nazwa",
+              "pole": "qwn{i}"
+            },
+            {
+              "naglowek": "Wzór chemiczny",
+              "pole": "qww{i}"
+            },
+            {
+              "naglowek": "Stężenie – jeżeli dotyczy",
+              "pole": "qws{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 2. – wykaz środków ochrony indywidualnej",
+        "pola": [
+          {
+            "id": "soi_oczy",
+            "etykieta": "Ochrona oczu:",
+            "szer": "dl"
+          },
+          {
+            "id": "soi_rece",
+            "etykieta": "Ochrona rąk:",
+            "szer": "dl"
+          },
+          {
+            "id": "soi_cialo",
+            "etykieta": "Ochrona ciała:",
+            "szer": "dl"
+          }
+        ]
+      },
+      {
         "tytul": "Wynik i błędy",
         "pola": [
           {
@@ -1137,6 +1229,400 @@
             ]
           }
         ]
+      },
+      {
+        "opis": "Przygotowanie próbki – co najmniej 3 z: naczynko wagowe / szkiełko zegarkowe, waga, moździerz, tłuczek, łyżeczka",
+        "uwaga": "Sprzęt do rozcierania i ważenia tabletki.",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "ps1",
+              "ps2",
+              "ps3",
+              "ps4",
+              "ps5",
+              "ps6"
+            ],
+            "pozycje": [
+              [
+                "naczynk",
+                "szkiełk"
+              ],
+              [
+                "wag"
+              ],
+              [
+                "moździerz"
+              ],
+              [
+                "tłucz",
+                "pistel"
+              ],
+              [
+                "łyżecz"
+              ]
+            ],
+            "min": 3
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Wykonanie oznaczenia: waga laboratoryjna",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "ws1",
+              "ws2",
+              "ws3",
+              "ws4",
+              "ws5",
+              "ws6",
+              "ws7",
+              "ws8",
+              "ws9",
+              "ws10"
+            ],
+            "pozycje": [
+              [
+                "wag"
+              ]
+            ],
+            "min": 1
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Wykonanie oznaczenia: cylinder miarowy 25 cm³",
+        "uwaga": "Z pojemnością.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "ws1"
+              ],
+              [
+                "ws2"
+              ],
+              [
+                "ws3"
+              ],
+              [
+                "ws4"
+              ],
+              [
+                "ws5"
+              ],
+              [
+                "ws6"
+              ],
+              [
+                "ws7"
+              ],
+              [
+                "ws8"
+              ],
+              [
+                "ws9"
+              ],
+              [
+                "ws10"
+              ]
+            ],
+            "zawiera": [
+              "cylind"
+            ],
+            "oraz": [
+              "25"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Wykonanie oznaczenia: biureta 10 cm³",
+        "uwaga": "Z pojemnością.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "ws1"
+              ],
+              [
+                "ws2"
+              ],
+              [
+                "ws3"
+              ],
+              [
+                "ws4"
+              ],
+              [
+                "ws5"
+              ],
+              [
+                "ws6"
+              ],
+              [
+                "ws7"
+              ],
+              [
+                "ws8"
+              ],
+              [
+                "ws9"
+              ],
+              [
+                "ws10"
+              ]
+            ],
+            "zawiera": [
+              "biuret"
+            ],
+            "oraz": [
+              "10"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Wykonanie oznaczenia – co najmniej 6 z: łyżeczka, naczynko/szkiełko, zlewka, kolba stożkowa, lejek, wkraplacz, statyw, łapa, łącznik, bagietka",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "ws1",
+              "ws2",
+              "ws3",
+              "ws4",
+              "ws5",
+              "ws6",
+              "ws7",
+              "ws8",
+              "ws9",
+              "ws10"
+            ],
+            "pozycje": [
+              [
+                "łyżecz"
+              ],
+              [
+                "naczynk",
+                "szkiełk"
+              ],
+              [
+                "zlewk"
+              ],
+              [
+                "kolb"
+              ],
+              [
+                "lejek"
+              ],
+              [
+                "wkrapla"
+              ],
+              [
+                "statyw"
+              ],
+              [
+                "łap"
+              ],
+              [
+                "łącznik"
+              ],
+              [
+                "bagietk"
+              ]
+            ],
+            "min": 6
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Próbka: nurofen forte (400 mg)",
+        "uwaga": "Nazwa próbki.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "qpn1",
+                "qpw1",
+                "qps1"
+              ],
+              [
+                "qpn2",
+                "qpw2",
+                "qps2"
+              ]
+            ],
+            "zawiera": [
+              "nurofen",
+              "ibuprofen",
+              "tablet"
+            ],
+            "oraz": []
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: fenoloftaleina, C₂₀H₁₄O₄, 2%",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "qwn1",
+                "qww1",
+                "qws1"
+              ],
+              [
+                "qwn2",
+                "qww2",
+                "qws2"
+              ],
+              [
+                "qwn3",
+                "qww3",
+                "qws3"
+              ],
+              [
+                "qwn4",
+                "qww4",
+                "qws4"
+              ]
+            ],
+            "zawiera": [
+              "fenoloft",
+              "c20h14o4"
+            ],
+            "oraz": [
+              "2%"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: wodorotlenek sodu, NaOH, 0,1 mol/dm³",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "qwn1",
+                "qww1",
+                "qws1"
+              ],
+              [
+                "qwn2",
+                "qww2",
+                "qws2"
+              ],
+              [
+                "qwn3",
+                "qww3",
+                "qws3"
+              ],
+              [
+                "qwn4",
+                "qww4",
+                "qws4"
+              ]
+            ],
+            "zawiera": [
+              "wodorotlen",
+              "naoh"
+            ],
+            "oraz": [
+              "0.1"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: alkohol etylowy (etanol), C₂H₅OH, 96%",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "qwn1",
+                "qww1",
+                "qws1"
+              ],
+              [
+                "qwn2",
+                "qww2",
+                "qws2"
+              ],
+              [
+                "qwn3",
+                "qww3",
+                "qws3"
+              ],
+              [
+                "qwn4",
+                "qww4",
+                "qws4"
+              ]
+            ],
+            "zawiera": [
+              "etanol",
+              "alkohol",
+              "c2h5oh"
+            ],
+            "oraz": [
+              "96"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Środki ochrony: okulary/gogle, rękawice, fartuch",
+        "uwaga": "Uzupełnij wykaz środków ochrony indywidualnej.",
+        "sprawdz": [
+          {
+            "typ": "tekst",
+            "pole": "soi_oczy",
+            "zawiera": [
+              "okular",
+              "gogl"
+            ]
+          },
+          {
+            "typ": "tekst",
+            "pole": "soi_rece",
+            "zawiera": [
+              "rękawic"
+            ]
+          },
+          {
+            "typ": "tekst",
+            "pole": "soi_cialo",
+            "zawiera": [
+              "fartuch",
+              "odzież"
+            ]
+          }
+        ],
+        "wykaz": true
       }
     ],
     "rozwiazanie": [

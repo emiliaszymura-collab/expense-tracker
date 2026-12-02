@@ -967,6 +967,48 @@
             "szer": "max"
           }
         ]
+      },
+      {
+        "tytul": "Tabela 4. Wykaz sprzętu – przygotowanie próbki octu do badań",
+        "opis": "Zapisz nazwy sprzętów i pojemność naczyń miarowych.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 5,
+          "kolumny": [
+            {
+              "naglowek": "Sprzęt",
+              "pole": "pr{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 4. – oznaczenie metodą miareczkowania potencjometrycznego",
+        "opis": "",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 12,
+          "kolumny": [
+            {
+              "naglowek": "Sprzęt",
+              "pole": "pt{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 4. – oznaczenie metodą miareczkowania wobec wskaźnika",
+        "opis": "",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 10,
+          "kolumny": [
+            {
+              "naglowek": "Sprzęt",
+              "pole": "pw{i}"
+            }
+          ]
+        }
       }
     ],
     "brudnopis": [
@@ -1137,6 +1179,578 @@
             ]
           }
         ]
+      },
+      {
+        "opis": "Przygotowanie próbki: kolba miarowa 100 cm³",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "pr1"
+              ],
+              [
+                "pr2"
+              ],
+              [
+                "pr3"
+              ],
+              [
+                "pr4"
+              ],
+              [
+                "pr5"
+              ]
+            ],
+            "zawiera": [
+              "kolb"
+            ],
+            "oraz": [
+              "100"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Przygotowanie próbki: pipeta jednomiarowa 10 cm³",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "pr1"
+              ],
+              [
+                "pr2"
+              ],
+              [
+                "pr3"
+              ],
+              [
+                "pr4"
+              ],
+              [
+                "pr5"
+              ]
+            ],
+            "zawiera": [
+              "pipet"
+            ],
+            "oraz": [
+              "10"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Przygotowanie próbki – co najmniej 2 z: lejek, zlewka, tryskawka, gruszka, wkraplacz",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "pr1",
+              "pr2",
+              "pr3",
+              "pr4",
+              "pr5"
+            ],
+            "pozycje": [
+              [
+                "lejek"
+              ],
+              [
+                "zlewk"
+              ],
+              [
+                "tryskawk"
+              ],
+              [
+                "gruszk"
+              ],
+              [
+                "wkrapla"
+              ]
+            ],
+            "min": 2
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Potencjometrycznie: pehametr i elektroda",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "pt1",
+              "pt2",
+              "pt3",
+              "pt4",
+              "pt5",
+              "pt6",
+              "pt7",
+              "pt8",
+              "pt9",
+              "pt10",
+              "pt11",
+              "pt12"
+            ],
+            "pozycje": [
+              [
+                "pehametr",
+                "ph-metr",
+                "phmetr"
+              ],
+              [
+                "elektrod"
+              ]
+            ],
+            "min": 2
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Potencjometrycznie: cylinder 100 cm³ i pipeta jednomiarowa 20 cm³",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "pt1"
+              ],
+              [
+                "pt2"
+              ],
+              [
+                "pt3"
+              ],
+              [
+                "pt4"
+              ],
+              [
+                "pt5"
+              ],
+              [
+                "pt6"
+              ],
+              [
+                "pt7"
+              ],
+              [
+                "pt8"
+              ],
+              [
+                "pt9"
+              ],
+              [
+                "pt10"
+              ],
+              [
+                "pt11"
+              ],
+              [
+                "pt12"
+              ]
+            ],
+            "zawiera": [
+              "cylind"
+            ],
+            "oraz": [
+              "100"
+            ]
+          },
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "pt1"
+              ],
+              [
+                "pt2"
+              ],
+              [
+                "pt3"
+              ],
+              [
+                "pt4"
+              ],
+              [
+                "pt5"
+              ],
+              [
+                "pt6"
+              ],
+              [
+                "pt7"
+              ],
+              [
+                "pt8"
+              ],
+              [
+                "pt9"
+              ],
+              [
+                "pt10"
+              ],
+              [
+                "pt11"
+              ],
+              [
+                "pt12"
+              ]
+            ],
+            "zawiera": [
+              "pipet"
+            ],
+            "oraz": [
+              "20"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Potencjometrycznie: mieszadło magnetyczne",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "pt1",
+              "pt2",
+              "pt3",
+              "pt4",
+              "pt5",
+              "pt6",
+              "pt7",
+              "pt8",
+              "pt9",
+              "pt10",
+              "pt11",
+              "pt12"
+            ],
+            "pozycje": [
+              [
+                "mieszadł"
+              ]
+            ],
+            "min": 1
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Potencjometrycznie: biureta 25 cm³ i co najmniej 4 z: czujnik temperatury, statyw do elektrody, tryskawka, gruszka, lejek, statyw, łapa, łącznik, zlewka",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "pt1"
+              ],
+              [
+                "pt2"
+              ],
+              [
+                "pt3"
+              ],
+              [
+                "pt4"
+              ],
+              [
+                "pt5"
+              ],
+              [
+                "pt6"
+              ],
+              [
+                "pt7"
+              ],
+              [
+                "pt8"
+              ],
+              [
+                "pt9"
+              ],
+              [
+                "pt10"
+              ],
+              [
+                "pt11"
+              ],
+              [
+                "pt12"
+              ]
+            ],
+            "zawiera": [
+              "biuret"
+            ],
+            "oraz": [
+              "25"
+            ]
+          },
+          {
+            "typ": "lista",
+            "pola": [
+              "pt1",
+              "pt2",
+              "pt3",
+              "pt4",
+              "pt5",
+              "pt6",
+              "pt7",
+              "pt8",
+              "pt9",
+              "pt10",
+              "pt11",
+              "pt12"
+            ],
+            "pozycje": [
+              [
+                "czujnik"
+              ],
+              [
+                "statyw"
+              ],
+              [
+                "tryskawk"
+              ],
+              [
+                "gruszk"
+              ],
+              [
+                "lejek"
+              ],
+              [
+                "łap"
+              ],
+              [
+                "łącznik"
+              ],
+              [
+                "zlewk"
+              ]
+            ],
+            "min": 4
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Wobec wskaźnika: kolba stożkowa",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "pw1",
+              "pw2",
+              "pw3",
+              "pw4",
+              "pw5",
+              "pw6",
+              "pw7",
+              "pw8",
+              "pw9",
+              "pw10"
+            ],
+            "pozycje": [
+              [
+                "kolb"
+              ]
+            ],
+            "min": 1
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Wobec wskaźnika: cylinder 50 cm³ i pipeta jednomiarowa 20 cm³",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "pw1"
+              ],
+              [
+                "pw2"
+              ],
+              [
+                "pw3"
+              ],
+              [
+                "pw4"
+              ],
+              [
+                "pw5"
+              ],
+              [
+                "pw6"
+              ],
+              [
+                "pw7"
+              ],
+              [
+                "pw8"
+              ],
+              [
+                "pw9"
+              ],
+              [
+                "pw10"
+              ]
+            ],
+            "zawiera": [
+              "cylind"
+            ],
+            "oraz": [
+              "50"
+            ]
+          },
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "pw1"
+              ],
+              [
+                "pw2"
+              ],
+              [
+                "pw3"
+              ],
+              [
+                "pw4"
+              ],
+              [
+                "pw5"
+              ],
+              [
+                "pw6"
+              ],
+              [
+                "pw7"
+              ],
+              [
+                "pw8"
+              ],
+              [
+                "pw9"
+              ],
+              [
+                "pw10"
+              ]
+            ],
+            "zawiera": [
+              "pipet"
+            ],
+            "oraz": [
+              "20"
+            ]
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Wobec wskaźnika: biureta 25 cm³ i co najmniej 3 z: gruszka, lejek, statyw, łapa, łącznik, zlewka, tryskawka, wkraplacz",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "pw1"
+              ],
+              [
+                "pw2"
+              ],
+              [
+                "pw3"
+              ],
+              [
+                "pw4"
+              ],
+              [
+                "pw5"
+              ],
+              [
+                "pw6"
+              ],
+              [
+                "pw7"
+              ],
+              [
+                "pw8"
+              ],
+              [
+                "pw9"
+              ],
+              [
+                "pw10"
+              ]
+            ],
+            "zawiera": [
+              "biuret"
+            ],
+            "oraz": [
+              "25"
+            ]
+          },
+          {
+            "typ": "lista",
+            "pola": [
+              "pw1",
+              "pw2",
+              "pw3",
+              "pw4",
+              "pw5",
+              "pw6",
+              "pw7",
+              "pw8",
+              "pw9",
+              "pw10"
+            ],
+            "pozycje": [
+              [
+                "gruszk"
+              ],
+              [
+                "lejek"
+              ],
+              [
+                "statyw"
+              ],
+              [
+                "łap"
+              ],
+              [
+                "łącznik"
+              ],
+              [
+                "zlewk"
+              ],
+              [
+                "tryskawk"
+              ],
+              [
+                "wkrapla"
+              ]
+            ],
+            "min": 3
+          }
+        ],
+        "wykaz": true
       }
     ],
     "rozwiazanie": [

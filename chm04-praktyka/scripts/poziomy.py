@@ -1208,6 +1208,178 @@ P = {
 zapisz('24-woda-utlenialnosc.json', P)
 print('ok woda 18-24')
 
+# ═════════════════════════ Tabele wykazów sprzętu i odczynników – jak w arkuszach CKE, z kryteriami z zasad oceniania
+def kol(prefix, n): return [f'{prefix}{i}' for i in range(1, n + 1)]
+def wiersze(*prefiksy, n): return [[f'{p}{i}' for p in prefiksy] for i in range(1, n + 1)]
+def wz(zawiera, oraz=(), rows=None): return {'typ': 'wiersz', 'wiersze': rows, 'zawiera': list(zawiera), 'oraz': list(oraz)}
+def ls(pola, pozycje, mn): return {'typ': 'lista', 'pola': pola, 'pozycje': [p if isinstance(p, list) else [p] for p in pozycje], 'min': mn}
+def tab_sprzet(tytul, opis, kolumny, n): return {'tytul': tytul, 'opis': opis, 'wykaz': True, 'tabela': {'wiersze': n, 'kolumny': [{'naglowek': h, 'pole': f'{p}{{i}}'} for h, p in kolumny]}}
+ODCZ = [('Nazwa', 'on'), ('Wzór chemiczny', 'ow'), ('Stężenie – jeżeli dotyczy', 'os')]
+WIERSZ_O = lambda pre, n: wiersze(pre + 'n', pre + 'w', pre + 's', n=n)
+
+WYKAZY = {}
+# 1. Mydło – Tabela 1 (przed dokumentacją)
+R1 = wiersze('sm', n=4); P1 = kol('sp', 8); O1 = WIERSZ_O('o', 4)
+WYKAZY['01-mydlo-naoh'] = (0, [
+  tab_sprzet('Tabela 1. Wykaz sprzętu laboratoryjnego i odczynników chemicznych – sprzęt', 'Sprzęt niezbędny do oznaczenia zawartości wodorotlenku sodu w próbce mydła. Przy sprzęcie miarowym podaj pojemność.', [('Miarowy – należy podać pojemność', 'sm'), ('Pomocniczy', 'sp')], 8),
+  tab_sprzet('Tabela 1. Wykaz sprzętu laboratoryjnego i odczynników chemicznych – odczynniki', 'Odczynniki chemiczne i substancje pomocnicze niezbędne do oznaczenia.', [(h, 'o' + p[1]) for h, p in ODCZ], 4)], [
+  kr('Sprzęt miarowy: biureta 50 cm³', 'Biureta z pojemnością w kolumnie „Miarowy”.', wz(['biuret'], ['50'], R1)),
+  kr('Sprzęt miarowy: cylinder miarowy 100 cm³', 'Cylinder z pojemnością.', wz(['cylind'], ['100'], R1)),
+  kr('Sprzęt pomocniczy: waga laboratoryjna', 'Wpisz wagę w kolumnie „Pomocniczy”.', ls(P1, ['wag'], 1)),
+  kr('Sprzęt pomocniczy: kolba stożkowa / kolby stożkowe', 'Kolba stożkowa w kolumnie „Pomocniczy”.', ls(P1, [['kolb']], 1)),
+  kr('Co najmniej 4 z: zlewka, statyw, łapa, lejek, pipeta wkraplająca, tryskawka, bagietka', 'Dopisz sprzęt pomocniczy do miareczkowania.', ls(P1, ['zlewk', 'statyw', 'łap', 'lejek', ['wkrapla', 'pipeta wkra'], 'tryskawk', 'bagietk'], 4)),
+  kr('Odczynnik: kwas solny, HCl, 0,01 mol/dm³', 'Nazwa lub wzór i stężenie w jednym wierszu.', wz(['kwas soln', 'hcl'], ['0.01'], O1)),
+  kr('Odczynnik: oranż metylowy, 0,1%', 'Wskaźnik ze stężeniem.', wz(['oranż', 'c14h14n3nao3s'], ['0.1'], O1)),
+  kr('Odczynnik: woda destylowana, H₂O', 'Woda też jest odczynnikiem.', wz(['wod', 'h2o'], [], O1)),
+ ])
+# 2. Ibuprofen – Tabela 2 (po dokumentacji)
+PS, WS, PO, WO = kol('ps', 6), kol('ws', 10), WIERSZ_O('qp', 2), WIERSZ_O('qw', 4)
+WYKAZY['02-ibuprofen'] = (1, [
+  tab_sprzet('Tabela 2. Wykaz sprzętu i odczynników – przygotowanie próbki do badania', 'Dla sprzętu miarowego podaj pojemność; dla odczynników nazwę, wzór i stężenie.', [('Sprzęt', 'ps')], 6),
+  tab_sprzet('Tabela 2. – przygotowanie próbki: próbka / odczynniki', '', [(h, 'qp' + p[1]) for h, p in ODCZ], 2),
+  tab_sprzet('Tabela 2. – wykonanie oznaczenia: sprzęt', '', [('Sprzęt', 'ws')], 10),
+  tab_sprzet('Tabela 2. – wykonanie oznaczenia: odczynniki', '', [(h, 'qw' + p[1]) for h, p in ODCZ], 4),
+  {'tytul': 'Tabela 2. – wykaz środków ochrony indywidualnej', 'pola': [pole('soi_oczy', 'Ochrona oczu:', szer='dl'), pole('soi_rece', 'Ochrona rąk:', szer='dl'), pole('soi_cialo', 'Ochrona ciała:', szer='dl')]}], [
+  kr('Przygotowanie próbki – co najmniej 3 z: naczynko wagowe / szkiełko zegarkowe, waga, moździerz, tłuczek, łyżeczka', 'Sprzęt do rozcierania i ważenia tabletki.', ls(PS, [['naczynk', 'szkiełk'], 'wag', 'moździerz', ['tłucz', 'pistel'], 'łyżecz'], 3)),
+  kr('Wykonanie oznaczenia: waga laboratoryjna', '', ls(WS, ['wag'], 1)),
+  kr('Wykonanie oznaczenia: cylinder miarowy 25 cm³', 'Z pojemnością.', wz(['cylind'], ['25'], wiersze('ws', n=10))),
+  kr('Wykonanie oznaczenia: biureta 10 cm³', 'Z pojemnością.', wz(['biuret'], ['10'], wiersze('ws', n=10))),
+  kr('Wykonanie oznaczenia – co najmniej 6 z: łyżeczka, naczynko/szkiełko, zlewka, kolba stożkowa, lejek, wkraplacz, statyw, łapa, łącznik, bagietka', '', ls(WS, ['łyżecz', ['naczynk', 'szkiełk'], 'zlewk', 'kolb', 'lejek', 'wkrapla', 'statyw', 'łap', 'łącznik', 'bagietk'], 6)),
+  kr('Próbka: nurofen forte (400 mg)', 'Nazwa próbki.', wz(['nurofen', 'ibuprofen', 'tablet'], [], PO)),
+  kr('Odczynnik: fenoloftaleina, C₂₀H₁₄O₄, 2%', '', wz(['fenoloft', 'c20h14o4'], ['2%'], WO)),
+  kr('Odczynnik: wodorotlenek sodu, NaOH, 0,1 mol/dm³', '', wz(['wodorotlen', 'naoh'], ['0.1'], WO)),
+  kr('Odczynnik: alkohol etylowy (etanol), C₂H₅OH, 96%', '', wz(['etanol', 'alkohol', 'c2h5oh'], ['96'], WO)),
+  kr('Środki ochrony: okulary/gogle, rękawice, fartuch', 'Uzupełnij wykaz środków ochrony indywidualnej.', tekst('soi_oczy', 'okular', 'gogl'), tekst('soi_rece', 'rękawic'), tekst('soi_cialo', 'fartuch', 'odzież')),
+ ])
+# 6. Winkler – Tabela 1 i 2 (przed dokumentacją)
+SM, SP, SM2, SP2, OD = wiersze('sm', n=5), kol('sp', 8), wiersze('sn', n=3), kol('sq', 4), wiersze('od', n=6)
+WYKAZY['06-tlen-winkler'] = (0, [
+  tab_sprzet('Tabela 1. Wykaz sprzętu – oznaczenie tlenu rozpuszczonego metodą Winklera', 'Sprzęt miarowy podaj z pojemnością.', [('Sprzęt miarowy (z pojemnością)', 'sm'), ('Pozostały sprzęt', 'sp')], 8),
+  tab_sprzet('Tabela 1. Wykaz sprzętu – oznaczenie pH badanej wody', '', [('Sprzęt miarowy (z pojemnością)', 'sn'), ('Pozostały sprzęt', 'sq')], 4),
+  tab_sprzet('Tabela 2. Wykaz odczynników chemicznych – oznaczenie tlenu rozpuszczonego', 'Nazwa lub wzór sumaryczny / stężenie.', [('Odczynniki (nazwa lub wzór / stężenie)', 'od')], 6)], [
+  kr('Sprzęt miarowy: biureta 10 cm³', '', wz(['biuret'], ['10'], SM)),
+  kr('Sprzęt miarowy: pipeta jednomiarowa 100 cm³', '', wz(['pipet'], ['100'], SM)),
+  kr('Sprzęt miarowy: pipeta 2 cm³', 'Do wprowadzania odczynników pod powierzchnię wody.', wz(['pipet'], ['2'], SM)),
+  kr('Sprzęt miarowy: pipeta wielomiarowa 5 cm³', '', wz(['pipet'], ['5'], SM)),
+  kr('Pozostały sprzęt: kolba stożkowa', '', ls(kol('sp', 8), ['kolb'], 1)),
+  kr('Pozostały sprzęt – co najmniej 3 z: butelka z korkiem na szlif, statyw, łapa, łącznik, gruszka/pompka, termometr', '', ls(kol('sp', 8), ['butelk', 'statyw', 'łap', 'łącznik', ['gruszk', 'pompk'], 'termometr'], 3)),
+  kr('pH: cylinder miarowy 50 cm³', '', wz(['cylind'], ['50'], SM2)),
+  kr('pH: pehametr z elektrodą', '', ls(kol('sq', 4), [['pehametr', 'ph-metr', 'phmetr', 'miernik'], ['elektrod']], 2)),
+  kr('pH: zlewka i tryskawka', '', ls(kol('sq', 4), ['zlewk', 'tryskawk'], 2)),
+  kr('Odczynnik: (zasadowy roztwór) jodku potasu, KI', '', wz(['ki', 'jodek', 'jodk'], [], OD)),
+  kr('Odczynnik: siarczan(VI) manganu(II), MnSO₄', '', wz(['mnso4', 'siarczan mangan', 'siarczanu mangan', 'mangan'], [], OD)),
+  kr('Odczynnik: kwas siarkowy(VI), H₂SO₄ – stężony (95%)', '', wz(['h2so4', 'siarkow'], [], OD)),
+  kr('Odczynnik: tiosiarczan sodu, Na₂S₂O₃, 0,0250 mol/dm³', '', wz(['na2s2o3', 'tiosiarczan'], ['0.025'], OD)),
+  kr('Odczynnik: skrobia, 0,5%', '', wz(['skrobi', 'c6h10o5'], ['0.5'], OD)),
+ ])
+# 7. Ocet – Tabela 4 (na końcu)
+PR, PT, PW = kol('pr', 5), kol('pt', 12), kol('pw', 10)
+WYKAZY['07-ocet'] = (99, [
+  tab_sprzet('Tabela 4. Wykaz sprzętu – przygotowanie próbki octu do badań', 'Zapisz nazwy sprzętów i pojemność naczyń miarowych.', [('Sprzęt', 'pr')], 5),
+  tab_sprzet('Tabela 4. – oznaczenie metodą miareczkowania potencjometrycznego', '', [('Sprzęt', 'pt')], 12),
+  tab_sprzet('Tabela 4. – oznaczenie metodą miareczkowania wobec wskaźnika', '', [('Sprzęt', 'pw')], 10)], [
+  kr('Przygotowanie próbki: kolba miarowa 100 cm³', '', wz(['kolb'], ['100'], wiersze('pr', n=5))),
+  kr('Przygotowanie próbki: pipeta jednomiarowa 10 cm³', '', wz(['pipet'], ['10'], wiersze('pr', n=5))),
+  kr('Przygotowanie próbki – co najmniej 2 z: lejek, zlewka, tryskawka, gruszka, wkraplacz', '', ls(PR, ['lejek', 'zlewk', 'tryskawk', 'gruszk', 'wkrapla'], 2)),
+  kr('Potencjometrycznie: pehametr i elektroda', '', ls(PT, [['pehametr', 'ph-metr', 'phmetr'], ['elektrod']], 2)),
+  kr('Potencjometrycznie: cylinder 100 cm³ i pipeta jednomiarowa 20 cm³', '', wz(['cylind'], ['100'], wiersze('pt', n=12)), wz(['pipet'], ['20'], wiersze('pt', n=12))),
+  kr('Potencjometrycznie: mieszadło magnetyczne', '', ls(PT, ['mieszadł'], 1)),
+  kr('Potencjometrycznie: biureta 25 cm³ i co najmniej 4 z: czujnik temperatury, statyw do elektrody, tryskawka, gruszka, lejek, statyw, łapa, łącznik, zlewka', '', wz(['biuret'], ['25'], wiersze('pt', n=12)), ls(PT, ['czujnik', 'statyw', 'tryskawk', 'gruszk', 'lejek', 'łap', 'łącznik', 'zlewk'], 4)),
+  kr('Wobec wskaźnika: kolba stożkowa', '', ls(PW, ['kolb'], 1)),
+  kr('Wobec wskaźnika: cylinder 50 cm³ i pipeta jednomiarowa 20 cm³', '', wz(['cylind'], ['50'], wiersze('pw', n=10)), wz(['pipet'], ['20'], wiersze('pw', n=10))),
+  kr('Wobec wskaźnika: biureta 25 cm³ i co najmniej 3 z: gruszka, lejek, statyw, łapa, łącznik, zlewka, tryskawka, wkraplacz', '', wz(['biuret'], ['25'], wiersze('pw', n=10)), ls(PW, ['gruszk', 'lejek', 'statyw', 'łap', 'łącznik', 'zlewk', 'tryskawk', 'wkrapla'], 3)),
+ ])
+# 8. Fosfor – Tabela 1 (przed dokumentacją)
+A_M, A_P, B_M, B_P, C_M, C_P = kol('am', 3), kol('ap', 10), kol('bm', 2), kol('bp', 3), kol('cm', 4), kol('cp', 8)
+OD8 = [[f'od{i}'] for i in range(1, 7)]
+WYKAZY['08-fosfor'] = (0, [
+  tab_sprzet('Tabela 1. Wykaz sprzętu i odczynników – przygotowanie próbki do badań', 'Sprzęt miarowy podaj wraz z pojemnością.', [('Sprzęt miarowy (z pojemnością)', 'am'), ('Sprzęt pomocniczy', 'ap')], 10),
+  tab_sprzet('Tabela 1. – badanie odczynu', '', [('Sprzęt miarowy (z pojemnością)', 'bm'), ('Sprzęt pomocniczy', 'bp')], 3),
+  tab_sprzet('Tabela 1. – wykonanie oznaczenia zawartości fosforu', '', [('Sprzęt miarowy (z pojemnością)', 'cm'), ('Sprzęt pomocniczy', 'cp')], 8),
+  tab_sprzet('Tabela 1. – odczynniki i substancje pomocnicze', 'Nazwa i stężenie – jeżeli dotyczy.', [('Odczynnik (nazwa, stężenie)', 'od')], 6)], [
+  kr('Przygotowanie: kolba miarowa 250 cm³ i cylinder 250 cm³', '', wz(['kolb'], ['250'], [[x] for x in A_M]), wz(['cylind'], ['250'], [[x] for x in A_M])),
+  kr('Przygotowanie – co najmniej 6 sprzętów pomocniczych, w tym waga i mieszadło magnetyczne', 'Np. waga, łyżeczka, zestaw do sączenia, moździerz, naczynko wagowe, mieszadło, zlewki, szkiełko zegarkowe, lejek, bagietka, tryskawka.', ls(A_P, ['wag', 'łyżecz', ['sącz', 'pierścień'], 'moździerz', 'naczynk', 'mieszadł', 'zlewk', 'szkiełk', 'lejek', 'bagietk', 'tryskawk'], 6), ls(A_P, ['wag', 'mieszadł'], 2)),
+  kr('Badanie odczynu: cylinder 25 cm³ i zlewka', '', wz(['cylind'], ['25'], [[x] for x in B_M]), ls(B_P, ['zlewk'], 1)),
+  kr('Wykonanie oznaczenia: pipeta jednomiarowa 50 cm³, cylinder 250 cm³, biureta 25 cm³', '', wz(['pipet'], ['50'], [[x] for x in C_M]), wz(['cylind'], ['250'], [[x] for x in C_M]), wz(['biuret'], ['25'], [[x] for x in C_M])),
+  kr('Wykonanie oznaczenia – co najmniej 4 z: zlewki, mieszadło, statyw, łapa, gruszka/pompka, lejek, tryskawka', '', ls(C_P, ['zlewk', 'mieszadł', 'statyw', 'łap', ['gruszk', 'pompk'], 'lejek', 'tryskawk'], 4)),
+  kr('Odczynnik: wodorotlenek sodu 0,1 mol/dm³ i 0,5 mol/dm³', '', wz(['wodorotlen', 'naoh'], ['0.1'], OD8), wz(['wodorotlen', 'naoh'], ['0.5'], OD8)),
+  kr('Odczynnik: oranż metylowy', '', wz(['oranż'], [], OD8)),
+  kr('Odczynnik: fenoloftaleina', '', wz(['fenoloft'], [], OD8)),
+  kr('Odczynnik: chlorek wapnia, CaCl₂, 30%', '', wz(['chlorek wap', 'cacl2'], ['30'], OD8)),
+ ])
+for plik in sorted(os.listdir(KAT)):
+    if not plik.endswith('.json'): continue
+    d = json.load(open(os.path.join(KAT, plik), encoding='utf-8'))
+    if d['id'] not in WYKAZY: continue
+    gdzie, sekcje, kryteria = WYKAZY[d['id']]
+    k = d['karta']
+    k['sekcje'] = [s for s in k['sekcje'] if not s.get('wykaz') and not s['tytul'].startswith('Tabela 2. –') and 'Tabela 4. –' not in s['tytul'] and 'Tabela 1. –' not in s['tytul']]
+    k['sekcje'][gdzie:gdzie] = sekcje
+    k['kryteria'] = [c for c in k['kryteria'] if not c.get('wykaz')] + [dict(c, wykaz=True) for c in kryteria]
+    zapisz(plik, d)
+# nazwy tabel jak w arkuszach CKE
+TYTULY = {
+ '01-mydlo-naoh': {'Wyniki oznaczenia zawartości NaOH': 'Tabela 2. Dokumentacja z przeprowadzonych badań analitycznych – oznaczenie NaOH', 'Wyniki badania odczynu': 'Tabela 2. – badanie odczynu', 'Równanie reakcji podczas miareczkowania': 'Tabela 3. Równanie reakcji chemicznej'},
+ '04-tlenek-cynku': {'Wyniki miareczkowania': 'Tabela 1. Dokumentacja z oznaczania zawartości tlenku cynku w próbce pasty cynkowej – wyniki miareczkowania', 'Dane do obliczeń': 'Tabela 1. – dane do obliczeń', 'Obliczenia i ocena': 'Tabela 1. – obliczenia i ocena'},
+ '05-nacl-mohr': {'Część A': 'Tabela 1. Dokumentacja z wykonania oznaczenia zawartości soli – część A', 'Część B': 'Tabela 1. – część B: wyniki badań analitycznych'},
+ '06-tlen-winkler': {'Tabela 3. Dokumentacja z badań': 'Tabela 3. Dokumentacja z przeprowadzonych badań analitycznych', 'Tabela 4. Ocena wody': 'Tabela 4. Ocena badanej próbki wody na podstawie uzyskanych wyników i norm'},
+ '08-fosfor': {'Tabela 2. Dokumentacja z badań': 'Tabela 2. Dokumentacja z przeprowadzonych badań analitycznych', 'Tabela 3. Obliczenia zawartości fosforu': 'Tabela 3. Dokumentacja z obliczeń zawartości fosforu'},
+}
+for plik in sorted(os.listdir(KAT)):
+    if not plik.endswith('.json'): continue
+    d = json.load(open(os.path.join(KAT, plik), encoding='utf-8'))
+    if d['id'] in TYTULY:
+        for s in d['karta']['sekcje']: s['tytul'] = TYTULY[d['id']].get(s['tytul'], s['tytul'])
+        zapisz(plik, d)
+print('ok wykazy')
+
+# Wykaz sprzętu i odczynników (Tabela 1) także w zadaniach przewidywanych – tak jak w arkuszach CKE.
+# miarowe: (rdzeń, pojemność); pomocnicze: rdzenie (synonimy jako lista); odczynniki: (synonimy, stężenie lub '')
+PRZEW = {
+ '09-refraktometria': ([], ['refraktometr', ['bagietk'], ['bibuł'], 'zlewk', 'wag', 'tryskawk'], [(['sacharoz', 'cukier'], ''), (['wod', 'h2o'], '')]),
+ '10-polarymetria': ([('pipet', '25'), ('kolb', '100')], ['polarymetr', 'rurk', 'zlewk', 'lejek', 'tryskawk', ['gruszk', 'pompk']], [(['wod', 'h2o'], '')]),
+ '11-spektrofotometria': ([('pipet', '25'), ('kolb', '50')], ['spektrofotometr', 'kuwet', 'zlewk', 'tryskawk', ['gruszk', 'pompk']], [(['żelaz', 'fe'], '50'), (['kwas soln', 'hcl'], '2'), (['rodan', 'kscn', 'tiocyjan'], '10')]),
+ '12-refraktometria-bialko': ([('pipet', '20'), ('kolb', '25')], ['refraktometr', 'bagietk', ['bibuł'], 'zlewk', ['gruszk', 'pompk']], [(['albumin', 'białk'], '10'), (['wod', 'h2o'], '')]),
+ '13-refraktometria-identyfikacja': ([], ['refraktometr', 'bagietk', ['bibuł'], ['dygestor', 'wyciąg'], 'termometr'], [(['etanol', 'alkohol', 'c2h5oh'], '')]),
+ '14-polarymetria-glukoza': ([], ['polarymetr', 'rurk', 'zlewk', 'wkrapla', 'tryskawk'], [(['amoniak', 'nh3'], '')]),
+ '15-polarymetria-identyfikacja': ([('kolb', '100')], ['polarymetr', 'rurk', 'wag', ['łyżecz', 'naczynk'], 'lejek'], [(['wod', 'h2o'], '')]),
+ '16-spektrofotometria-kmno4': ([('pipet', '20'), ('kolb', '50')], ['spektrofotometr', 'kuwet', 'zlewk', ['gruszk', 'pompk']], [(['kmno4', 'nadmangan', 'manganian'], '100')]),
+ '17-spektrofotometria-bialko': ([('pipet', '1')], ['spektrofotometr', 'kuwet', 'probówk', 'statyw'], [(['albumin', 'białk'], '10'), (['odczynnik biuret', 'biuretow'], '')]),
+ '18-woda-twardosc': ([('pipet', '100'), ('biuret', '25')], ['kolb', 'statyw', 'łap', 'lejek', 'zlewk', 'łyżecz', ['dygestor', 'wyciąg']], [(['edta', 'wersenian'], '0.02'), (['bufor', 'amonow'], '10'), (['czerń', 'eriochrom'], '')]),
+ '19-woda-wapn-magnez': ([('pipet', '50'), ('biuret', '25')], ['kolb', 'statyw', 'łap', 'lejek', 'zlewk', 'łyżecz'], [(['edta', 'wersenian'], '0.02'), (['bufor', 'amonow'], '10'), (['czerń', 'eriochrom'], ''), (['naoh', 'wodorotlen'], '2'), (['mureksyd'], '')]),
+ '20-woda-zasadowosc': ([('pipet', '100'), ('biuret', '25')], ['kolb', 'statyw', 'łap', 'lejek', 'zlewk'], [(['hcl', 'kwas soln'], '0.1'), (['fenoloft'], ''), (['oranż'], '')]),
+ '21-woda-kwasowosc': ([('pipet', '100'), ('biuret', '25')], ['kolb', 'statyw', 'łap', 'lejek', 'zlewk'], [(['naoh', 'wodorotlen'], '0.05'), (['fenoloft'], ''), (['oranż'], '')]),
+ '22-woda-ph-przewodnosc': ([('cylind', '50')], [['pehametr', 'ph-metr', 'phmetr', 'miernik'], 'elektrod', 'konduktometr', ['termometr', 'czujnik'], 'zlewk', 'tryskawk'], [(['bufor'], '4'), (['bufor'], '7')]),
+ '23-woda-chlorki': ([('pipet', '100'), ('biuret', '25')], ['kolb', 'statyw', 'łap', 'lejek', 'zlewk', ['papier']], [(['agno3', 'azotan srebr', 'azotan(v) srebr'], '0.05'), (['k2cro4', 'chromian'], '10')]),
+ '24-woda-utlenialnosc': ([('pipet', '100'), ('pipet', '20'), ('biuret', '25')], ['kolb', ['płyt', 'łaźni', 'palnik'], 'statyw', 'łap', 'zlewk'], [(['kmno4', 'nadmangan', 'manganian'], '0.002'), (['h2so4', 'siarkow'], ''), (['szczaw', 'c2h2o4', 'h2c2o4'], '0.005')]),
+}
+NAZWA_MIAR = {'pipet': 'pipeta jednomiarowa', 'kolb': 'kolba miarowa', 'biuret': 'biureta', 'cylind': 'cylinder miarowy'}
+for plik in sorted(os.listdir(KAT)):
+    if not plik.endswith('.json'): continue
+    d = json.load(open(os.path.join(KAT, plik), encoding='utf-8'))
+    if d['id'] not in PRZEW or not d.get('karta'): continue
+    miar, pom, odcz = PRZEW[d['id']]
+    nm, npo, no = max(3, len(miar) + 1), len(pom) + 2, len(odcz) + 1
+    SMr, SPk, ODr = wiersze('wm', n=nm), kol('wp', npo), WIERSZ_O('wo', no)
+    sekcje = [
+      tab_sprzet('Tabela 1. Wykaz sprzętu laboratoryjnego – sprzęt', 'Sprzęt niezbędny do wykonania oznaczenia. Przy sprzęcie miarowym podaj pojemność.', [('Miarowy – należy podać pojemność', 'wm'), ('Pomocniczy / aparatura', 'wp')], max(nm, npo)),
+      tab_sprzet('Tabela 1. Wykaz odczynników chemicznych', 'Nazwa, wzór chemiczny i stężenie – jeżeli dotyczy.', [(h, 'wo' + p[1]) for h, p in ODCZ], no)]
+    kryt = [kr(f'Sprzęt miarowy: {NAZWA_MIAR[r]} {c} cm³', 'Sprzęt miarowy wpisz razem z pojemnością.', wz([r], [c], SMr)) for r, c in miar]
+    mn = max(2, len(pom) - 1)
+    kryt.append(kr(f'Sprzęt pomocniczy i aparatura – co najmniej {mn} pozycji', 'Wypisz przyrząd, na którym mierzysz, i sprzęt pomocniczy.', ls(kol('wp', max(nm, npo)), pom, mn)))
+    for syn, st in odcz:
+        kryt.append(kr(f'Odczynnik: {syn[0]}' + (f', {st.replace(".", ",")}' if st else ''), 'Nazwa lub wzór' + (' i stężenie' if st else '') + ' w jednym wierszu.', wz(syn, [st] if st else [], ODr)))
+    k = d['karta']
+    k['sekcje'] = [s for s in k['sekcje'] if not s.get('wykaz')]
+    k['sekcje'][0:0] = sekcje
+    k['kryteria'] = [c for c in k['kryteria'] if not c.get('wykaz')] + [dict(c, wykaz=True) for c in kryt]
+    zad = d['protokol'][0]
+    zdanie = 'W tabeli 1 karty wyników sporządź wykaz sprzętu laboratoryjnego (sprzęt miarowy z pojemnością) i odczynników chemicznych niezbędnych do wykonania oznaczenia.'
+    if zdanie not in zad['tresc']:
+        zad['tresc'] = zad['tresc'].replace('\n', '\n' + zdanie + '\n', 1)
+    zapisz(plik, d)
+print('ok wykazy przewidywane')
+
 # Oryginalne arkusze CKE (strony jako obrazy w public/zasoby/arkusze/<id>/s-N.jpg) – cały arkusz z wszystkimi tabelami.
 for plik in sorted(os.listdir(KAT)):
     if not plik.endswith('.json'): continue

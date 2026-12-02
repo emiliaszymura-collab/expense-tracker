@@ -142,7 +142,11 @@ export type Sprawdzenie =
   | { typ: 'tekstWg'; pole: string; wzor: string; opcje: string[][] }
   /** Jedno z pól zawiera słowo z „zawiera” i wszystkie z „oraz” (np. nazwa sprzętu i pojemność). */
   | { typ: 'tekstRazem'; pola: string[]; zawiera: string[]; oraz: string[] }
-  | { typ: 'niepuste'; pole: string };
+  | { typ: 'niepuste'; pole: string }
+  /** Wykaz: w którymś wierszu (wiersz = pola sklejone) jest fraza z „zawiera” i wszystkie z „oraz” (np. „biureta” i „50”). */
+  | { typ: 'wiersz'; wiersze: string[][]; zawiera: string[]; oraz: string[] }
+  /** Wykaz: wśród pól jest co najmniej `min` pozycji z listy (każda pozycja = synonimy). */
+  | { typ: 'lista'; pola: string[]; pozycje: string[][]; min: number };
 
 export interface KryteriumSpec {
   opis: string;

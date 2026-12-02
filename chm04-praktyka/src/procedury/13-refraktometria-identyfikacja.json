@@ -8,7 +8,7 @@
   "protokol": [
     {
       "tytul": "Zadanie egzaminacyjne",
-      "tresc": "Korzystając z zamieszczonej procedury, zidentyfikuj ciecz organiczną na podstawie współczynnika załamania światła nD i oceń jej czystość.\nSprawdź wskazanie refraktometru na wodzie destylowanej. Wykonaj trzy pomiary nD badanej cieczy, odczytaj temperaturę, przelicz wynik na 20 °C i porównaj z tabelą.\nCiecz uznaje się za czystą, jeśli nD20 różni się od wartości tablicowej najwyżej o 0,0005.\nWyniki, obliczenia, identyfikację i ocenę zapisz w karcie wyników.\nPamiętaj o zasadach bhp – ciecze organiczne są lotne i palne, pracuj przy włączonym dygestorium. Po pracy umyj pryzmaty etanolem i osusz.\nCzas na wykonanie zadania: 180 minut.\nOcenie podlegać będą:\n- przebieg pomiarów (sprawdzenie przyrządu, nanoszenie próbki, odczyt nD i temperatury),\n- dokumentacja pomiarów i obliczeń – karta wyników,\n- uporządkowane stanowisko pracy."
+      "tresc": "Korzystając z zamieszczonej procedury, zidentyfikuj ciecz organiczną na podstawie współczynnika załamania światła nD i oceń jej czystość.\nW tabeli 1 karty wyników sporządź wykaz sprzętu laboratoryjnego (sprzęt miarowy z pojemnością) i odczynników chemicznych niezbędnych do wykonania oznaczenia.\nSprawdź wskazanie refraktometru na wodzie destylowanej. Wykonaj trzy pomiary nD badanej cieczy, odczytaj temperaturę, przelicz wynik na 20 °C i porównaj z tabelą.\nCiecz uznaje się za czystą, jeśli nD20 różni się od wartości tablicowej najwyżej o 0,0005.\nWyniki, obliczenia, identyfikację i ocenę zapisz w karcie wyników.\nPamiętaj o zasadach bhp – ciecze organiczne są lotne i palne, pracuj przy włączonym dygestorium. Po pracy umyj pryzmaty etanolem i osusz.\nCzas na wykonanie zadania: 180 minut.\nOcenie podlegać będą:\n- przebieg pomiarów (sprawdzenie przyrządu, nanoszenie próbki, odczyt nD i temperatury),\n- dokumentacja pomiarów i obliczeń – karta wyników,\n- uporządkowane stanowisko pracy."
     },
     {
       "tytul": "Procedura",
@@ -540,6 +540,46 @@
     ],
     "sekcje": [
       {
+        "tytul": "Tabela 1. Wykaz sprzętu laboratoryjnego – sprzęt",
+        "opis": "Sprzęt niezbędny do wykonania oznaczenia. Przy sprzęcie miarowym podaj pojemność.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 7,
+          "kolumny": [
+            {
+              "naglowek": "Miarowy – należy podać pojemność",
+              "pole": "wm{i}"
+            },
+            {
+              "naglowek": "Pomocniczy / aparatura",
+              "pole": "wp{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 1. Wykaz odczynników chemicznych",
+        "opis": "Nazwa, wzór chemiczny i stężenie – jeżeli dotyczy.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 2,
+          "kolumny": [
+            {
+              "naglowek": "Nazwa",
+              "pole": "won{i}"
+            },
+            {
+              "naglowek": "Wzór chemiczny",
+              "pole": "wow{i}"
+            },
+            {
+              "naglowek": "Stężenie – jeżeli dotyczy",
+              "pole": "wos{i}"
+            }
+          ]
+        }
+      },
+      {
         "tytul": "Pomiary",
         "tabela": {
           "wiersze": 3,
@@ -751,6 +791,72 @@
             ]
           }
         ]
+      },
+      {
+        "opis": "Sprzęt pomocniczy i aparatura – co najmniej 4 pozycji",
+        "uwaga": "Wypisz przyrząd, na którym mierzysz, i sprzęt pomocniczy.",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "wp1",
+              "wp2",
+              "wp3",
+              "wp4",
+              "wp5",
+              "wp6",
+              "wp7"
+            ],
+            "pozycje": [
+              [
+                "refraktometr"
+              ],
+              [
+                "bagietk"
+              ],
+              [
+                "bibuł"
+              ],
+              [
+                "dygestor",
+                "wyciąg"
+              ],
+              [
+                "termometr"
+              ]
+            ],
+            "min": 4
+          }
+        ],
+        "wykaz": true
+      },
+      {
+        "opis": "Odczynnik: etanol",
+        "uwaga": "Nazwa lub wzór w jednym wierszu.",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "won1",
+                "wow1",
+                "wos1"
+              ],
+              [
+                "won2",
+                "wow2",
+                "wos2"
+              ]
+            ],
+            "zawiera": [
+              "etanol",
+              "alkohol",
+              "c2h5oh"
+            ],
+            "oraz": []
+          }
+        ],
+        "wykaz": true
       }
     ],
     "rozwiazanie": [
