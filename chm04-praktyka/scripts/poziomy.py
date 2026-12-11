@@ -1380,6 +1380,61 @@ for plik in sorted(os.listdir(KAT)):
     zapisz(plik, d)
 print('ok wykazy przewidywane')
 
+# ───────────────────────── 25. Woda utleniona – CHM.04 styczeń 2026, zadanie 02 (z arkusza CKE)
+P = {
+ 'id': '25-woda-utleniona', 'tytul': 'Nadtlenek wodoru w wodzie utlenionej', 'zrodlo': 'CHM.04 – styczeń 2026, zadanie 02', 'metoda': 'Manganometria (KMnO₄ 0,02 mol/dm³) + ocena jakości preparatu', 'czasMinut': 180,
+ 'protokol': [
+  {'tytul': 'Zadanie egzaminacyjne', 'tresc': 'Korzystając z zamieszczonych w arkuszu egzaminacyjnym procedur wykonaj ocenę jakości preparatu Woda utleniona oraz oznaczenie zawartości nadtlenku wodoru w tym preparacie.\nZmontuj zestaw do miareczkowania, napełnij biuretę titrantem.\nZgłoś Przewodniczącemu Zespołu Nadzorującego (ZN) przez podniesienie ręki, gotowość do oceny przygotowanego zestawu do miareczkowania.\nObserwacje i wnioski dotyczące jakości preparatu zapisz w tabeli 1.\nWyniki badań analitycznych i obliczenia zawartości nadtlenku wodoru w preparacie zapisz w tabeli 2.\nZ przygotowanego na stanowisku zestawu wybierz sprzęt laboratoryjny i odczynniki chemiczne niezbędne do przeprowadzenia badań analitycznych - uzupełnij tabelę 3.\nPodczas wykonywania oznaczeń pamiętaj o zasadach organizacji pracy, przepisach bhp i ppoż. Uporządkuj stanowisko po zakończeniu pracy, rozmontuj zestaw do miareczkowania. Mieszaniny poreakcyjne przelej do pojemnika na odpady ciekłe. Niezużyte odczynniki, próbkę do badań i wodę destylowaną pozostaw na stanowisku.\nCzas przeznaczony na wykonanie zadania wynosi 180 minut.\nOcenie podlegać będzie 5 rezultatów:\n- ocena jakości preparatu – tabela 1,\n- zmontowany zestaw do miareczkowania,\n- dokumentacja z przeprowadzonego oznaczenia zawartości nadtlenku wodoru w preparacie – tabela 2,\n- wykaz sprzętu laboratoryjnego i odczynników chemicznych – tabela 3,\n- uporządkowane stanowisko po zakończeniu pracy\noraz przebieg wykonania oceny jakości preparatu Woda utleniona i oznaczenia zawartości nadtlenku wodoru w preparacie.'},
+  {'tytul': 'Procedura oceny jakości preparatu Woda utleniona', 'tresc': '1. Postać\nBezbarwna, przezroczysta ciecz.\n2. Tożsamość – potwierdzenie obecności nadtlenku wodoru\nDo probówki odmierzyć 2 cm³ preparatu, dodać 0,5 cm³ roztworu kwasu siarkowego(VI) o stężeniu 0,1 mol/dm³, a następnie 0,5 cm³ roztworu manganianu(VII) potasu o stężeniu 0,02 mol/dm³. W czasie kilku sekund roztwór odbarwia się, co świadczy o obecności nadtlenku wodoru w preparacie.'},
+  {'tytul': 'Procedura', 'tresc': 'Oznaczenie zawartości nadtlenku wodoru w preparacie Woda utleniona\nOdważyć 10 g preparatu z dokładnością 0,001 g, przenieść ilościowo do kolby miarowej o pojemności 100 cm³, uzupełnić wodą destylowaną do kreski i wymieszać. Odmierzyć 10 cm³ powstałego roztworu do kolby stożkowej, dodać 20 cm³ roztworu kwasu siarkowego(VI) o stężeniu 1 mol/dm³ i natychmiast miareczkować roztworem manganianu(VII) potasu o stężeniu 0,02 mol/dm³ do trwałej zmiany zabarwienia na różowy kolor, utrzymującej się co najmniej 1 minutę. Oznaczenie wykonać trzykrotnie.\nZa wynik miareczkowania należy przyjąć średnią arytmetyczną z co najmniej dwóch wyników oznaczeń, nieróżniących się między sobą o więcej niż 0,2 cm³ użytego do miareczkowania titranta.\nObliczenie wyników\nCW = C · V · 0,085 · W · 100% / Vp\n- C – stężenie titranta [mol/dm³]\n- V – średnia objętość zużytego titranta [cm³]\n- W – współmierność kolby z pipetą (10)\n- Vp – objętość próbki użytej do miareczkowania [cm³]\nZgodnie z normą zawartość procentowa nadtlenku wodoru (CW) w preparacie wynosi od 2,5% do 3,5%.\nWnioski\nOtrzymany wynik procentowej zawartości nadtlenku wodoru porównać z podaną normą i na tej podstawie ocenić zgodność preparatu Woda utleniona z normą.'},
+  {'tytul': 'Wyciąg z karty charakterystyki', 'tresc': 'Kwas siarkowy(VI) 0,1 mol/dm³ – nie jest sklasyfikowany jako niebezpieczny. Okulary ochronne, rękawice nitrylowe, ubranie ochronne.\nKwas siarkowy(VI) 1 mol/dm³ – UWAGA. H315 Działa drażniąco na skórę. H319 Działa drażniąco na oczy. Okulary ochronne lub osłona twarzy, rękawice nitrylowe, ubranie ochronne.\nManganian(VII) potasu 0,02 mol/dm³ – H411 Działa toksycznie na organizmy wodne, powodując długotrwałe skutki. Okulary, rękawice, ubranie ochronne.'}],
+ 'kroki': [
+  K('postac', 'Oceniono postać preparatu: bezbarwna, przezroczysta ciecz.', 'ocen|sprawdz|ogląd|obejrz|opisz|postać|wygląd;postać|wygląd|barw|przezrocz|preparat|ciecz', 'Oceń postać preparatu – barwę i przezroczystość.', 'Postać to pierwszy punkt oceny jakości preparatu (tabela 1).', 'oceniam postać preparatu – bezbarwna przezroczysta ciecz', 'zlewka', 'siegnij', [], wykl='probówk|kmno4|manganian'),
+  K('tozsamosc', 'W probówce: 2 cm³ preparatu + 0,5 cm³ H₂SO₄ 0,1 mol/dm³ + 0,5 cm³ KMnO₄ 0,02 mol/dm³ – roztwór odbarwił się w kilka sekund.', 'probówk|tożsamoś|odbarw|potwierdz;preparat|h2so4|kwas|kmno4|manganian|nadtlen|2 cm', 'Do probówki odmierz 2 cm³ preparatu, dodaj 0,5 cm³ H₂SO₄ 0,1 mol/dm³ i 0,5 cm³ KMnO₄ 0,02 mol/dm³ – obserwuj odbarwienie.', '2MnO₄⁻ + 5H₂O₂ + 6H⁺ → 2Mn²⁺ + 5O₂ + 8H₂O – fioletowy MnO₄⁻ odbarwia się, co potwierdza obecność H₂O₂.', 'do probówki odmierzam 2 cm3 preparatu, dodaję kwas siarkowy i manganian potasu', 'probowki', 'pipetowanie', [], True, stan={'probowki': '#f1f0f5'}),
+  WAGA_ON(),
+  K('odwaz', 'Odważono ok. 10 g preparatu z dokładnością 0,001 g.', 'odważ|naważ|zważ|ważę|waż;preparat|10|próbk|wod|utlenion', 'Odważ ok. 10 g preparatu z dokładnością do 0,001 g.', 'Masa odważki to dana do tabeli 2.', 'odważam 10 g preparatu', 'waga', 'wazenie', ['waga'], True, wykl='kmno4|probówk', stan={'kolba': 'bezbarwny'}),
+  K('miarowa', 'Odważkę przeniesiono ilościowo do kolby miarowej 100 cm³, uzupełniono wodą do kreski i wymieszano.', 'przenieś|przenoś|przelej|przelew|uzupełn|dopełn;miarow|kresk|100', 'Przenieś ilościowo odważkę do kolby miarowej 100 cm³, uzupełnij wodą destylowaną do kreski i wymieszaj.', 'Współmierność W = 10: do miareczkowania bierzesz 10 cm³ ze 100 cm³.', 'przenoszę odważkę do kolby miarowej 100 cm3 i uzupełniam do kreski', 'miarowa', 'przelewanie', ['odwaz']),
+  *zestaw('KMnO₄ 0,02 mol/dm³'),
+  K('pipeta', 'Do kolby stożkowej odmierzono pipetą 10 cm³ roztworu z kolby miarowej.', PIPETA + ';10|roztw|próbk|kolb', 'Odmierz pipetą 10 cm³ roztworu z kolby miarowej do kolby stożkowej.', 'Vp = 10 cm³ – objętość próbki do wzoru.', 'odmierzam pipetą 10 cm3 roztworu do kolby stożkowej', 'kolba', 'pipetowanie', ['miarowa'], True, wykl='probówk|2 cm|20 cm|h2so4|kwas|kresk|uzupełn|odważ', stan={'kolba': 'bezbarwny'}),
+  K('kwas', 'Dodano 20 cm³ H₂SO₄ 1 mol/dm³ (cylinder miarowy).', 'h2so4|kwas|siarkow', 'Dodaj cylindrem 20 cm³ kwasu siarkowego(VI) 1 mol/dm³.', 'Manganian(VII) utlenia w środowisku kwasowym – redukuje się do bezbarwnego Mn²⁺.', 'dodaję 20 cm3 kwasu siarkowego 1 mol/dm3', 'kolba', 'przelewanie', ['pipeta'], True, wykl='probówk|0.5|0,5'),
+  K('miareczkuj', 'Natychmiast miareczkowano KMnO₄ do trwałego różowego zabarwienia, utrzymującego się co najmniej 1 minutę.', 'miareczk|titruj|titrac', 'Natychmiast miareczkuj KMnO₄ do trwałej różowej barwy utrzymującej się co najmniej 1 minutę.', 'KMnO₄ jest sam swoim wskaźnikiem – pierwszy nadmiar barwi roztwór na różowo.', 'miareczkuję manganianem potasu do trwałej różowej barwy', 'statyw', 'miareczkowanie', ['zglos', 'kwas'], True, wykl='zestaw|montuj|powtórz|drug|trzec|kolejn|jeszcze|ponown', stan={'kolba': 'rozowy', 'biuretaPoziom': 0.55, 'kolbaMiejsce': 'biureta'}),
+  W('odczyt', 'odczytuję objętość z biurety', wymaga=['miareczkuj']),
+  K('powtorz', 'Oznaczenie wykonano trzykrotnie.', 'powtórz|powtarz|ponown|jeszcze|kolejn|drug|trzec|trzykrot|3 razy|trzy razy|dwa razy|równoleg|następn', 'Powtórz oznaczenie – razem trzy miareczkowania.', 'Za wynik przyjmuje się średnią z co najmniej dwóch zgodnych oznaczeń.', 'powtarzam oznaczenie jeszcze dwa razy', 'kolba', 'pipetowanie', ['odczyt'], True, stan={'kolby': 3}),
+  *porzadki(['powtorz']),
+ ],
+ 'bledy': BLEDY,
+ 'scena': {'titrant': ['KMnO₄', '0,02 mol/dm³'], 'wskaznik': ['H₂SO₄', '1 mol/dm³'], 'masaWagi': 'm', 'odczytBiureta': 'v1', 'kartaPo': 'odczyt', 'wyposazenie': ['miarowa', 'probowki'], 'arkuszNr': 2},
+ 'karta': {
+  'tytul': 'Karta – woda utleniona (zadanie 02)',
+  'losuj': [{'id': 'cw', 'od': 2.2, 'do': 3.8}, {'id': 'm', 'od': 9.95, 'do': 10.05, 'miejsca': 3}] + [{'id': f'v{i}', 'wzor': 'cw*10/(0.02*0.085*10*100)', 'szum': 0.06, 'krok': 0.05, 'miejsca': 2} for i in (1, 2, 3)],
+  'odczyty': [waga('m', 'Waga – odważka preparatu', 3), biur('v1', 'Biureta – oznaczenie 1'), biur('v2', 'Biureta – oznaczenie 2'), biur('v3', 'Biureta – oznaczenie 3'), info('Tożsamość', 'roztwór w probówce odbarwił się w ciągu kilku sekund'), info('Norma', 'CW od 2,5% do 3,5%')],
+  'sekcje': [
+   {'tytul': 'Tabela 1. Ocena jakości preparatu', 'pola': [pole('postac', 'Postać:', szer='max'), pole('obs', 'Tożsamość – obserwacje:', szer='max'), pole('toz', 'Wniosek (Stwierdzam obecność / Nie stwierdzam obecności) … nadtlenku wodoru w badanym preparacie:', szer='dl')]},
+   {'tytul': 'Tabela 2. Dokumentacja z przeprowadzonego oznaczenia zawartości nadtlenku wodoru w preparacie', 'opis': 'Masa z dokładnością do 0,001 g; średnia do 0,01 cm³; wynik do 0,1%.', 'pola': [pole('m', 'Masa odważonego preparatu m =', 'g', 'kr'), pole('v1', 'V₁ =', 'cm³', 'kr'), pole('v2', 'V₂ =', 'cm³', 'kr'), pole('v3', 'V₃ =', 'cm³', 'kr'), pole('vsr', 'Średnia arytmetyczna V =', 'cm³', 'kr'), pole('cw', 'Zawartość nadtlenku wodoru w badanym preparacie wynosi:', '%', 'kr'), pole('wniosek', 'Badany preparat (spełnia wymagania normy / nie spełnia wymagań normy) pod względem zawartości nadtlenku wodoru:', szer='dl')]},
+   tab_sprzet('Tabela 3. Wykaz sprzętu – ocena jakości preparatu', 'W przypadku sprzętu miarowego zapisz pojemność.', [('Sprzęt laboratoryjny', 'jq')], 5),
+   tab_sprzet('Tabela 3. Wykaz sprzętu – oznaczenie zawartości nadtlenku wodoru', 'W przypadku sprzętu miarowego zapisz pojemność.', [('Sprzęt laboratoryjny', 'oz')], 12),
+   tab_sprzet('Tabela 3. Odczynniki chemiczne (nazwa, wzór, stężenie)', '', [(h, 'r' + p[1]) for h, p in ODCZ], 5)],
+  'kryteria': [
+   kr('Postać: bezbarwna, przezroczysta ciecz', 'Opisz barwę i przejrzystość.', tekst('postac', 'bezbarw'), tekst('postac', 'przezrocz', 'klarown', 'przejrzyst')),
+   kr('Tożsamość – obserwacja: roztwór odbarwił się', 'Co stało się z barwą KMnO₄?', tekst('obs', 'odbarw', 'bezbarw', 'zanik')),
+   kr('Wniosek: stwierdzam obecność nadtlenku wodoru', 'Odbarwienie potwierdza H₂O₂.', {'typ': 'wybor', 'pole': 'toz', 'wzor': '1', 'tak': ['stwierdzam obecno'], 'nie': ['nie stwierdzam']}),
+   kr('Masa odważki z dokładnością do 0,001 g', 'Przepisz z wagi – trzy miejsca po przecinku.', liczba('m', 'm', 0.0005), miejsca('m', 3)),
+   kr('Trzy objętości titranta zgodne z odczytem', 'Dolny menisk… dla KMnO₄ (ciemny roztwór) odczytuj górny menisk.', *[liczba(f'v{i}', f'v{i}', 0.05) for i in (1, 2, 3)]),
+   kr('Średnia z co najmniej dwóch wyników różniących się najwyżej o 0,2 cm³, do 0,01', 'Średnia arytmetyczna.', {'typ': 'rozrzut', 'pola': ['v1', 'v2', 'v3'], 'max': 0.2}, liczba('vsr', 'sr($v1,$v2,$v3)', 0.011), miejsca('vsr', 2), pokaz=('sr($v1,$v2,$v3)', 2, ' cm³')),
+   kr('Zawartość nadtlenku wodoru z dokładnością do 0,1%', 'CW = 0,02 · V · 0,085 · 10 · 100% / 10.', liczba('cw', '0.02*$vsr*0.085*10*100/10', 0.06), miejsca('cw', 1), pokaz=('0.02*$vsr*0.085*10*100/10', 1, '%')),
+   kr('Wniosek spójny z wynikiem (norma 2,5–3,5%)', 'Porównaj CW z normą.', {'typ': 'wybor', 'pole': 'wniosek', 'wzor': 'min($cw-2.5,3.5-$cw)+0.000001', 'tak': ['spełnia'], 'nie': ['nie spełnia']}),
+   kr('Wykaz – ocena jakości: probówka i sprzęt do odmierzania (pipeta / cylinder)', 'Wpisz sprzęt do próby tożsamości.', ls(kol('jq', 5), ['probówk', ['pipet', 'cylind', 'wkrapla']], 2)),
+   kr('Wykaz – oznaczenie: kolba miarowa 100 cm³ i pipeta jednomiarowa 10 cm³', 'Sprzęt miarowy z pojemnością.', wz(['kolb'], ['100'], wiersze('oz', n=12)), wz(['pipet'], ['10'], wiersze('oz', n=12))),
+   kr('Wykaz – oznaczenie: biureta i cylinder miarowy (20 cm³ kwasu)', 'Sprzęt miarowy z pojemnością.', ls(kol('oz', 12), ['biuret', 'cylind'], 2)),
+   kr('Wykaz – oznaczenie: co najmniej 4 z: waga, naczynko wagowe, kolba stożkowa, statyw, łapa, lejek, tryskawka, zlewka', '', ls(kol('oz', 12), ['wag', 'naczynk', 'kolb', 'statyw', 'łap', 'lejek', 'tryskawk', 'zlewk'], 4)),
+   kr('Odczynnik: kwas siarkowy(VI) 0,1 mol/dm³ i 1 mol/dm³', '', wz(['h2so4', 'siarkow'], ['0.1'], WIERSZ_O('r', 5)), wz(['h2so4', 'siarkow'], ['1 mol', '1mol'][:1], WIERSZ_O('r', 5))),
+   kr('Odczynnik: manganian(VII) potasu, KMnO₄, 0,02 mol/dm³', '', wz(['kmno4', 'manganian', 'nadmanganian'], ['0.02'], WIERSZ_O('r', 5))),
+   kr('Odczynnik: woda destylowana', '', wz(['wod', 'h2o'], [], WIERSZ_O('r', 5))),
+  ]},
+}
+zapisz('25-woda-utleniona.json', P)
+print('ok 25')
+
 # Oryginalne arkusze CKE (strony jako obrazy w public/zasoby/arkusze/<id>/s-N.jpg) – cały arkusz z wszystkimi tabelami.
 for plik in sorted(os.listdir(KAT)):
     if not plik.endswith('.json'): continue
@@ -1522,6 +1577,14 @@ R = {
 }
 
 R.update({
+ '25-woda-utleniona': [
+  '1. Średnia z wyników zgodnych (różnica ≤ 0,2 cm³): ({$v1|2} + {$v2|2} + {$v3|2}) / 3 = {$vsr|2} cm³.',
+  '2. Reakcja: 2MnO₄⁻ + 5H₂O₂ + 6H⁺ → 2Mn²⁺ + 5O₂ + 8H₂O. 1 cm³ KMnO₄ 0,02 mol/dm³ = 0,02 mmol MnO₄⁻, co odpowiada 0,05 mmol H₂O₂ = 0,0017 g. Stąd we wzorze C · 0,085 = 0,02 · 0,085 = 0,0017 g na 1 cm³.',
+  '~1 cm³ KMnO₄ — 0,0017 g H₂O₂ | {$vsr|2} cm³ — a',
+  'a = {$vsr*0.0017|5} g H₂O₂ w 10 cm³ roztworu (Vp).',
+  '3. Współmierność W = 10 (10 cm³ z kolby 100 cm³): w całej odważce {$vsr*0.0017*10|4} g H₂O₂.',
+  '4. Wzór z procedury: CW = 0,02 · {$vsr|2} · 0,085 · 10 · 100% / 10 = {$cw|1}%.',
+  '5. Norma 2,5–3,5% – preparat {$wniosek}.'],
  '18-woda-twardosc': [
   '1. Średnia objętość EDTA: ({$v1|2} + {$v2|2}) / 2 = {$vsr|2} cm³.',
   '2. EDTA reaguje z Ca²⁺ i Mg²⁺ w stosunku 1 : 1 (Ca²⁺ + H₂Y²⁻ → CaY²⁻ + 2H⁺). Moli EDTA = {$vsr|2} cm³ · 0,02 mmol/cm³ = {$vsr*0.02|4} mmol w 100 cm³ wody.',
