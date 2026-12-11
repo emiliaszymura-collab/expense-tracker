@@ -188,11 +188,29 @@ export function Karta({ spec, pomiary, odpowiedzi, onZmiana, onZwin, podpowiedzi
       <div className="kartka-tresc">
         <h2>Odczyty z aparatury</h2>
         <p className="drobne">Przepisz wartości do tabeli. Objętość z biurety odczytaj na dolnym menisku (dokładność 0,05 cm³).</p>
+        {/* najpierw krótkie informacje (etykieta, normy, dane) – nie mogą zginąć pod dużym wykresem */}
         <div className="odczyty">
-          {spec.odczyty.map((o, i) => (
-            <WidokOdczytu key={i} o={o} p={pomiary} />
-          ))}
+          {spec.odczyty
+            .filter((o) => o.typ === 'info')
+            .map((o, i) => (
+              <WidokOdczytu key={i} o={o} p={pomiary} />
+            ))}
         </div>
+        <div className="odczyty">
+          {spec.odczyty
+            .filter((o) => o.typ !== 'info' && o.typ !== 'krzywa')
+            .map((o, i) => (
+              <WidokOdczytu key={i} o={o} p={pomiary} />
+            ))}
+        </div>
+        {spec.odczyty
+          .filter((o) => o.typ === 'krzywa')
+          .map((o, i) => (
+            <details key={i} className="odczyt-zwijany" open>
+              <summary>{o.etykieta} – kliknij, żeby zwinąć / rozwinąć wykres</summary>
+              <WidokOdczytu o={o} p={pomiary} />
+            </details>
+          ))}
 
         {spec.sekcje.map((s) => (
           <section key={s.tytul}>
