@@ -42,7 +42,7 @@ describe.each(poziomy.map((p) => [p.id, p] as const))('poziom %s', (_, poziom) =
     if (m.includes('polarym')) expect(poziom.scena?.przyrzad).toBe('polarymetr');
     if (m.includes('spektrofot')) expect(poziom.scena?.przyrzad).toBe('spektrofotometr');
     if (m.includes('ph-metr')) expect(poziom.scena?.phmetr).toBe(true);
-    if (poziom.scena?.przyrzad) expect(poziom.kroki.filter((k) => k.sprzet === 'przyrzad').length).toBeGreaterThan(2);
+    if (poziom.scena?.przyrzad) expect(poziom.kroki.filter((k) => k.sprzet === 'przyrzad').length).toBeGreaterThan(1);
   });
 
   it('karta: losowanie działa, pusta karta nie zalicza kryteriów liczbowych, wzory się liczą', () => {

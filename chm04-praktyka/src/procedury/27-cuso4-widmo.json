@@ -1,0 +1,924 @@
+{
+  "id": "27-cuso4-widmo",
+  "tytul": "Roztwór wzorcowy CuSO₄ i λmax",
+  "zrodlo": "CHM.04 – czerwiec 2025, zadanie 02",
+  "metoda": "Spektrofotometria – roztwór wzorcowy, widmo A(λ), analityczna długość fali",
+  "czasMinut": 180,
+  "protokol": [
+    {
+      "tytul": "Zadanie egzaminacyjne",
+      "tresc": "Korzystając z zamieszczonych w arkuszu egzaminacyjnym procedur oraz z materiałów i sprzętu przygotowanych na stanowisku, przygotuj roztwór wzorcowy CuSO₄ oraz wykonaj serię pomiarów spektrofotometrycznych roztworu wzorcowego.\nZgłoś Przewodniczącemu Zespołu Nadzorującego przez podniesienie ręki gotowość do oceny wykonania pomiarów spektrofotometrycznych dla roztworu wzorcowego CuSO₄.\nW tabeli 1 zapisz obliczenia niezbędne do przygotowania 50 cm³ roztworu wzorcowego CuSO₄ o stężeniu 0,1 mol/dm³ oraz otrzymane wyniki z przeprowadzonych badań analitycznych.\nNa podstawie otrzymanych wyników sporządź wykres zależności absorbancji (A) od długości fali (λ) roztworu wzorcowego. Odczytaj z wykresu wartość analitycznej długości fali (λmax).\nSporządź wykaz sprzętu laboratoryjnego i odczynników chemicznych niezbędnych do przygotowania roztworu wzorcowego CuSO₄ oraz wykonania pomiarów spektrofotometrycznych – uzupełnij tabelę 2.\nPodczas wykonywania oznaczenia pamiętaj o zasadach organizacji pracy, przepisach bhp i ppoż. Uporządkuj stanowisko po zakończeniu pracy. Mieszaniny poreakcyjne przelej do pojemnika na odpady ciekłe. Niezużyte odczynniki i wodę destylowaną pozostaw na stanowisku.\nCzas przeznaczony na wykonanie zadania wynosi 180 minut.\nOcenie podlegać będą 4 rezultaty:\n- dokumentacja z przygotowania roztworu wzorcowego CuSO₄ oraz z przeprowadzonych badań analitycznych - tabela 1,\n- wykres zależności absorbancji (A) od długości fali (λ) roztworu wzorcowego CuSO₄,\n- wykaz sprzętu laboratoryjnego i odczynników chemicznych - tabela 2,\n- uporządkowane stanowisko po zakończeniu pracy\noraz przebieg sporządzenia roztworu wzorcowego CuSO₄ i wykonania pomiarów absorbancji."
+    },
+    {
+      "tytul": "Procedura",
+      "tresc": "Procedura sporządzenia roztworu wzorcowego CuSO₄\nW celu przygotowania roztworu o stężeniu 0,1 mol/dm³ odważyć obliczoną ilość CuSO₄·5H₂O z dokładnością do 0,01 g i przenieść ilościowo do kolby miarowej o pojemności 50 cm³, uzupełnić wodą destylowaną do kreski i dokładnie wymieszać.\nProcedura wyznaczenia analitycznej długości fali (λmax) dla roztworu wzorcowego CuSO₄\n1. Wykonanie pomiarów spektrofotometrycznych\nUwaga: Spektrofotometr jest włączony i skalibrowany.\nUstawić odpowiednią długość fali i postępować zgodnie z instrukcją obsługi oraz zasadami pomiarów spektrofotometrycznych.\nOdczytać wartości absorbancji (A) dla roztworu wzorcowego wobec wody destylowanej (próba ślepa) dla długości fali światła: 790 nm, 800 nm, 810 nm, 820 nm, 830 nm. Wyniki pomiarów zapisać w Tabeli 1. Przy każdej zmianie długości fali należy wyzerować spektrofotometr.\nPo zakończeniu pomiarów przepłukać kuwetę wodą destylowaną i wyzerować spektrofotometr.\nUwaga. Na potrzeby egzaminu nie wyłączać spektrofotometru.\n2. Sporządzenie wykresu zależności absorbancji od długości fali światła\nKorzystając z danych zawartych w Tabeli 1, sporządzić wykres zależności absorbancji (A) od długości fali światła (λ) dla roztworu wzorcowego CuSO₄.\n3. Wyznaczenie analitycznej długości fali (λmax)\nNa wykresie zaznaczyć analityczną długość fali (λmax), dla której występuje maksimum absorbancji. Odczytać z wykresu wartość długości fali λmax. Uzupełnić wniosek pod wykresem."
+    },
+    {
+      "tytul": "Wyciąg z karty charakterystyki",
+      "tresc": "Siarczan(VI) miedzi(II) – woda (1/5), CuSO₄·5H₂O cz.d.a. – NIEBEZPIECZEŃSTWO.\nH302 Działa szkodliwie po połknięciu. H318 Powoduje poważne uszkodzenia oczu. H400 / H410 Działa bardzo toksycznie na organizmy wodne.\nGogle ochronne / szczelne okulary ochronne, rękawice nitrylowe, odzież ochronna.\nMasa molowa CuSO₄·5H₂O: 249,68 g/mol."
+    }
+  ],
+  "kroki": [
+    {
+      "id": "waga",
+      "opis": "Waga włączona, wypoziomowana i wytarowana.",
+      "wymagane": [
+        [
+          "włącz",
+          "wytar",
+          "tar",
+          "wyzer",
+          "zeruj",
+          "zerow",
+          "wypoziom",
+          "poziomuj",
+          "uruchom",
+          "przygotuj"
+        ],
+        [
+          "wag"
+        ]
+      ],
+      "wykluczajace": [
+        "wyłącz"
+      ],
+      "wymaga": [],
+      "podpowiedz": "Włącz wagę, sprawdź poziomicę i wytaruj ją z naczyniem.",
+      "dlaczego": "Ważenie zgodnie z zasadami: wypoziomowanie i tarowanie, inaczej masa próbki jest błędna.",
+      "sprzet": "waga",
+      "stanSceny": {
+        "waga": "wlaczona"
+      },
+      "animacja": "przycisk",
+      "przyklad": "włączam i taruję wagę"
+    },
+    {
+      "id": "odwaz",
+      "opis": "Odważono 1,25 g CuSO₄·5H₂O z dokładnością do 0,01 g.",
+      "wymagane": [
+        [
+          "odważ",
+          "naważ",
+          "zważ",
+          "ważę",
+          "waż"
+        ],
+        [
+          "cuso4",
+          "siarczan",
+          "miedz",
+          "1.25",
+          "1,25",
+          "sól",
+          "substancj",
+          "obliczon"
+        ]
+      ],
+      "wymaga": [
+        "waga"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Odważ obliczoną masę CuSO₄·5H₂O (1,25 g) z dokładnością do 0,01 g.",
+      "dlaczego": "m = c · V · M = 0,1 · 0,05 · 249,68 = 1,25 g.",
+      "sprzet": "waga",
+      "animacja": "wazenie",
+      "stanSceny": {
+        "zlewka": "niebieski"
+      },
+      "przyklad": "odważam 1,25 g siarczanu miedzi"
+    },
+    {
+      "id": "miarowa",
+      "opis": "Odważkę przeniesiono ilościowo do kolby miarowej 50 cm³, uzupełniono do kreski i dokładnie wymieszano.",
+      "wymagane": [
+        [
+          "przenieś",
+          "przenoś",
+          "przesyp",
+          "przelej",
+          "przelew",
+          "uzupełn",
+          "dopełn",
+          "rozpuść",
+          "rozpuszcz"
+        ],
+        [
+          "miarow",
+          "kresk",
+          "50"
+        ]
+      ],
+      "wymaga": [
+        "odwaz"
+      ],
+      "podpowiedz": "Przenieś ilościowo odważkę do kolby miarowej 50 cm³, uzupełnij wodą do kreski i wymieszaj.",
+      "dlaczego": "Dokładne stężenie wzorca wymaga przeniesienia ilościowego i dopełnienia do kreski.",
+      "sprzet": "miarowa",
+      "animacja": "przelewanie",
+      "przyklad": "przenoszę odważkę do kolby miarowej 50 cm3 i uzupełniam do kreski"
+    },
+    {
+      "id": "kuweta",
+      "opis": "Kuwetę (trzymaną za matowe ścianki) przepłukano roztworem wzorcowym, napełniono do ¾ i wytarto.",
+      "wymagane": [
+        [
+          "kuwet",
+          "matow"
+        ]
+      ],
+      "wykluczajace": [
+        "po pomiar",
+        "na koniec",
+        "wod"
+      ],
+      "wymaga": [
+        "miarowa"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Przepłucz kuwetę roztworem wzorcowym, napełnij do ¾ i wytrzyj; trzymaj za matowe ścianki.",
+      "dlaczego": "Krople i odciski na ściankach zawyżają absorbancję.",
+      "sprzet": "rurka",
+      "animacja": "przelewanie",
+      "stanSceny": {
+        "kuweta": true
+      },
+      "przyklad": "przepłukuję kuwetę roztworem wzorcowym i napełniam do trzech czwartych"
+    },
+    {
+      "id": "pomiary",
+      "opis": "Przy 790, 800, 810, 820 i 830 nm zerowano przyrząd na wodzie destylowanej i odczytano absorbancję wzorca.",
+      "wymagane": [
+        [
+          "mierz",
+          "zmierz",
+          "pomiar",
+          "odczyt",
+          "ustaw",
+          "zeruj",
+          "wyzer"
+        ],
+        [
+          "absorb",
+          "fal",
+          "nm",
+          "790",
+          "widm",
+          "wzorc",
+          "spektrofot"
+        ]
+      ],
+      "wykluczajace": [
+        "kuwet",
+        "przepłuk",
+        "napełn"
+      ],
+      "wymaga": [
+        "kuweta"
+      ],
+      "podpowiedz": "Dla każdej długości fali (790–830 nm) wyzeruj spektrofotometr na wodzie destylowanej i odczytaj absorbancję wzorca.",
+      "dlaczego": "Przy każdej zmianie długości fali trzeba zerować – próba ślepa ma inną absorbancję przy każdej λ.",
+      "sprzet": "przyrzad",
+      "animacja": "siegnij",
+      "przyklad": "przy każdej długości fali zeruję na wodzie i odczytuję absorbancję",
+      "pokaz": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "id": "zglos",
+      "opis": "Zgłoszono gotowość do oceny wykonania pomiarów spektrofotometrycznych.",
+      "wymagane": [
+        [
+          "zgłoś",
+          "zgłasz",
+          "podnieś",
+          "podnos",
+          "gotowoś"
+        ]
+      ],
+      "wymaga": [
+        "pomiary"
+      ],
+      "podpowiedz": "Zgłoś przez podniesienie ręki gotowość do oceny pomiarów.",
+      "dlaczego": "Pomiary ocenia się bezpośrednio po zgłoszeniu.",
+      "sprzet": "stol",
+      "animacja": "reka",
+      "przyklad": "zgłaszam gotowość do oceny pomiarów"
+    },
+    {
+      "id": "plucz",
+      "opis": "Po pomiarach kuwetę przepłukano wodą destylowaną i wyzerowano spektrofotometr (bez wyłączania).",
+      "wymagane": [
+        [
+          "przepłuk",
+          "przepłucz",
+          "płucz",
+          "opłucz",
+          "zeruj",
+          "wyzer"
+        ],
+        [
+          "kuwet",
+          "wod",
+          "spektrofot",
+          "po pomiar"
+        ]
+      ],
+      "wykluczajace": [
+        "wzorc",
+        "napełn"
+      ],
+      "wymaga": [
+        "zglos"
+      ],
+      "podpowiedz": "Przepłucz kuwetę wodą destylowaną i wyzeruj spektrofotometr – nie wyłączaj go.",
+      "dlaczego": "Na potrzeby egzaminu spektrofotometr zostaje włączony.",
+      "sprzet": "przyrzad",
+      "animacja": "siegnij",
+      "przyklad": "przepłukuję kuwetę wodą destylowaną i zeruję spektrofotometr"
+    },
+    {
+      "id": "odpady",
+      "opis": "Mieszaniny poreakcyjne przelane do pojemnika na odpady ciekłe.",
+      "wymagane": [
+        [
+          "przelej",
+          "przelew",
+          "wylej",
+          "wylew",
+          "zlej",
+          "zlewam",
+          "utyliz",
+          "wyrzuć",
+          "opróżn",
+          "odpad",
+          "pojemnik"
+        ],
+        [
+          "odpad",
+          "pojemnik",
+          "utyliz",
+          "butelk",
+          "mieszanin",
+          "poreakcyj",
+          "roztwor",
+          "resztk",
+          "zawartoś"
+        ]
+      ],
+      "wymaga": [
+        "plucz"
+      ],
+      "podpowiedz": "Przelej mieszaniny poreakcyjne do pojemnika na odpady ciekłe.",
+      "dlaczego": "Kryterium porządkowania: mieszaniny poreakcyjne w pojemniku na odpady ciekłe do utylizacji – nigdy do zlewu.",
+      "sprzet": "odpady",
+      "animacja": "przelewanie",
+      "stanSceny": {
+        "kolba": "pusta",
+        "zlewka": "pusta",
+        "kolby": 1,
+        "papierek": "brak",
+        "kolbaMiejsce": "stol"
+      },
+      "przyklad": "przelewam roztwory do pojemnika na odpady ciekłe"
+    },
+    {
+      "id": "myj",
+      "opis": "Szkło laboratoryjne umyte.",
+      "wymagane": [
+        [
+          "umyj",
+          "myj",
+          "myję",
+          "myci",
+          "wypłucz",
+          "wypłuk",
+          "opłucz",
+          "płucz",
+          "płucz"
+        ],
+        [
+          "szkł",
+          "kolb",
+          "zlewk",
+          "biuret",
+          "naczy",
+          "sprzęt",
+          "cylind",
+          "pipet"
+        ]
+      ],
+      "wymaga": [
+        "odpady"
+      ],
+      "podpowiedz": "Umyj szkło laboratoryjne.",
+      "dlaczego": "Kryterium porządkowania: szkło laboratoryjne pozostawione czyste.",
+      "sprzet": "zlew",
+      "animacja": "mycie",
+      "przyklad": "myję szkło laboratoryjne"
+    },
+    {
+      "id": "wylacz_wage",
+      "opis": "Waga wyłączona.",
+      "wymagane": [
+        [
+          "=wyłącz",
+          "=odłącz"
+        ],
+        [
+          "wag"
+        ]
+      ],
+      "wymaga": [
+        "plucz"
+      ],
+      "podpowiedz": "Wyłącz wagę.",
+      "dlaczego": "Kryterium porządkowania: waga wyłączona.",
+      "sprzet": "waga",
+      "stanSceny": {
+        "waga": "wylaczona"
+      },
+      "animacja": "przycisk",
+      "przyklad": "wyłączam wagę"
+    },
+    {
+      "id": "stol",
+      "opis": "Stół roboczy czysty i suchy.",
+      "wymagane": [
+        [
+          "wytrz",
+          "wycier",
+          "ścier",
+          "przecier",
+          "posprząt",
+          "sprząt",
+          "uporządk",
+          "osusz",
+          "wysusz",
+          "przetrz",
+          "przetar",
+          "porządk",
+          "umyj",
+          "myj",
+          "czyść",
+          "czyszcz"
+        ],
+        [
+          "stół",
+          "stol",
+          "stanowisk",
+          "blat"
+        ]
+      ],
+      "wymaga": [
+        "myj",
+        "wylacz_wage"
+      ],
+      "podpowiedz": "Wytrzyj stół i zostaw stanowisko czyste i suche.",
+      "dlaczego": "Kryterium porządkowania: stół roboczy pozostawiony czysty i suchy.",
+      "sprzet": "stol",
+      "animacja": "mycie",
+      "przyklad": "wycieram stół"
+    }
+  ],
+  "bledy": [
+    {
+      "slowa": [
+        "zlew"
+      ],
+      "wykluczajace": [
+        "zlewk",
+        "zlewc",
+        "zlewek",
+        "zlewam",
+        "zlewać",
+        "odpad",
+        "pojemnik",
+        "myj",
+        "myję",
+        "umyj",
+        "płucz",
+        "wypłucz",
+        "mycie"
+      ],
+      "dokladnie": true,
+      "komunikat": "Mieszanin poreakcyjnych nie wylewa się do zlewu – na egzaminie przelewasz je do pojemnika na odpady ciekłe."
+    },
+    {
+      "slowa": [
+        "kanaliz"
+      ],
+      "komunikat": "Odczynników nie wylewa się do kanalizacji – tylko do pojemnika na odpady ciekłe."
+    },
+    {
+      "slowa": [
+        "ustami"
+      ],
+      "dokladnie": true,
+      "komunikat": "Nigdy nie pipetuje się ustami – zawsze gruszka lub pompka do pipet."
+    }
+  ],
+  "scena": {
+    "titrant": [
+      "CuSO₄·5H₂O",
+      "cz.d.a."
+    ],
+    "wskaznik": [
+      "woda",
+      "destylowana"
+    ],
+    "masaWagi": "m",
+    "kartaPo": "pomiary",
+    "przyrzad": "spektrofotometr",
+    "wyposazenie": [
+      "miarowa"
+    ]
+  },
+  "karta": {
+    "tytul": "Karta – roztwór wzorcowy CuSO₄ (zadanie 02)",
+    "losuj": [
+      {
+        "id": "m",
+        "od": 1.24,
+        "do": 1.26,
+        "miejsca": 2
+      },
+      {
+        "id": "amax",
+        "od": 0.95,
+        "do": 1.15
+      },
+      {
+        "id": "lm",
+        "wybierz": [
+          800,
+          810,
+          820
+        ],
+        "ukryty": true
+      },
+      {
+        "id": "A1",
+        "wzor": "amax*exp(0-((790-lm)/28)*((790-lm)/28))",
+        "szum": 0.002,
+        "miejsca": 3
+      },
+      {
+        "id": "A2",
+        "wzor": "amax*exp(0-((800-lm)/28)*((800-lm)/28))",
+        "szum": 0.002,
+        "miejsca": 3
+      },
+      {
+        "id": "A3",
+        "wzor": "amax*exp(0-((810-lm)/28)*((810-lm)/28))",
+        "szum": 0.002,
+        "miejsca": 3
+      },
+      {
+        "id": "A4",
+        "wzor": "amax*exp(0-((820-lm)/28)*((820-lm)/28))",
+        "szum": 0.002,
+        "miejsca": 3
+      },
+      {
+        "id": "A5",
+        "wzor": "amax*exp(0-((830-lm)/28)*((830-lm)/28))",
+        "szum": 0.002,
+        "miejsca": 3
+      }
+    ],
+    "odczyty": [
+      {
+        "typ": "wyswietlacz",
+        "id": "m",
+        "etykieta": "Waga – odważka CuSO₄·5H₂O",
+        "jednostka": "g",
+        "miejsca": 2
+      },
+      {
+        "typ": "wyswietlacz",
+        "id": "A1",
+        "etykieta": "Spektrofotometr – 790 nm",
+        "jednostka": "A",
+        "miejsca": 3
+      },
+      {
+        "typ": "wyswietlacz",
+        "id": "A2",
+        "etykieta": "Spektrofotometr – 800 nm",
+        "jednostka": "A",
+        "miejsca": 3
+      },
+      {
+        "typ": "wyswietlacz",
+        "id": "A3",
+        "etykieta": "Spektrofotometr – 810 nm",
+        "jednostka": "A",
+        "miejsca": 3
+      },
+      {
+        "typ": "wyswietlacz",
+        "id": "A4",
+        "etykieta": "Spektrofotometr – 820 nm",
+        "jednostka": "A",
+        "miejsca": 3
+      },
+      {
+        "typ": "wyswietlacz",
+        "id": "A5",
+        "etykieta": "Spektrofotometr – 830 nm",
+        "jednostka": "A",
+        "miejsca": 3
+      }
+    ],
+    "sekcje": [
+      {
+        "tytul": "Tabela 1. Dokumentacja z przygotowania roztworu wzorcowego CuSO₄ oraz z przeprowadzonych badań analitycznych",
+        "opis": "Masa molowa CuSO₄·5H₂O wynosi 249,68 g/mol. Wynik obliczeń podaj z dokładnością do 0,01 g.",
+        "pola": [
+          {
+            "id": "mobl",
+            "etykieta": "Masa CuSO₄·5H₂O niezbędna do przygotowania 50 cm³ roztworu o stężeniu 0,1 mol/dm³ wynosi",
+            "szer": "kr",
+            "jednostka": "g"
+          }
+        ]
+      },
+      {
+        "tytul": "Tabela 1. – wyniki z przeprowadzonych badań analitycznych",
+        "opis": "λ z dokładnością do całości [nm], A z dokładnością do 0,001.",
+        "tabela": {
+          "wiersze": 5,
+          "kolumny": [
+            {
+              "naglowek": "Długość fali λ [nm]",
+              "pole": "l{i}"
+            },
+            {
+              "naglowek": "Absorbancja A",
+              "pole": "A{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Wykres zależności absorbancji (A) od długości fali (λ) roztworu wzorcowego CuSO₄",
+        "wykres": {
+          "x": [
+            "l1",
+            "l2",
+            "l3",
+            "l4",
+            "l5"
+          ],
+          "y": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5"
+          ],
+          "podpisX": "λ [nm]",
+          "podpisY": "A"
+        },
+        "pola": [
+          {
+            "id": "lmax",
+            "etykieta": "Wniosek: analityczna długość fali (λmax), dla której występuje maksimum absorbancji roztworu wzorcowego CuSO₄, wynosi",
+            "szer": "kr",
+            "jednostka": "nm"
+          }
+        ]
+      },
+      {
+        "tytul": "Tabela 2. Wykaz sprzętu i odczynników – przygotowanie roztworu wzorcowego CuSO₄",
+        "opis": "Dla sprzętu miarowego zapisz pojemność; odczynniki: wzór, nazwa, czystość lub stężenie.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 6,
+          "kolumny": [
+            {
+              "naglowek": "Sprzęt laboratoryjny",
+              "pole": "xs{i}"
+            },
+            {
+              "naglowek": "Odczynniki chemiczne",
+              "pole": "xo{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 2. – wykonanie pomiarów spektrofotometrycznych",
+        "opis": "",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 4,
+          "kolumny": [
+            {
+              "naglowek": "Sprzęt laboratoryjny",
+              "pole": "ys{i}"
+            },
+            {
+              "naglowek": "Odczynniki chemiczne",
+              "pole": "yo{i}"
+            }
+          ]
+        }
+      }
+    ],
+    "kryteria": [
+      {
+        "opis": "Obliczona masa CuSO₄·5H₂O, do 0,01 g",
+        "uwaga": "m = 0,1 mol/dm³ · 0,05 dm³ · 249,68 g/mol.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "mobl",
+            "wzor": "0.1*0.05*249.68",
+            "tol": 0.006
+          },
+          {
+            "typ": "miejsca",
+            "pole": "mobl",
+            "ile": 2
+          }
+        ]
+      },
+      {
+        "opis": "Długości fali 790–830 nm wpisane po kolei",
+        "uwaga": "Wpisz 790, 800, 810, 820, 830.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "l1",
+            "wzor": "790",
+            "tol": 0.5
+          },
+          {
+            "typ": "liczba",
+            "pole": "l2",
+            "wzor": "800",
+            "tol": 0.5
+          },
+          {
+            "typ": "liczba",
+            "pole": "l3",
+            "wzor": "810",
+            "tol": 0.5
+          },
+          {
+            "typ": "liczba",
+            "pole": "l4",
+            "wzor": "820",
+            "tol": 0.5
+          },
+          {
+            "typ": "liczba",
+            "pole": "l5",
+            "wzor": "830",
+            "tol": 0.5
+          }
+        ]
+      },
+      {
+        "opis": "Absorbancje zgodne z odczytem, do 0,001",
+        "uwaga": "Przepisz z wyświetlacza.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "A1",
+            "wzor": "A1",
+            "tol": 0.0005
+          },
+          {
+            "typ": "liczba",
+            "pole": "A2",
+            "wzor": "A2",
+            "tol": 0.0005
+          },
+          {
+            "typ": "liczba",
+            "pole": "A3",
+            "wzor": "A3",
+            "tol": 0.0005
+          },
+          {
+            "typ": "liczba",
+            "pole": "A4",
+            "wzor": "A4",
+            "tol": 0.0005
+          },
+          {
+            "typ": "liczba",
+            "pole": "A5",
+            "wzor": "A5",
+            "tol": 0.0005
+          },
+          {
+            "typ": "miejsca",
+            "pole": "A1",
+            "ile": 3
+          },
+          {
+            "typ": "miejsca",
+            "pole": "A2",
+            "ile": 3
+          },
+          {
+            "typ": "miejsca",
+            "pole": "A3",
+            "ile": 3
+          },
+          {
+            "typ": "miejsca",
+            "pole": "A4",
+            "ile": 3
+          },
+          {
+            "typ": "miejsca",
+            "pole": "A5",
+            "ile": 3
+          }
+        ]
+      },
+      {
+        "opis": "Analityczna długość fali λmax odczytana z wykresu",
+        "uwaga": "Maksimum absorbancji.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "lmax",
+            "wzor": "lm",
+            "tol": 0.5
+          }
+        ]
+      },
+      {
+        "opis": "Przygotowanie wzorca: kolba miarowa 50 cm³",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "xs1"
+              ],
+              [
+                "xs2"
+              ],
+              [
+                "xs3"
+              ],
+              [
+                "xs4"
+              ],
+              [
+                "xs5"
+              ],
+              [
+                "xs6"
+              ]
+            ],
+            "zawiera": [
+              "kolb"
+            ],
+            "oraz": [
+              "50"
+            ]
+          }
+        ]
+      },
+      {
+        "opis": "Przygotowanie wzorca – co najmniej 3 z: waga, naczynko wagowe, łyżeczka, lejek, tryskawka, bagietka, zlewka",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "xs1",
+              "xs2",
+              "xs3",
+              "xs4",
+              "xs5",
+              "xs6"
+            ],
+            "pozycje": [
+              [
+                "wag"
+              ],
+              [
+                "naczynk"
+              ],
+              [
+                "łyżecz"
+              ],
+              [
+                "lejek"
+              ],
+              [
+                "tryskawk"
+              ],
+              [
+                "bagietk"
+              ],
+              [
+                "zlewk"
+              ]
+            ],
+            "min": 3
+          }
+        ]
+      },
+      {
+        "opis": "Odczynnik: CuSO₄·5H₂O (siarczan(VI) miedzi(II)–woda 1/5), cz.d.a.",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "xo1",
+              "xo2",
+              "xo3",
+              "xo4",
+              "xo5",
+              "xo6"
+            ],
+            "pozycje": [
+              [
+                "cuso4",
+                "siarczan"
+              ]
+            ],
+            "min": 1
+          }
+        ]
+      },
+      {
+        "opis": "Odczynnik: woda destylowana",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "xo1",
+              "xo2",
+              "xo3",
+              "xo4",
+              "xo5",
+              "xo6",
+              "yo1",
+              "yo2",
+              "yo3",
+              "yo4"
+            ],
+            "pozycje": [
+              [
+                "wod",
+                "h2o"
+              ]
+            ],
+            "min": 1
+          }
+        ]
+      },
+      {
+        "opis": "Pomiary: spektrofotometr i kuweta",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "ys1",
+              "ys2",
+              "ys3",
+              "ys4"
+            ],
+            "pozycje": [
+              [
+                "spektrofot"
+              ],
+              [
+                "kuwet"
+              ]
+            ],
+            "min": 2
+          }
+        ]
+      }
+    ],
+    "rozwiazanie": [
+      "1. Masa CuSO₄·5H₂O: n = c · V = 0,1 mol/dm³ · 0,05 dm³ = 0,005 mol.",
+      "~1 mol — 249,68 g | 0,005 mol — m",
+      "m = 0,005 · 249,68 = 1,2484 ≈ {$mobl|2} g.",
+      "2. Absorbancje: 790 nm – {$A1|3}, 800 nm – {$A2|3}, 810 nm – {$A3|3}, 820 nm – {$A4|3}, 830 nm – {$A5|3}.",
+      "3. λmax to długość fali o największej absorbancji (szczyt wykresu): {lm|0} nm."
+    ]
+  },
+  "arkuszStron": 6
+}

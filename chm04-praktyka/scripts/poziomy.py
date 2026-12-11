@@ -1435,6 +1435,164 @@ P = {
 zapisz('25-woda-utleniona.json', P)
 print('ok 25')
 
+# ───────────────────────── 26. Wapń w Calcium musującym – CHM.04 styczeń 2024, zadanie 02 (z arkusza CKE)
+P = {
+ 'id': '26-calcium', 'tytul': 'Wapń w tabletce Calcium musującym', 'zrodlo': 'CHM.04 – styczeń 2024, zadanie 02', 'metoda': 'Kompleksometria – EDTA, mureksyd, pH 12–13', 'czasMinut': 180,
+ 'protokol': [
+  {'tytul': 'Zadanie egzaminacyjne', 'tresc': 'Zgodnie z zamieszczoną w arkuszu egzaminacyjnym procedurą wykonaj oznaczenie zawartości wapnia w preparacie farmaceutycznym - tabletce Calcium musującym.\nW Tabeli 1. sporządź dokumentację z przeprowadzonych badań. Zapisz otrzymane wyniki analizy, oblicz zawartość wapnia w preparacie farmaceutycznym w mg oraz zawartość procentową wapnia w jednej tabletce. Porównaj otrzymane wyniki z danymi producenta i zapisz wnioski wynikające z przeprowadzonych badań.\nSporządź wykaz sprzętu laboratoryjnego oraz wykaz odczynników chemicznych niezbędnych do przeprowadzenia badań – uzupełnij Tabelę 2. i Tabelę 3.\nPamiętaj o przestrzeganiu zasad dobrej praktyki laboratoryjnej, ergonomii i organizacji pracy oraz przepisów bhp, p.poż i ochrony środowiska. Uporządkuj stanowisko po zakończeniu prac.\nCzas przeznaczony na wykonanie zadania wynosi 180 minut\nOcenie podlegać będą 4 rezultaty:\n- Dokumentacja z przeprowadzonych badań – Tabela 1.,\n- Wykaz sprzętu laboratoryjnego – Tabela 2.,\n- Wykaz odczynników chemicznych – Tabela 3.,\n- uporządkowane stanowisko po zakończeniu pracy\noraz przebieg przygotowania próbki do badań oraz wykonania oznaczenia zawartości wapnia w Calcium musującym.'},
+  {'tytul': 'Procedura', 'tresc': 'Do oznaczania wapnia stosuje się metodę miareczkowania kompleksometrycznego roztworem EDTA (wersenianu disodu). Oznaczenie to można prowadzić w obecności soli magnezu, lecz wtedy należy prowadzić je w środowisku wysokiego pH, tak aby cały magnez wytrącił się w postaci wodorotlenku (pH od 12 do 13). Jako wskaźnik stosuje się mureksyd, który zmienia zabarwienie z różowego na fioletowy.\nPrzygotowanie próbki do badań\nJedną tabletkę Calcium musującego zważyć w naczynku wagowym i umieścić w zlewce o pojemności 150 – 200 cm³. Dodać 100 cm³ wody destylowanej i odczekać aż tabletka się rozpuści. Następnie roztwór przenieść ilościowo do kolby miarowej o pojemności 200 cm³, dopełnić wodą destylowaną do kreski, zamknąć korkiem i wymieszać.\nWykonanie oznaczenia\nDo kolby stożkowej odmierzyć 20 cm³ roztworu z przygotowanej próbki do badań. Roztwór w kolbie zalkalizować do pH 13 dodając, małymi porcjami roztworu NaOH o stężeniu 1 mol/dm³ (sprawdzić papierkiem wskaźnikowym). Dodać szczyptę mureksydu, wymieszać i miareczkować roztworem EDTA o stężeniu 0,02 mol/dm³ do zmiany barwy z różowej na fioletową.\nOznaczenie wykonać co najmniej trzy razy.\nZa wynik miareczkowania należy przyjąć średnią arytmetyczną (VEDTA) co najmniej dwóch równoległych oznaczeń, nieróżniących się między sobą o więcej niż 0,2 cm³ użytego do miareczkowania roztworu.\nObliczanie wyników\nm = VEDTA · CEDTA · 40 · 10\n- VEDTA – średnia objętość EDTA zużytego do miareczkowania [cm³]\n- CEDTA – stężenie molowe EDTA [mol/dm³]\n- 40 – masa molowa wapnia [g/mol]\n- 10 – współmierność kolby miarowej z pipetą\nObliczyć zawartość procentową wapnia w tabletce Calcium.\nInterpretacja wyników\nNa podstawie uzyskanych wyników oceń, czy zawartość wapnia w jednej tabletce jest zgodna z wartością podaną przez producenta.\nUporządkowanie stanowiska pracy\nPo zakończeniu prac należy uporządkować stanowisko. Rozmontować i uporządkować zestaw do miareczkowania. Mieszaniny poreakcyjne przelać do pojemnika na odpady ciekłe. Niezużyte roztwory, próbkę do badań i wodę destylowaną pozostawić na stanowisku.'},
+  {'tytul': 'Wyciąg z kart charakterystyk', 'tresc': 'Wodorotlenek sodu NaOH, roztwór 1 mol/dm³ – NIEBEZPIECZEŃSTWO. H290 Może powodować korozję metali. H314 Powoduje poważne oparzenia skóry oraz uszkodzenia oczu. Gogle lub szczelne okulary, rękawice nitrylowe, odzież ochronna.\nMureksyd C₈H₈N₆O₆, substancja stała – nie jest sklasyfikowany jako niebezpieczny.\nEDTA (wersenian disodu) C₁₀H₁₄N₂O₈Na₂, roztwór 0,02 mol/dm³ – nie jest sklasyfikowany jako niebezpieczny.\nDane producenta (na opakowaniu na stanowisku): 300 mg wapnia w jednej tabletce.'}],
+ 'kroki': [
+  WAGA_ON(),
+  K('waz', 'Tabletkę zważono w naczynku wagowym.', 'zważ|odważ|ważę|waż;tablet|calcium|naczynk|próbk', 'Zważ tabletkę Calcium w naczynku wagowym.', 'Masa tabletki mt jest potrzebna do zawartości procentowej.', 'ważę tabletkę calcium w naczynku wagowym', 'waga', 'wazenie', ['waga'], True, stan={'zlewka': 'roztwor'}),
+  K('rozpusc', 'Tabletkę umieszczono w zlewce, dodano 100 cm³ wody destylowanej i odczekano do rozpuszczenia.', 'rozpuść|rozpuszcz|odczek|wrzuć|umieść|dodaj|wlej|nalej;wod|tablet|zlewk|100', 'Umieść tabletkę w zlewce, dodaj 100 cm³ wody i odczekaj, aż się rozpuści.', 'Tabletka musująca rozpuszcza się z wydzieleniem CO₂ – trzeba poczekać do końca.', 'umieszczam tabletkę w zlewce, dodaję 100 cm3 wody i odczekuję aż się rozpuści', 'zlewka', 'przelewanie', ['waz'], True, wykl='miarow|kresk'),
+  K('miarowa', 'Roztwór przeniesiono ilościowo do kolby miarowej 200 cm³, dopełniono do kreski, zamknięto korkiem i wymieszano.', 'przenieś|przenoś|przelej|przelew|dopełn|uzupełn;miarow|kresk|200', 'Przenieś ilościowo roztwór do kolby miarowej 200 cm³, dopełnij do kreski, zamknij korkiem i wymieszaj.', 'Współmierność 10: do miareczkowania bierzesz 20 cm³ z 200 cm³.', 'przenoszę roztwór do kolby miarowej 200 cm3 i dopełniam do kreski', 'miarowa', 'przelewanie', ['rozpusc']),
+  *zestaw('EDTA 0,02 mol/dm³'),
+  K('pipeta', 'Do kolby stożkowej odmierzono 20 cm³ roztworu próbki.', PIPETA + ';20|roztw|próbk', 'Odmierz pipetą 20 cm³ roztworu z kolby miarowej do kolby stożkowej.', '20 cm³ z 200 cm³ – współmierność 10.', 'odmierzam pipetą 20 cm3 roztworu do kolby stożkowej', 'kolba', 'pipetowanie', ['miarowa'], True, wykl='kresk|dopełn|uzupełn|naoh|mureksyd|200|przenoś|przenieś|przelej', stan={'kolba': 'bezbarwny'}),
+  K('naoh', 'Roztwór zalkalizowano NaOH 1 mol/dm³ małymi porcjami do pH 13 (sprawdzono papierkiem wskaźnikowym).', 'naoh|wodorotlen|alkaliz|zalkaliz|ph 13', 'Dodawaj małymi porcjami NaOH 1 mol/dm³ do pH 13 – sprawdzaj papierkiem wskaźnikowym.', 'W pH 12–13 magnez wytrąca się jako Mg(OH)₂ i EDTA wiąże już tylko wapń.', 'alkalizuję roztwór NaOH do pH 13 sprawdzając papierkiem', 'kolba', 'pipetowanie', ['pipeta'], True),
+  K('mureksyd', 'Dodano szczyptę mureksydu i wymieszano – roztwór różowy.', 'mureksyd|wskaźnik', 'Dodaj szczyptę mureksydu i wymieszaj.', 'Mureksyd z jonami Ca²⁺ jest różowy, wolny (pH 13) – fioletowy.', 'dodaję szczyptę mureksydu i mieszam', 'kolba', 'pipetowanie', ['naoh'], True, stan={'kolba': 'rozowy'}),
+  K('miareczkuj', 'Miareczkowano EDTA do zmiany barwy z różowej na fioletową.', 'miareczk|titruj|titrac', 'Miareczkuj EDTA do zmiany barwy z różowej na fioletową.', 'Ca²⁺ + H₂Y²⁻ → CaY²⁻ + 2H⁺ – fiolet oznacza, że cały wapń jest związany.', 'miareczkuję EDTA do fioletowej barwy', 'statyw', 'miareczkowanie', ['zglos', 'mureksyd'], True, wykl='zestaw|montuj|powtórz|drug|trzec|kolejn|jeszcze|ponown', stan={'kolba': 'fioletowy', 'biuretaPoziom': 0.3, 'kolbaMiejsce': 'biureta'}),
+  W('odczyt', 'odczytuję objętość z biurety', wymaga=['miareczkuj']),
+  K('powtorz', 'Oznaczenie wykonano co najmniej trzy razy.', 'powtórz|powtarz|ponown|jeszcze|kolejn|drug|trzec|trzykrot|3 razy|trzy razy|co najmniej|równoleg|następn', 'Powtórz oznaczenie – razem co najmniej trzy miareczkowania.', 'Wynik to średnia z co najmniej dwóch zgodnych oznaczeń.', 'powtarzam oznaczenie jeszcze dwa razy', 'kolba', 'pipetowanie', ['odczyt'], True, stan={'kolby': 3}),
+  *porzadki(['powtorz']),
+ ],
+ 'bledy': BLEDY,
+ 'scena': {'titrant': ['EDTA', '0,02 mol/dm³'], 'wskaznik': ['mureksyd', 'C₈H₈N₆O₆'], 'masaWagi': 'mt', 'odczytBiureta': 'v1', 'kartaPo': 'odczyt', 'wyposazenie': ['miarowa']},
+ 'karta': {
+  'tytul': 'Karta – wapń w Calcium (zadanie 02)',
+  'losuj': [{'id': 'ca', 'od': 272, 'do': 328}, {'id': 'mt', 'od': 3950, 'do': 4100, 'miejsca': 0}] + [{'id': f'v{i}', 'wzor': 'ca/(0.02*40*10)', 'szum': 0.06, 'krok': 0.05, 'miejsca': 2} for i in (1, 2, 3)],
+  'odczyty': [wysw('mt', 'Waga – masa tabletki', 0, 'mg'), biur('v1', 'Biureta – oznaczenie 1'), biur('v2', 'Biureta – oznaczenie 2'), biur('v3', 'Biureta – oznaczenie 3'), info('Opakowanie', 'wapń: 300 mg w jednej tabletce')],
+  'sekcje': [
+   {'tytul': 'Tabela 1. Dokumentacja z przeprowadzonych badań', 'pola': [pole('mt', '1. Masa tabletki mt =', 'mg', 'kr'), pole('v1', '2. Oznaczenie 1. V₁ =', 'cm³', 'kr'), pole('v2', 'Oznaczenie 2. V₂ =', 'cm³', 'kr'), pole('v3', 'Oznaczenie 3. V₃ =', 'cm³', 'kr'), pole('vsr', 'Średnia (wyniki różniące się najwyżej o 0,2 cm³) VEDTA =', 'cm³', 'kr'), pole('m', '3. Zawartość wapnia w tabletce Calcium (do całości):', 'mg', 'kr'), pole('proc', '4. Zawartość procentowa wapnia w tabletce (do 0,1):', '%', 'kr'), pole('dekl', '5. Zawartość wapnia deklarowana przez producenta:', 'mg', 'kr'), pole('wynik', 'Zawartość wapnia w tabletce – wynik analizy:', 'mg', 'kr'), pole('wniosek', 'Wniosek (zgodna / niezgodna z deklaracją producenta):', szer='max')]},
+   tab_sprzet('Tabela 2. Wykaz sprzętu – przygotowanie próbki do badań', 'Zapisz nazwy sprzętów i pojemność naczyń miarowych.', [('Sprzęt', 'gp')], 6),
+   tab_sprzet('Tabela 2. Wykaz sprzętu – wykonanie oznaczenia zawartości wapnia', '', [('Sprzęt', 'go')], 10),
+   {'tytul': 'Tabela 3. Wykaz odczynników chemicznych', 'pola': [pole('t_n', '1. Titrant – nazwa:', szer='dl'), pole('t_w', 'wzór sumaryczny:', szer='sr'), pole('t_s', 'stężenie roztworu:', szer='kr'), pole('w_n', '2. Wskaźnik – nazwa:', szer='dl'), pole('w_w', 'wzór sumaryczny:', szer='sr'), pole('a_n', '3. Alkalizacja próbki – nazwa:', szer='dl'), pole('a_w', 'wzór sumaryczny:', szer='sr'), pole('a_s', 'stężenie roztworu:', szer='kr')]}],
+  'kryteria': [
+   kr('Masa tabletki zgodna z odczytem', 'Przepisz z wagi.', liczba('mt', 'mt', 0.5)),
+   kr('Trzy objętości EDTA zgodne z odczytem', 'Dolny menisk.', *[liczba(f'v{i}', f'v{i}', 0.05) for i in (1, 2, 3)]),
+   kr('Średnia z co najmniej dwóch wyników różniących się najwyżej o 0,2 cm³', 'Średnia arytmetyczna.', {'typ': 'rozrzut', 'pola': ['v1', 'v2', 'v3'], 'max': 0.2}, liczba('vsr', 'sr($v1,$v2,$v3)', 0.011), pokaz=('sr($v1,$v2,$v3)', 2, ' cm³')),
+   kr('Zawartość wapnia w tabletce, do całości', 'm = VEDTA · 0,02 · 40 · 10.', liczba('m', '$vsr*0.02*40*10', 0.6), miejsca('m', 0), pokaz=('$vsr*0.02*40*10', 0, ' mg')),
+   kr('Zawartość procentowa wapnia, do 0,1', '% = m / mt · 100.', liczba('proc', '$m/$mt*100', 0.06), miejsca('proc', 1), pokaz=('$m/$mt*100', 1, '%')),
+   kr('Dane producenta i wynik analizy przepisane', 'Producent: 300 mg; wynik – Twoja zawartość wapnia.', liczba('dekl', '300', 0.5), liczba('wynik', '$m', 0.6)),
+   kr('Wniosek spójny z wynikiem (przyjęte ±10% od 300 mg)', 'Porównaj wynik z deklaracją.', {'typ': 'wybor', 'pole': 'wniosek', 'wzor': '30-abs($m-300)+0.000001', 'tak': ['zgodn'], 'nie': ['niezgodn', 'nie jest zgodn', 'nie zgodn']}),
+   kr('Przygotowanie próbki: kolba miarowa 200 cm³', '', wz(['kolb'], ['200'], wiersze('gp', n=6))),
+   kr('Przygotowanie próbki – co najmniej 3 z: waga, naczynko wagowe, zlewka 150–200 cm³, lejek, tryskawka, bagietka', '', ls(kol('gp', 6), ['wag', 'naczynk', 'zlewk', 'lejek', 'tryskawk', 'bagietk'], 3)),
+   kr('Oznaczenie: pipeta jednomiarowa 20 cm³ i biureta', '', wz(['pipet'], ['20'], wiersze('go', n=10)), ls(kol('go', 10), ['biuret'], 1)),
+   kr('Oznaczenie – co najmniej 4 z: kolba stożkowa, statyw, łapa, lejek, gruszka, łyżeczka, papierek wskaźnikowy, zlewka, tryskawka', '', ls(kol('go', 10), ['kolb', 'statyw', 'łap', 'lejek', ['gruszk', 'pompk'], 'łyżecz', 'papier', 'zlewk', 'tryskawk'], 4)),
+   kr('Titrant: EDTA (wersenian disodu), C₁₀H₁₄N₂O₈Na₂, 0,02 mol/dm³', '', tekst('t_n', 'edta', 'wersenian'), liczba('t_s', '0.02', 0.0001)),
+   kr('Wskaźnik: mureksyd, C₈H₈N₆O₆', '', tekst('w_n', 'mureksyd')),
+   kr('Alkalizacja: wodorotlenek sodu, NaOH, 1 mol/dm³', '', tekst('a_n', 'wodorotlen', 'naoh'), tekst('a_w', 'naoh'), liczba('a_s', '1', 0.0001)),
+  ]},
+}
+zapisz('26-calcium.json', P)
+
+# ───────────────────────── 27. Roztwór wzorcowy CuSO₄ i λmax – CHM.04 czerwiec 2025, zadanie 02 (z arkusza CKE)
+LAMBDY_CU = [790, 800, 810, 820, 830]
+P = {
+ 'id': '27-cuso4-widmo', 'tytul': 'Roztwór wzorcowy CuSO₄ i λmax', 'zrodlo': 'CHM.04 – czerwiec 2025, zadanie 02', 'metoda': 'Spektrofotometria – roztwór wzorcowy, widmo A(λ), analityczna długość fali', 'czasMinut': 180,
+ 'protokol': [
+  {'tytul': 'Zadanie egzaminacyjne', 'tresc': 'Korzystając z zamieszczonych w arkuszu egzaminacyjnym procedur oraz z materiałów i sprzętu przygotowanych na stanowisku, przygotuj roztwór wzorcowy CuSO₄ oraz wykonaj serię pomiarów spektrofotometrycznych roztworu wzorcowego.\nZgłoś Przewodniczącemu Zespołu Nadzorującego przez podniesienie ręki gotowość do oceny wykonania pomiarów spektrofotometrycznych dla roztworu wzorcowego CuSO₄.\nW tabeli 1 zapisz obliczenia niezbędne do przygotowania 50 cm³ roztworu wzorcowego CuSO₄ o stężeniu 0,1 mol/dm³ oraz otrzymane wyniki z przeprowadzonych badań analitycznych.\nNa podstawie otrzymanych wyników sporządź wykres zależności absorbancji (A) od długości fali (λ) roztworu wzorcowego. Odczytaj z wykresu wartość analitycznej długości fali (λmax).\nSporządź wykaz sprzętu laboratoryjnego i odczynników chemicznych niezbędnych do przygotowania roztworu wzorcowego CuSO₄ oraz wykonania pomiarów spektrofotometrycznych – uzupełnij tabelę 2.\nPodczas wykonywania oznaczenia pamiętaj o zasadach organizacji pracy, przepisach bhp i ppoż. Uporządkuj stanowisko po zakończeniu pracy. Mieszaniny poreakcyjne przelej do pojemnika na odpady ciekłe. Niezużyte odczynniki i wodę destylowaną pozostaw na stanowisku.\nCzas przeznaczony na wykonanie zadania wynosi 180 minut.\nOcenie podlegać będą 4 rezultaty:\n- dokumentacja z przygotowania roztworu wzorcowego CuSO₄ oraz z przeprowadzonych badań analitycznych - tabela 1,\n- wykres zależności absorbancji (A) od długości fali (λ) roztworu wzorcowego CuSO₄,\n- wykaz sprzętu laboratoryjnego i odczynników chemicznych - tabela 2,\n- uporządkowane stanowisko po zakończeniu pracy\noraz przebieg sporządzenia roztworu wzorcowego CuSO₄ i wykonania pomiarów absorbancji.'},
+  {'tytul': 'Procedura', 'tresc': 'Procedura sporządzenia roztworu wzorcowego CuSO₄\nW celu przygotowania roztworu o stężeniu 0,1 mol/dm³ odważyć obliczoną ilość CuSO₄·5H₂O z dokładnością do 0,01 g i przenieść ilościowo do kolby miarowej o pojemności 50 cm³, uzupełnić wodą destylowaną do kreski i dokładnie wymieszać.\nProcedura wyznaczenia analitycznej długości fali (λmax) dla roztworu wzorcowego CuSO₄\n1. Wykonanie pomiarów spektrofotometrycznych\nUwaga: Spektrofotometr jest włączony i skalibrowany.\nUstawić odpowiednią długość fali i postępować zgodnie z instrukcją obsługi oraz zasadami pomiarów spektrofotometrycznych.\nOdczytać wartości absorbancji (A) dla roztworu wzorcowego wobec wody destylowanej (próba ślepa) dla długości fali światła: 790 nm, 800 nm, 810 nm, 820 nm, 830 nm. Wyniki pomiarów zapisać w Tabeli 1. Przy każdej zmianie długości fali należy wyzerować spektrofotometr.\nPo zakończeniu pomiarów przepłukać kuwetę wodą destylowaną i wyzerować spektrofotometr.\nUwaga. Na potrzeby egzaminu nie wyłączać spektrofotometru.\n2. Sporządzenie wykresu zależności absorbancji od długości fali światła\nKorzystając z danych zawartych w Tabeli 1, sporządzić wykres zależności absorbancji (A) od długości fali światła (λ) dla roztworu wzorcowego CuSO₄.\n3. Wyznaczenie analitycznej długości fali (λmax)\nNa wykresie zaznaczyć analityczną długość fali (λmax), dla której występuje maksimum absorbancji. Odczytać z wykresu wartość długości fali λmax. Uzupełnić wniosek pod wykresem.'},
+  {'tytul': 'Wyciąg z karty charakterystyki', 'tresc': 'Siarczan(VI) miedzi(II) – woda (1/5), CuSO₄·5H₂O cz.d.a. – NIEBEZPIECZEŃSTWO.\nH302 Działa szkodliwie po połknięciu. H318 Powoduje poważne uszkodzenia oczu. H400 / H410 Działa bardzo toksycznie na organizmy wodne.\nGogle ochronne / szczelne okulary ochronne, rękawice nitrylowe, odzież ochronna.\nMasa molowa CuSO₄·5H₂O: 249,68 g/mol.'}],
+ 'kroki': [
+  WAGA_ON(),
+  K('odwaz', 'Odważono 1,25 g CuSO₄·5H₂O z dokładnością do 0,01 g.', 'odważ|naważ|zważ|ważę|waż;cuso4|siarczan|miedz|1.25|1,25|sól|substancj|obliczon', 'Odważ obliczoną masę CuSO₄·5H₂O (1,25 g) z dokładnością do 0,01 g.', 'm = c · V · M = 0,1 · 0,05 · 249,68 = 1,25 g.', 'odważam 1,25 g siarczanu miedzi', 'waga', 'wazenie', ['waga'], True, stan={'zlewka': 'niebieski'}),
+  K('miarowa', 'Odważkę przeniesiono ilościowo do kolby miarowej 50 cm³, uzupełniono do kreski i dokładnie wymieszano.', 'przenieś|przenoś|przesyp|przelej|przelew|uzupełn|dopełn|rozpuść|rozpuszcz;miarow|kresk|50', 'Przenieś ilościowo odważkę do kolby miarowej 50 cm³, uzupełnij wodą do kreski i wymieszaj.', 'Dokładne stężenie wzorca wymaga przeniesienia ilościowego i dopełnienia do kreski.', 'przenoszę odważkę do kolby miarowej 50 cm3 i uzupełniam do kreski', 'miarowa', 'przelewanie', ['odwaz']),
+  K('kuweta', 'Kuwetę (trzymaną za matowe ścianki) przepłukano roztworem wzorcowym, napełniono do ¾ i wytarto.', 'kuwet|matow', 'Przepłucz kuwetę roztworem wzorcowym, napełnij do ¾ i wytrzyj; trzymaj za matowe ścianki.', 'Krople i odciski na ściankach zawyżają absorbancję.', 'przepłukuję kuwetę roztworem wzorcowym i napełniam do trzech czwartych', 'rurka', 'przelewanie', ['miarowa'], True, wykl='po pomiar|na koniec|wod', stan={'kuweta': True}),
+  K('pomiary', 'Przy 790, 800, 810, 820 i 830 nm zerowano przyrząd na wodzie destylowanej i odczytano absorbancję wzorca.', 'mierz|zmierz|pomiar|odczyt|ustaw|zeruj|wyzer;absorb|fal|nm|790|widm|wzorc|spektrofot', 'Dla każdej długości fali (790–830 nm) wyzeruj spektrofotometr na wodzie destylowanej i odczytaj absorbancję wzorca.', 'Przy każdej zmianie długości fali trzeba zerować – próba ślepa ma inną absorbancję przy każdej λ.', 'przy każdej długości fali zeruję na wodzie i odczytuję absorbancję', 'przyrzad', 'siegnij', ['kuweta'], wykl='kuwet|przepłuk|napełn'),
+  K('zglos', 'Zgłoszono gotowość do oceny wykonania pomiarów spektrofotometrycznych.', 'zgłoś|zgłasz|podnieś|podnos|gotowoś', 'Zgłoś przez podniesienie ręki gotowość do oceny pomiarów.', 'Pomiary ocenia się bezpośrednio po zgłoszeniu.', 'zgłaszam gotowość do oceny pomiarów', 'stol', 'reka', ['pomiary']),
+  K('plucz', 'Po pomiarach kuwetę przepłukano wodą destylowaną i wyzerowano spektrofotometr (bez wyłączania).', 'przepłuk|przepłucz|płucz|opłucz|zeruj|wyzer;kuwet|wod|spektrofot|po pomiar', 'Przepłucz kuwetę wodą destylowaną i wyzeruj spektrofotometr – nie wyłączaj go.', 'Na potrzeby egzaminu spektrofotometr zostaje włączony.', 'przepłukuję kuwetę wodą destylowaną i zeruję spektrofotometr', 'przyrzad', 'siegnij', ['zglos'], wykl='wzorc|napełn'),
+  W('odpady', 'przelewam roztwory do pojemnika na odpady ciekłe', wymaga=['plucz']), W('myj', 'myję szkło laboratoryjne'), W('wylacz_wage', 'wyłączam wagę', wymaga=['plucz']), W('stol', 'wycieram stół', wymaga=['myj', 'wylacz_wage']),
+ ],
+ 'bledy': BLEDY,
+ 'scena': {'titrant': ['CuSO₄·5H₂O', 'cz.d.a.'], 'wskaznik': ['woda', 'destylowana'], 'masaWagi': 'm', 'kartaPo': 'pomiary', 'przyrzad': 'spektrofotometr', 'wyposazenie': ['miarowa']},
+ 'karta': {
+  'tytul': 'Karta – roztwór wzorcowy CuSO₄ (zadanie 02)',
+  'losuj': [{'id': 'm', 'od': 1.24, 'do': 1.26, 'miejsca': 2}, {'id': 'amax', 'od': 0.95, 'do': 1.15}, {'id': 'lm', 'wybierz': [800, 810, 820], 'ukryty': True}] + [{'id': f'A{i}', 'wzor': f'amax*exp(0-(({l}-lm)/28)*(({l}-lm)/28))', 'szum': 0.002, 'miejsca': 3} for i, l in enumerate(LAMBDY_CU, 1)],
+  'odczyty': [wysw('m', 'Waga – odważka CuSO₄·5H₂O', 2, 'g')] + [wysw(f'A{i}', f'Spektrofotometr – {l} nm', 3, 'A') for i, l in enumerate(LAMBDY_CU, 1)],
+  'sekcje': [
+   {'tytul': 'Tabela 1. Dokumentacja z przygotowania roztworu wzorcowego CuSO₄ oraz z przeprowadzonych badań analitycznych', 'opis': 'Masa molowa CuSO₄·5H₂O wynosi 249,68 g/mol. Wynik obliczeń podaj z dokładnością do 0,01 g.', 'pola': [pole('mobl', 'Masa CuSO₄·5H₂O niezbędna do przygotowania 50 cm³ roztworu o stężeniu 0,1 mol/dm³ wynosi', 'g', 'kr')]},
+   {'tytul': 'Tabela 1. – wyniki z przeprowadzonych badań analitycznych', 'opis': 'λ z dokładnością do całości [nm], A z dokładnością do 0,001.', 'tabela': {'wiersze': 5, 'kolumny': [{'naglowek': 'Długość fali λ [nm]', 'pole': 'l{i}'}, {'naglowek': 'Absorbancja A', 'pole': 'A{i}'}]}},
+   {'tytul': 'Wykres zależności absorbancji (A) od długości fali (λ) roztworu wzorcowego CuSO₄', 'wykres': {'x': [f'l{i}' for i in range(1, 6)], 'y': [f'A{i}' for i in range(1, 6)], 'podpisX': 'λ [nm]', 'podpisY': 'A'}, 'pola': [pole('lmax', 'Wniosek: analityczna długość fali (λmax), dla której występuje maksimum absorbancji roztworu wzorcowego CuSO₄, wynosi', 'nm', 'kr')]},
+   tab_sprzet('Tabela 2. Wykaz sprzętu i odczynników – przygotowanie roztworu wzorcowego CuSO₄', 'Dla sprzętu miarowego zapisz pojemność; odczynniki: wzór, nazwa, czystość lub stężenie.', [('Sprzęt laboratoryjny', 'xs'), ('Odczynniki chemiczne', 'xo')], 6),
+   tab_sprzet('Tabela 2. – wykonanie pomiarów spektrofotometrycznych', '', [('Sprzęt laboratoryjny', 'ys'), ('Odczynniki chemiczne', 'yo')], 4)],
+  'kryteria': [
+   kr('Obliczona masa CuSO₄·5H₂O, do 0,01 g', 'm = 0,1 mol/dm³ · 0,05 dm³ · 249,68 g/mol.', liczba('mobl', '0.1*0.05*249.68', 0.006), miejsca('mobl', 2)),
+   kr('Długości fali 790–830 nm wpisane po kolei', 'Wpisz 790, 800, 810, 820, 830.', *[liczba(f'l{i}', str(l), 0.5) for i, l in enumerate(LAMBDY_CU, 1)]),
+   kr('Absorbancje zgodne z odczytem, do 0,001', 'Przepisz z wyświetlacza.', *[liczba(f'A{i}', f'A{i}', 0.0005) for i in range(1, 6)], *[miejsca(f'A{i}', 3) for i in range(1, 6)]),
+   kr('Analityczna długość fali λmax odczytana z wykresu', 'Maksimum absorbancji.', liczba('lmax', 'lm', 0.5)),
+   kr('Przygotowanie wzorca: kolba miarowa 50 cm³', '', wz(['kolb'], ['50'], wiersze('xs', n=6))),
+   kr('Przygotowanie wzorca – co najmniej 3 z: waga, naczynko wagowe, łyżeczka, lejek, tryskawka, bagietka, zlewka', '', ls(kol('xs', 6), ['wag', 'naczynk', 'łyżecz', 'lejek', 'tryskawk', 'bagietk', 'zlewk'], 3)),
+   kr('Odczynnik: CuSO₄·5H₂O (siarczan(VI) miedzi(II)–woda 1/5), cz.d.a.', '', ls(kol('xo', 6), [['cuso4', 'siarczan']], 1)),
+   kr('Odczynnik: woda destylowana', '', ls(kol('xo', 6) + kol('yo', 4), [['wod', 'h2o']], 1)),
+   kr('Pomiary: spektrofotometr i kuweta', '', ls(kol('ys', 4), ['spektrofot', 'kuwet'], 2)),
+  ]},
+}
+zapisz('27-cuso4-widmo.json', P)
+print('ok 26-27')
+
+# ───────────────────────── 28. Chlorki w soli fizjologicznej – CHM.04 styczeń 2023, zadanie 02 (z arkusza CKE)
+P = {
+ 'id': '28-sol-fizjologiczna', 'tytul': 'Chlorki w soli fizjologicznej', 'zrodlo': 'CHM.04 – styczeń 2023, zadanie 02', 'metoda': 'Argentometria – metoda Mohra, AgNO₃ 0,01 mol/dm³', 'czasMinut': 180,
+ 'protokol': [
+  {'tytul': 'Zadanie egzaminacyjne', 'tresc': 'Korzystając z zamieszczonej w arkuszu egzaminacyjnym procedury, przeprowadź argentometryczne oznaczenie zawartości chlorków w preparacie farmaceutycznym – soli fizjologicznej.\nSporządź wykaz sprzętu laboratoryjnego oraz odczynników chemicznych niezbędnych do przeprowadzenia oznaczenia zawartości chlorków – uzupełnij Tabelę 1.\nZmontuj zestaw do miareczkowania. Napełnij biuretę titrantem.\nZgłoś Przewodniczącemu Zespołu Nadzorującego (ZN) przez podniesienie ręki, gotowość do oceny przygotowanego zestawu do miareczkowania i biurety napełnionej titrantem.\nPrzeprowadź miareczkowanie argentometryczne. Otrzymane wyniki i obliczenia zapisz w Tabeli 2. Na podstawie danych producenta i otrzymanych wyników dokonaj oceny preparatu farmaceutycznego. Zapisz równania reakcji zachodzących podczas oznaczenia.\nPodczas wykonywania oznaczenia pamiętaj o zasadach organizacji pracy, przepisach bhp i ppoż. Uporządkuj stanowisko po zakończeniu pracy.\nCzas przeznaczony na wykonanie zadania wynosi 180 minut.\nOcenie podlegać będą 4 rezultaty:\n- wykaz sprzętu laboratoryjnego oraz odczynników chemicznych (Tabela 1),\n- zmontowany zestaw do miareczkowania i biureta napełniona titrantem,\n- dokumentacja z przeprowadzonych badań analitycznych (Tabela 2),\n- uporządkowane stanowisko po zakończeniu pracy\noraz przebieg przygotowania próbki do badań i wykonania oznaczenia zawartości chlorków w soli fizjologicznej.'},
+  {'tytul': 'Procedura', 'tresc': 'Oznaczanie zawartości chlorków polega na reakcji strącania trudno rozpuszczalnego osadu chlorku srebra. Jony chlorkowe ilościowo wiążą się z jonami srebra. Miareczkowanie prowadzi się względem chromianu(VI) potasu, który wytrąca się jako barwny osad chromianu(VI) srebra(I) zaraz po zmiareczkowaniu wszystkich jonów chlorkowych.\nOdczynniki: cz.d.a. i woda destylowana.\nPrzygotowanie próbki do badań\nPróbkę soli fizjologicznej (0,9% roztwór NaCl, 5 cm³) przenieść ilościowo do kolby miarowej o pojemności 100 cm³, dopełnić wodą destylowaną do kreski, zamknąć korkiem, wymieszać i opisać.\nWykonanie oznaczenia\nDo trzech kolb stożkowych o pojemności 250–300 cm³ odmierzyć pipetą po 25 cm³ roztworu z przygotowanej próbki do badań. Dodać po 3-4 krople roztworu chromianu(VI) potasu o stężeniu 1 mol/dm³. Tak przygotowane próbki miareczkować mianowanym roztworem azotanu(V) srebra(I) o stężeniu 0,01 mol/dm³ do pojawienia się pomarańczowego zabarwienia od wytrąconego osadu chromianu(VI) srebra(I).\nObliczenia\nZa wynik miareczkowania należy przyjąć średnią arytmetyczną co najmniej dwóch wyników oznaczeń, nie różniących się między sobą o więcej niż 0,2 cm³ użytego do miareczkowania roztworu azotanu(V) srebra(I).\nmCl⁻ = VAgNO₃ · CAgNO₃ · M · W [mg]\n- VAgNO₃ – średnia objętość roztworu AgNO₃ [cm³]\n- CAgNO₃ – stężenie roztworu AgNO₃ [0,01 mmol/cm³]\n- M – masa molowa chlorków [35,45 mg/mmol]\n- W – współmierność kolby miarowej i pipety (100 : 25 = 4)\nObliczyć stężenie procentowe chlorku sodu w soli fizjologicznej (MNa = 23 g/mol, MCl = 35,45 g/mol, gęstość 1 g/cm³).\nZagospodarowanie odpadów\nMieszaniny poreakcyjne przelać do pojemnika na odpady ciekłe. Niezużyte roztwory, próbkę do badań i wodę destylowaną pozostawić na stanowisku.'}],
+ 'kroki': [
+  K('miarowa', 'Próbkę soli fizjologicznej (5 cm³) przeniesiono ilościowo do kolby miarowej 100 cm³, dopełniono do kreski, zamknięto i wymieszano.', 'przenieś|przenoś|przelej|przelew|dopełn|uzupełn|odmierz|pipet;miarow|kresk|100|fizjolog|5 cm', 'Przenieś ilościowo 5 cm³ soli fizjologicznej do kolby miarowej 100 cm³, dopełnij wodą do kreski, zamknij i wymieszaj.', 'Współmierność W = 4: z 100 cm³ bierzesz po 25 cm³.', 'przenoszę 5 cm3 soli fizjologicznej do kolby miarowej 100 cm3 i dopełniam do kreski', 'miarowa', 'przelewanie', []),
+  K('opisz', 'Kolbę opisano (rodzaj próbki).', 'opis|opisz|podpis|etykiet|oznacz', 'Opisz kolbę z próbką do badań.', 'Procedura każe kolbę opisać.', 'opisuję kolbę z próbką', 'miarowa', 'siegnij', ['miarowa']),
+  *zestaw('AgNO₃ 0,01 mol/dm³'),
+  K('pipeta', 'Do trzech kolb stożkowych odmierzono pipetą po 25 cm³ roztworu próbki.', PIPETA + ';25|roztw|próbk|kolb', 'Odmierz pipetą po 25 cm³ roztworu do trzech kolb stożkowych.', '25 cm³ ze 100 cm³ – współmierność 4.', 'odmierzam pipetą po 25 cm3 roztworu do trzech kolb stożkowych', 'kolba', 'pipetowanie', ['opisz'], True, wykl='kresk|dopełn|100|5 cm|chromian', stan={'kolba': 'bezbarwny', 'kolby': 3}),
+  K('chromian', 'Dodano po 3–4 krople K₂CrO₄ 1 mol/dm³ – roztwór żółty.', 'chromian|k2cro4|wskaźnik', 'Dodaj do każdej kolby 3–4 krople chromianu(VI) potasu 1 mol/dm³.', 'Po wytrąceniu całego AgCl nadmiar Ag⁺ tworzy pomarańczowy Ag₂CrO₄.', 'dodaję po 4 krople chromianu potasu', 'kolba', 'pipetowanie', ['pipeta'], True, stan={'kolba': 'zolty'}),
+  K('miareczkuj', 'Miareczkowano AgNO₃ do pojawienia się pomarańczowego zabarwienia osadu Ag₂CrO₄.', 'miareczk|titruj|titrac', 'Miareczkuj AgNO₃ do pojawienia się pomarańczowego zabarwienia.', 'Ag⁺ + Cl⁻ → AgCl↓, potem 2Ag⁺ + CrO₄²⁻ → Ag₂CrO₄↓.', 'miareczkuję azotanem srebra do pomarańczowej barwy', 'statyw', 'miareczkowanie', ['zglos', 'chromian'], True, wykl='zestaw|montuj|powtórz|drug|trzec|kolejn|jeszcze|ponown', stan={'kolba': 'ceglasty', 'biuretaPoziom': 0.55, 'kolbaMiejsce': 'biureta'}),
+  W('odczyt', 'odczytuję objętość z biurety', wymaga=['miareczkuj']),
+  K('powtorz', 'Zmiareczkowano trzy próbki.', 'powtórz|powtarz|ponown|jeszcze|kolejn|drug|trzec|trzy|pozostał|równoleg|następn', 'Zmiareczkuj pozostałe dwie próbki.', 'Wynik to średnia z co najmniej dwóch zgodnych oznaczeń.', 'miareczkuję pozostałe dwie próbki', 'kolba', 'pipetowanie', ['odczyt'], True),
+  *porzadki(['powtorz'], waga=False),
+ ],
+ 'bledy': BLEDY,
+ 'scena': {'titrant': ['AgNO₃', '0,01 mol/dm³'], 'wskaznik': ['K₂CrO₄', '1 mol/dm³'], 'odczytBiureta': 'v1', 'kartaPo': 'odczyt', 'wyposazenie': ['miarowa']},
+ 'karta': {
+  'tytul': 'Karta – chlorki w soli fizjologicznej (zadanie 02)',
+  'losuj': [{'id': 'cp', 'od': 0.84, 'do': 0.96}] + [{'id': f'v{i}', 'wzor': 'cp/100*5000*35.45/58.45/(0.01*35.45*4)', 'szum': 0.06, 'krok': 0.05, 'miejsca': 2} for i in (1, 2, 3)],
+  'odczyty': [biur('v1', 'Biureta – próbka 1'), biur('v2', 'Biureta – próbka 2'), biur('v3', 'Biureta – próbka 3'), info('Opakowanie', 'Sól fizjologiczna – 0,9% roztwór NaCl')],
+  'sekcje': [
+   tab_sprzet('Tabela 1. Wykaz sprzętu laboratoryjnego oraz odczynników chemicznych', 'Sprzęt pomocniczy, sprzęt miarowy (z pojemnością), odczynniki (nazwa, wzór, stężenie).', [('Sprzęt laboratoryjny pomocniczy', 'fp'), ('Sprzęt miarowy (z pojemnością)', 'fm'), ('Odczynniki chemiczne (nazwa, wzór, stężenie)', 'fo')], 8),
+   {'tytul': 'Tabela 2. Dokumentacja z przeprowadzonych badań analitycznych', 'opis': 'Wyniki obliczeń (mCl⁻, Cp) podaj z dokładnością do pierwszego miejsca po przecinku.', 'pola': [pole('v1', '1. V₁ =', 'cm³', 'kr'), pole('v2', 'V₂ =', 'cm³', 'kr'), pole('v3', 'V₃ =', 'cm³', 'kr'), pole('vsr', '2. Średnia objętość AgNO₃ =', 'cm³', 'kr'), pole('mcl', '3. Zawartość chlorków w soli fizjologicznej wynosi:', 'mg', 'kr'), pole('cpn', '4. Stężenie procentowe NaCl w soli fizjologicznej wynosi:', '%', 'kr'), pole('ocena', '5. Ocena preparatu w oparciu o dane producenta (zgodny / niezgodny):', szer='max'), pole('r1', '6. AgNO₃ z NaCl – zapis cząsteczkowy:', szer='max'), pole('r2', 'zapis jonowy skrócony:', szer='max'), pole('r3', '7. AgNO₃ z K₂CrO₄ – zapis cząsteczkowy:', szer='max'), pole('r4', 'zapis jonowy skrócony:', szer='max')]}],
+  'kryteria': [
+   kr('Wykaz – sprzęt pomocniczy: co najmniej 4 z: kolby stożkowe, statyw, łapa, lejek, zlewka, gruszka, tryskawka', '', ls(kol('fp', 8), ['kolb', 'statyw', 'łap', 'lejek', 'zlewk', ['gruszk', 'pompk'], 'tryskawk'], 4)),
+   kr('Wykaz – sprzęt miarowy: kolba miarowa 100 cm³, pipeta 25 cm³, biureta', '', wz(['kolb'], ['100'], wiersze('fm', n=8)), wz(['pipet'], ['25'], wiersze('fm', n=8)), ls(kol('fm', 8), ['biuret'], 1)),
+   kr('Wykaz – odczynniki: AgNO₃ 0,01 mol/dm³ i K₂CrO₄ 1 mol/dm³', '', wz(['agno3', 'azotan'], ['0.01'], wiersze('fo', n=8)), wz(['k2cro4', 'chromian'], ['1'], wiersze('fo', n=8))),
+   kr('Trzy objętości AgNO₃ zgodne z odczytem', 'Dolny menisk.', *[liczba(f'v{i}', f'v{i}', 0.05) for i in (1, 2, 3)]),
+   kr('Średnia z wyników różniących się najwyżej o 0,2 cm³', '', {'typ': 'rozrzut', 'pola': ['v1', 'v2', 'v3'], 'max': 0.2}, liczba('vsr', 'sr($v1,$v2,$v3)', 0.011)),
+   kr('Masa chlorków, do 0,1 mg', 'mCl⁻ = V · 0,01 · 35,45 · 4.', liczba('mcl', '$vsr*0.01*35.45*4', 0.06), miejsca('mcl', 1), pokaz=('$vsr*0.01*35.45*4', 1, ' mg')),
+   kr('Stężenie procentowe NaCl, do 0,1', 'mNaCl = mCl · 58,45/35,45; Cp = mNaCl / 5000 mg · 100%.', liczba('cpn', '$mcl*58.45/35.45/5000*100', 0.06), miejsca('cpn', 1), pokaz=('$mcl*58.45/35.45/5000*100', 1, '%')),
+   kr('Ocena spójna z wynikiem (deklaracja 0,9%; wynik po zaokrągleniu 0,9%)', 'Porównaj z 0,9%.', {'typ': 'wybor', 'pole': 'ocena', 'wzor': '0.05-abs($cpn-0.9)+0.000001', 'tak': ['zgodn', 'spełnia'], 'nie': ['niezgodn', 'nie spełnia', 'nie jest zgodn']}),
+   kr('Równania AgNO₃ z NaCl', 'AgNO₃ + NaCl → AgCl↓ + NaNO₃; Ag⁺ + Cl⁻ → AgCl↓', rown('r1', ['agno3', 'nacl'], ['agcl', 'nano3']), rown('r2', ['ag', 'cl'], ['agcl'])),
+   kr('Równania AgNO₃ z K₂CrO₄', '2AgNO₃ + K₂CrO₄ → Ag₂CrO₄↓ + 2KNO₃; 2Ag⁺ + CrO₄²⁻ → Ag₂CrO₄↓', rown('r3', ['2agno3', 'k2cro4'], ['ag2cro4', '2kno3']), rown('r4', ['2ag', 'cro4'], ['ag2cro4'])),
+  ]},
+}
+zapisz('28-sol-fizjologiczna.json', P)
+
+# ───────────────────────── 29. Sól w marynacie z błędami – CHM.04 styczeń 2023, zadanie 03 (procedura jak w zadaniu 5, inna karta)
+d = json.load(open(os.path.join(KAT, '05-nacl-mohr.json'), encoding='utf-8'))
+d = copy.deepcopy(d)
+d['id'] = '29-marynata-bledy'
+d['tytul'] = 'Sól w marynacie – błąd bezwzględny i względny'
+d['zrodlo'] = 'CHM.04 – styczeń 2023, zadanie 03'
+d.pop('arkuszStron', None)
+d['protokol'][0]['tresc'] = 'Korzystając z zamieszczonej w arkuszu egzaminacyjnym procedury, przygotuj próbkę do badań i wykonaj oznaczenie zawartości soli NaCl w marynacie do papryki.\nZmontuj zestaw do sączenia oraz zestaw do miareczkowania. Napełnij biuretę titrantem.\nZgłoś przewodniczącemu Zespołu Nadzorującego (ZN), przez podniesienie ręki, gotowość do oceny: zmontowanego zestawu do sączenia oraz zestawu do miareczkowania z biuretą napełnioną titrantem.\nSporządź dokumentację z wykonania oznaczenia zawartości soli w marynacie do papryki, uzupełniając część A i B tabeli.\nOblicz błąd bezwzględny i względny, jakim jest obarczona informacja o zawartości NaCl na opakowaniu badanego produktu.\nPodczas pracy przestrzegaj zasad organizacji pracy, przepisów bezpieczeństwa i higieny pracy oraz przeciwpożarowych. Uporządkuj stanowisko pracy po wykonaniu badań analitycznych.\nCzas przeznaczony na wykonanie zadania wynosi 180 minut.\nOcenie podlegać będzie 5 rezultatów:\n- zmontowany zestaw do sączenia,\n- zmontowany zestaw do miareczkowania z biuretą napełnioną titrantem,\n- Tabela Część A dokumentacji z wykonania oznaczenia,\n- Tabela Część B dokumentacji z wykonania oznaczenia,\n- uporządkowane stanowisko pracy po wykonaniu badań analitycznych\noraz przebieg wykonania oznaczenia zawartości soli w marynacie do papryki.'
+for s in d['protokol']:
+    if s['tytul'] == 'Procedura' and 'Błąd bezwzględny' not in s['tresc']:
+        s['tresc'] += '\nObliczyć błąd bezwzględny i względny, jakim jest obarczona informacja o zawartości NaCl w badanym produkcie, przyjmując, że uzyskany wynik analizy jest wartością rzeczywistą.\nBłąd bezwzględny: Δx = |x − xi| (x – wynik analizy, xi – wartość na etykiecie)\nBłąd względny: Δxwzgl. = Δx / x · 100%'
+k = d['karta']
+k['tytul'] = 'Karta – sól w marynacie (zadanie 03)'
+k['sekcje'] = [s for s in k['sekcje'] if 'Obliczenia błędów' not in s['tytul']]
+k['sekcje'].append({'tytul': 'Obliczenia błędów i wnioski', 'pola': [pole('db', 'Błąd bezwzględny Δx =', 'g/1 kg', 'kr'), pole('dw', 'Błąd względny Δxwzgl. =', '%', 'kr')]})
+k['kryteria'] = [c for c in k['kryteria'] if not c.get('bledy')] + [
+  dict(kr('Błąd bezwzględny', 'Δx = |średnia w g/1 kg − wartość z etykiety|.', liczba('db', 'abs($gsr-$etyk)', 0.06), pokaz=('abs($gsr-$etyk)', 1, ' g/1 kg')), bledy=True),
+  dict(kr('Błąd względny', 'Δxwzgl. = Δx / x · 100%, gdzie x – Twój wynik.', liczba('dw', '$db/$gsr*100', 0.6), pokaz=('$db/$gsr*100', 1, '%')), bledy=True)]
+zapisz('29-marynata-bledy.json', d)
+print('ok 28-29')
+
 # Oryginalne arkusze CKE (strony jako obrazy w public/zasoby/arkusze/<id>/s-N.jpg) – cały arkusz z wszystkimi tabelami.
 for plik in sorted(os.listdir(KAT)):
     if not plik.endswith('.json'): continue
@@ -1585,6 +1743,30 @@ R.update({
   '3. Współmierność W = 10 (10 cm³ z kolby 100 cm³): w całej odważce {$vsr*0.0017*10|4} g H₂O₂.',
   '4. Wzór z procedury: CW = 0,02 · {$vsr|2} · 0,085 · 10 · 100% / 10 = {$cw|1}%.',
   '5. Norma 2,5–3,5% – preparat {$wniosek}.'],
+ '26-calcium': [
+  '1. Średnia objętość EDTA: ({$v1|2} + {$v2|2} + {$v3|2}) / 3 = {$vsr|2} cm³.',
+  '2. Ca²⁺ + H₂Y²⁻ → CaY²⁻ + 2H⁺ – 1 : 1. EDTA: {$vsr|2} cm³ · 0,02 mmol/cm³ = {$vsr*0.02|4} mmol Ca w 20 cm³.',
+  '~1 mmol Ca — 40 mg | {$vsr*0.02|4} mmol — a',
+  'a = {$vsr*0.02*40|2} mg w 20 cm³; współmierność 10 (200 : 20): m = {$vsr*0.02*40|2} · 10 = {$m|0} mg wapnia w tabletce.',
+  '~{$mt|0} mg tabletki — 100% | {$m|0} mg — x',
+  'x = {$proc|1}%.',
+  '3. Producent: 300 mg; wynik {$m|0} mg – {$wniosek}.'],
+ '27-cuso4-widmo': [
+  '1. Masa CuSO₄·5H₂O: n = c · V = 0,1 mol/dm³ · 0,05 dm³ = 0,005 mol.',
+  '~1 mol — 249,68 g | 0,005 mol — m',
+  'm = 0,005 · 249,68 = 1,2484 ≈ {$mobl|2} g.',
+  '2. Absorbancje: 790 nm – {$A1|3}, 800 nm – {$A2|3}, 810 nm – {$A3|3}, 820 nm – {$A4|3}, 830 nm – {$A5|3}.',
+  '3. λmax to długość fali o największej absorbancji (szczyt wykresu): {lm|0} nm.'],
+ '28-sol-fizjologiczna': [
+  '1. Średnia objętość AgNO₃: ({$v1|2} + {$v2|2} + {$v3|2}) / 3 = {$vsr|2} cm³.',
+  '2. Ag⁺ + Cl⁻ → AgCl↓ – 1 : 1. AgNO₃: {$vsr|2} · 0,01 = {$vsr*0.01|5} mmol Cl⁻ w 25 cm³.',
+  '~1 mmol Cl⁻ — 35,45 mg | {$vsr*0.01|5} mmol — a',
+  'a = {$vsr*0.01*35.45|3} mg; współmierność W = 4 (100 : 25): mCl⁻ = {$mcl|1} mg w 5 cm³ soli.',
+  '3. Przeliczenie na NaCl (58,45 g/mol na 35,45 g/mol Cl):',
+  '~35,45 mg Cl — 58,45 mg NaCl | {$mcl|1} mg — mNaCl',
+  'mNaCl = {$mcl*58.45/35.45|1} mg. 5 cm³ soli = 5 g = 5000 mg (gęstość 1 g/cm³):',
+  '~5000 mg — 100% | {$mcl*58.45/35.45|1} mg — Cp',
+  'Cp = {$cpn|1}% – deklaracja 0,9%: preparat {$ocena}.'],
  '18-woda-twardosc': [
   '1. Średnia objętość EDTA: ({$v1|2} + {$v2|2}) / 2 = {$vsr|2} cm³.',
   '2. EDTA reaguje z Ca²⁺ i Mg²⁺ w stosunku 1 : 1 (Ca²⁺ + H₂Y²⁻ → CaY²⁻ + 2H⁺). Moli EDTA = {$vsr|2} cm³ · 0,02 mmol/cm³ = {$vsr*0.02|4} mmol w 100 cm³ wody.',
@@ -1630,6 +1812,7 @@ R.update({
   'a = {($v1-$v0)*0.08|3} mg O₂ w 100 cm³ → w 1000 cm³: · 10 = {$ut|1} mg O₂/dm³.',
   '2. Wymaganie ≤ 5 mg O₂/dm³ – woda {$wniosek}.'],
 })
+R['29-marynata-bledy'] = R['05-nacl-mohr'] + ['6. Błąd bezwzględny: Δx = |{$gsr|1} − {$etyk|0}| = {$db|1} g/1 kg.', '7. Błąd względny: Δxwzgl. = {$db|1} / {$gsr|1} · 100% = {$dw|1}%.']
 for plik in sorted(os.listdir(KAT)):
     if not plik.endswith('.json'): continue
     d = json.load(open(os.path.join(KAT, plik), encoding='utf-8'))
@@ -1654,6 +1837,8 @@ POKAZ = {
  '22-woda-ph-przewodnosc': {'ph': ['p1', 'p2', 'p3'], 'przewodnosc': ['k', 't']},
  '23-woda-chlorki': {'papierek': ['ph'], 'slepa': ['v0']},
  '24-woda-utlenialnosc': {'slepa': ['v0']},
+ '27-cuso4-widmo': {'pomiary': ['A1', 'A2', 'A3', 'A4', 'A5']},
+ '29-marynata-bledy': {'zobojetnij1': ['krople']},
 }
 for plik in sorted(os.listdir(KAT)):
     if not plik.endswith('.json'): continue
@@ -1667,6 +1852,7 @@ print('ok pokaz')
 WYP = {
  '03-wodoroweglan': (['miarowa', 'probowki'], {'miarowa': 'miarowa', 'probowka': 'probowki'}, None),
  '04-tlenek-cynku': (['plyta', 'saczenie', 'miarowa'], {'ogrzej': 'plyta', 'sacz': 'saczenie', 'przemyj': 'saczenie', 'kreska': 'miarowa'}, 'zlewka'),
+ '29-marynata-bledy': (['saczenie', 'miarowa'], {'saczenie_zestaw': 'saczenie', 'przesacz': 'saczenie', 'rozmontuj_sacz': 'saczenie', 'pipeta25': 'miarowa', 'kreska': 'miarowa'}, None),
  '05-nacl-mohr': (['saczenie', 'miarowa'], {'saczenie_zestaw': 'saczenie', 'przesacz': 'saczenie', 'rozmontuj_sacz': 'saczenie', 'pipeta25': 'miarowa', 'kreska': 'miarowa'}, None),
  '06-tlen-winkler': (['butelka', 'termometr'], {'utrwal': 'butelka', 'zamknij1': 'butelka', 'kwas': 'butelka', 'temperatura': 'termometr'}, None),
  '07-ocet': (['miarowa', 'mieszadlo'], {'rozciencz': 'miarowa'}, None),

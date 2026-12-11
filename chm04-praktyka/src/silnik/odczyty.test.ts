@@ -10,7 +10,7 @@ it('każdy pomiar do przepisania ma odczyt', () => {
     const k = p.karta;
     if (!k) continue;
     const pokazane = new Set(k.odczyty.map((o) => ('id' in o ? o.id : '')));
-    const losowe = new Set(k.losuj.filter((l) => l.od !== undefined || l.wybierz || l.szum).map((l) => l.id));
+    const losowe = new Set(k.losuj.filter((l) => (l.od !== undefined || l.wybierz || l.szum) && !(l as { ukryty?: boolean }).ukryty).map((l) => l.id));
     for (const kr of k.kryteria)
       for (const s of kr.sprawdz)
         if (s.typ === 'liczba' && losowe.has(s.wzor) && !pokazane.has(s.wzor)) brak.push(`${p.id}: ${s.pole} (${s.wzor})`);

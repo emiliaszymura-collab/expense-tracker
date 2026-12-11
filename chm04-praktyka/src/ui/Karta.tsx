@@ -2,7 +2,7 @@
 // Wartości odczytuje się z wagi i biurety, obliczenia robi samodzielnie.
 import { ArkuszWzorcowy } from './Wzorcowy';
 import { useState, useEffect, useRef } from 'react';
-import { ocenKarte, type Kryterium, type Odpowiedzi, type Pomiary } from '../silnik/karta';
+import { liczba, ocenKarte, type Kryterium, type Odpowiedzi, type Pomiary } from '../silnik/karta';
 import type { KartaSpec, Odczyt, PoleKarty } from '../silnik/typy';
 import { Lupa } from './Lupa';
 import { OkularAbbego, OkularPolarymetru } from './Okular';
@@ -222,6 +222,7 @@ export function Karta({ spec, pomiary, odpowiedzi, onZmiana, onZwin, podpowiedzi
                 </table>
               </div>
             )}
+            {s.wykres && <WykresWpisow w={s.wykres} o={odpowiedzi} />}
             {s.pola?.map(wiersz)}
           </section>
         ))}
@@ -294,5 +295,39 @@ function OddajPrace({ onOddaj }: { onOddaj: () => void }) {
     <button className="sprawdz" onClick={onOddaj}>
       Zakończ egzamin i oddaj pracę
     </button>
+  );
+}
+
+/** Wykres z punktów wpisanych do tabeli (np. A od λ) – rysuje się sam w miarę wpisywania. */
+function WykresWpisow({ w, o }: { w: { x: string[]; y: string[]; podpisX: string; podpisY: string }; o: Odpowiedzi }) {
+  const pkt = w.x
+    .map((id, i) => [liczba(o[id]), liczba(o[w.y[i]])] as [number, number])
+    .filter(([a, b]) => Number.isFinite(a) && Number.isFinite(b))
+    .sort((a, b) => a[0] - b[0]);
+  const W = 320;
+  const H = 200;
+  if (pkt.length < 2) return <p className="drobne">Wykres pojawi się po wpisaniu co najmniej dwóch punktów do tabeli.</p>;
+  const xs = pkt.map((p) => p[0]);
+  const ys = pkt.map((p) => p[1]);
+  const [x0, x1] = [Math.min(...xs), Math.max(...xs)];
+  const [y0, y1] = [0, Math.max(...ys) * 1.15 || 1];
+  const sx = (x: number) => 40 + ((x - x0) / (x1 - x0 || 1)) * (W - 60);
+  const sy = (y: number) => H - 30 - ((y - y0) / (y1 - y0)) * (H - 50);
+  return (
+    <figure className="wykres-wpisow">
+      <svg viewBox={`0 0 ${W} ${H}`} width="100%" style={{ maxWidth: W }} role="img" aria-label={`Wykres ${w.podpisY} od ${w.podpisX}`}>
+        <line x1="40" y1={H - 30} x2={W - 10} y2={H - 30} stroke="currentColor" />
+        <line x1="40" y1="10" x2="40" y2={H - 30} stroke="currentColor" />
+        <polyline fill="none" stroke="#0f766e" strokeWidth="2" points={pkt.map(([x, y]) => `${sx(x)},${sy(y)}`).join(' ')} />
+        {pkt.map(([x, y]) => (
+          <g key={x}>
+            <circle cx={sx(x)} cy={sy(y)} r="3.5" fill="#0f766e" />
+            <text x={sx(x)} y={H - 14} fontSize="10" textAnchor="middle" fill="currentColor">{x}</text>
+          </g>
+        ))}
+        <text x={W - 10} y={H - 2} fontSize="10" textAnchor="end" fill="currentColor">{w.podpisX}</text>
+        <text x="4" y="12" fontSize="10" fill="currentColor">{w.podpisY}</text>
+      </svg>
+    </figure>
   );
 }

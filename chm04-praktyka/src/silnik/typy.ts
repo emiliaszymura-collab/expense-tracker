@@ -126,6 +126,8 @@ export interface SekcjaKarty {
   opis?: string;
   /** Tabela: w nazwie pola "{i}" zamienia się na numer wiersza. */
   tabela?: { kolumny: { naglowek: string; pole: string }[]; wiersze: number };
+  /** Wykres rysowany z wpisów gracza: pola osi X i osi Y (po kolei). */
+  wykres?: { x: string[]; y: string[]; podpisX: string; podpisY: string };
   pola?: PoleKarty[];
 }
 
