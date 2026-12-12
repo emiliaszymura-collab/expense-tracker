@@ -1,0 +1,1728 @@
+{
+  "id": "30-proszek-tlen",
+  "tytul": "Aktywny tlen i pH proszku do prania",
+  "zrodlo": "CHM.04 – czerwiec 2023, zadanie 02",
+  "metoda": "Jodometria (Na₂S₂O₃ 0,1000 mol/dm³, skrobia) + pomiar pH",
+  "czasMinut": 180,
+  "protokol": [
+    {
+      "tytul": "Zadanie egzaminacyjne",
+      "tresc": "Korzystając z zamieszczonych w arkuszu egzaminacyjnym procedur przeprowadź oznaczenie zawartości aktywnego tlenu w proszku do prania oraz dokonaj pomiaru pH roztworu proszku do prania.\nSporządź wykaz sprzętu laboratoryjnego niezbędnego do przeprowadzenia oznaczenia zawartości aktywnego tlenu oraz pomiaru pH – uzupełnij Tabelę 1.\nSporządź wykaz odczynników chemicznych niezbędnych do przeprowadzenia oznaczenia zawartości aktywnego tlenu – uzupełnij Tabelę 2.\nOtrzymane wyniki oznaczeń i obliczenia zapisz w Tabeli 3.\nNa podstawie uzyskanych wyników dokonaj oceny badanego proszku do prania – uzupełnij Tabelę 4.\nPodczas wykonywania oznaczeń pamiętaj o zasadach organizacji pracy, przepisach bhp i ppoż. Uporządkuj stanowisko pracy po zakończeniu zadania.\nCzas przeznaczony na wykonanie zadania wynosi 180 minut.\nOcenie podlegać będzie 5 rezultatów:\n- Tabela 1. Wykaz sprzętu laboratoryjnego,\n- Tabela 2. Wykaz odczynników chemicznych,\n- Tabela 3. Dokumentacja z przeprowadzonych badań analitycznych,\n- Tabela 4. Ocena badanego proszku do prania,\n- Uporządkowane stanowisko po zakończeniu badań analitycznych\noraz przebieg wykonania oznaczenia zawartości aktywnego tlenu w proszku do prania i wykonania pomiaru pH roztworu proszku do prania."
+    },
+    {
+      "tytul": "Procedura",
+      "tresc": "Procedura przygotowania próbki do badań\nPróbkę proszku do prania utrzeć w moździerzu.\nProcedura oznaczania zawartości aktywnego tlenu metodą miareczkowania redoksometrycznego\nMetoda polega na redukcji związków zawierających aktywny tlen jodkiem potasu, a następnie na odmiareczkowaniu wydzielonego jodu roztworem tiosiarczanu(VI) sodu wobec skrobi jako wskaźnika.\nWykonanie oznaczenia\nDo kolby stożkowej odważyć 1,0±0,1 g roztartego uprzednio w moździerzu proszku do prania, dodać 100 cm³ wody destylowanej, przykryć szkiełkiem zegarkowym i mieszać do rozpuszczenia proszku.\nNastępnie dodać 10 cm³ roztworu H₂SO₄ (1+4), 1 cm³ roztworu (NH₄)₂MoO₄ o stężeniu 3% (m/m) i około 2 g KI. Kolbę przykryć szkiełkiem zegarkowym, wymieszać zawartość i odstawić w ciemne miejsce na 10 minut.\nTak przygotowaną próbkę miareczkować mianowanym roztworem Na₂S₂O₃ o stężeniu 0,1000 mol/dm³ do uzyskania lekko żółtego zabarwienia (rozjaśnienia roztworu). Dodać 2 cm³ wskaźnika i dalej miareczkować do zaniku zabarwienia skrobi.\nOdczytać z biurety objętość zużytego roztworu Na₂S₂O₃, wynik zanotować.\nObliczanie wyników\nX = V · C · 0,08 / m · 100%\n- X – zawartość aktywnego tlenu, %\n- V – objętość roztworu Na₂S₂O₃ zużyta na zmiareczkowanie badanej próbki, cm³\n- C – stężenie molowe roztworu Na₂S₂O₃, mol/dm³\n- 0,08 – ilość tlenu równoważna 1 cm³ roztworu Na₂S₂O₃ o stężeniu 0,10 mol/dm³\n- m – masa odważki proszku do prania, g\nZa wynik końcowy należy przyjąć średnią arytmetyczną wyników co najmniej dwóch oznaczeń, nieróżniących się między sobą o więcej niż 0,2%.\nProcedura wykonania pomiaru pH\nDo zlewki o pojemności 150 cm³ odważyć 1,0±0,1 g roztartego w moździerzu proszku do prania, dodać 100 cm³ wody destylowanej i wymieszać do rozpuszczenia proszku.\nZmontować zestaw do pomiaru pH. W roztworze proszku do prania zanurzyć elektrodę i czujnik temperatury, włączyć pehametr i odczytać wartość pH.\nPomiary (dla tego samego roztworu) wykonać co najmniej trzykrotnie. Po każdym pomiarze należy elektrodę przemyć wodą destylowaną i osuszyć bibułą.\nZa wynik końcowy należy przyjąć średnią arytmetyczną wyników co najmniej dwóch pomiarów, nieróżniących się więcej niż o 0,2. Po wykonaniu pomiarów rozmontować zestaw i uporządkować jego elementy.\nUwaga: pehametr został wcześniej wykalibrowany.\nOcena badanego proszku do prania\nProducent określa zawartość aktywnego tlenu w badanym proszku do prania na 5,0-15,0%. Według normy pH roztworu proszku do prania powinno być niższe niż 11,0.\nZagospodarowanie odpadów\nMieszaniny poreakcyjne przelać do pojemnika na odpady ciekłe. Niezużytą próbkę i odczynniki chemiczne pozostawić na stanowisku egzaminacyjnym."
+    },
+    {
+      "tytul": "Wyciąg z kart charakterystyki",
+      "tresc": "Tiosiarczan(VI) sodu Na₂S₂O₃, roztwór mianowany 0,1000 mol/dm³ – nie jest sklasyfikowany jako niebezpieczny.\nKwas siarkowy(VI) H₂SO₄, roztwór (1+4) – Niebezpieczeństwo. H314 Powoduje poważne oparzenia skóry oraz uszkodzenia oczu. Okulary lub osłona twarzy, rękawice nitrylowe, ubranie ochronne.\nMolibdenian amonu (NH₄)₂MoO₄, roztwór 3% (m/m) – nie jest sklasyfikowany jako niebezpieczny.\nJodek potasu KI, cz.d.a. – nie jest sklasyfikowany jako niebezpieczny."
+    }
+  ],
+  "kroki": [
+    {
+      "id": "utrzyj",
+      "opis": "Próbkę proszku do prania utarto w moździerzu.",
+      "wymagane": [
+        [
+          "utrzyj",
+          "ucier",
+          "rozcier",
+          "rozetrzyj",
+          "utarc",
+          "rozdrobn",
+          "moździerz"
+        ]
+      ],
+      "wymaga": [],
+      "podpowiedz": "Utrzyj próbkę proszku do prania w moździerzu.",
+      "dlaczego": "Roztarty proszek jest jednorodny i szybciej się rozpuszcza.",
+      "sprzet": "stol",
+      "animacja": "mieszanie",
+      "przyklad": "ucieram proszek w moździerzu"
+    },
+    {
+      "id": "waga",
+      "opis": "Waga włączona, wypoziomowana i wytarowana.",
+      "wymagane": [
+        [
+          "włącz",
+          "wytar",
+          "tar",
+          "wyzer",
+          "zeruj",
+          "zerow",
+          "wypoziom",
+          "poziomuj",
+          "uruchom",
+          "przygotuj"
+        ],
+        [
+          "wag"
+        ]
+      ],
+      "wykluczajace": [
+        "wyłącz"
+      ],
+      "wymaga": [],
+      "podpowiedz": "Włącz wagę, sprawdź poziomicę i wytaruj ją z naczyniem.",
+      "dlaczego": "Ważenie zgodnie z zasadami: wypoziomowanie i tarowanie, inaczej masa próbki jest błędna.",
+      "sprzet": "waga",
+      "stanSceny": {
+        "waga": "wlaczona"
+      },
+      "animacja": "przycisk",
+      "przyklad": "włączam i taruję wagę"
+    },
+    {
+      "id": "odwaz",
+      "opis": "Do kolby stożkowej odważono 1,0±0,1 g roztartego proszku.",
+      "wymagane": [
+        [
+          "odważ",
+          "naważ",
+          "zważ",
+          "ważę",
+          "waż"
+        ],
+        [
+          "proszk",
+          "1 g",
+          "1.0",
+          "próbk",
+          "kolb"
+        ]
+      ],
+      "wykluczajace": [
+        "zlewk",
+        "ph"
+      ],
+      "wymaga": [
+        "waga",
+        "utrzyj"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Odważ do kolby stożkowej 1,0±0,1 g roztartego proszku.",
+      "dlaczego": "Masa odważki m jest w mianowniku wzoru.",
+      "sprzet": "waga",
+      "animacja": "wazenie",
+      "stanSceny": {
+        "kolba": "bezbarwny"
+      },
+      "przyklad": "odważam 1 g proszku do kolby stożkowej"
+    },
+    {
+      "id": "rozpusc",
+      "opis": "Dodano 100 cm³ wody, przykryto szkiełkiem zegarkowym i mieszano do rozpuszczenia proszku.",
+      "wymagane": [
+        [
+          "dodaj",
+          "dodaję",
+          "wlej",
+          "nalej",
+          "odmierz",
+          "rozpuść",
+          "rozpuszcz",
+          "miesz",
+          "przykryj",
+          "przykryw"
+        ],
+        [
+          "wod",
+          "100",
+          "szkiełk",
+          "proszk"
+        ]
+      ],
+      "wykluczajace": [
+        "zlewk",
+        "kwas",
+        "h2so4",
+        "ki",
+        "jodek"
+      ],
+      "wymaga": [
+        "odwaz"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Dodaj 100 cm³ wody destylowanej, przykryj szkiełkiem zegarkowym i mieszaj do rozpuszczenia.",
+      "dlaczego": "Szkiełko chroni przed rozpryskiem i stratą próbki.",
+      "sprzet": "kolba",
+      "animacja": "mieszanie",
+      "przyklad": "dodaję 100 cm3 wody, przykrywam szkiełkiem i mieszam do rozpuszczenia"
+    },
+    {
+      "id": "odczynniki",
+      "opis": "Dodano 10 cm³ H₂SO₄ (1+4), 1 cm³ (NH₄)₂MoO₄ 3% i ok. 2 g KI.",
+      "wymagane": [
+        [
+          "h2so4",
+          "kwas",
+          "siarkow",
+          "molibden",
+          "nh4",
+          "ki",
+          "jodek",
+          "jodk"
+        ]
+      ],
+      "wymaga": [
+        "rozpusc"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Dodaj 10 cm³ H₂SO₄ (1+4), 1 cm³ molibdenianu amonu 3% i ok. 2 g KI.",
+      "dlaczego": "Aktywny tlen utlenia jodki do jodu (molibdenian katalizuje reakcję); wydzielony jod odmiareczkowujesz tiosiarczanem.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "stanSceny": {
+        "kolba": "brunatny"
+      },
+      "przyklad": "dodaję 10 cm3 kwasu siarkowego, 1 cm3 molibdenianu amonu i 2 g jodku potasu"
+    },
+    {
+      "id": "ciemne",
+      "opis": "Kolbę przykryto, wymieszano i odstawiono w ciemne miejsce na 10 minut.",
+      "wymagane": [
+        [
+          "ciemn",
+          "odstaw",
+          "odczek",
+          "10 minut",
+          "poczek",
+          "przykryj"
+        ]
+      ],
+      "wymaga": [
+        "odczynniki"
+      ],
+      "podpowiedz": "Przykryj kolbę szkiełkiem, wymieszaj i odstaw w ciemne miejsce na 10 minut.",
+      "dlaczego": "Światło przyspiesza utlenianie jodków tlenem z powietrza – wynik byłby zawyżony.",
+      "sprzet": "kolba",
+      "animacja": "siegnij",
+      "przyklad": "przykrywam kolbę, mieszam i odstawiam w ciemne miejsce na 10 minut"
+    },
+    {
+      "id": "montaz",
+      "opis": "Zestaw do miareczkowania zmontowany: statyw, łapa, biureta.",
+      "wymagane": [
+        [
+          "zmont",
+          "montuj",
+          "montaż",
+          "złóż",
+          "składa",
+          "przygotow",
+          "zamocow",
+          "mocuj",
+          "ustaw",
+          "zakład",
+          "wkład",
+          "umieszcz",
+          "przykręc",
+          "zestawi",
+          "zestawiam",
+          "zestawienie"
+        ],
+        [
+          "zestaw",
+          "biuret",
+          "statyw",
+          "łap",
+          "sprzęt",
+          "sprzet",
+          "aparatur"
+        ]
+      ],
+      "wykluczajace": [
+        "rozmont",
+        "demont",
+        "zero",
+        "zera",
+        "menisk",
+        "pęcherz"
+      ],
+      "wymaga": [],
+      "podpowiedz": "Zmontuj zestaw do miareczkowania (statyw, łapa, biureta).",
+      "dlaczego": "Zmontowany zestaw jest osobnym rezultatem ocenianym po zgłoszeniu gotowości.",
+      "sprzet": "statyw",
+      "animacja": "montaz",
+      "stanSceny": {
+        "zestaw": true,
+        "lejek": true
+      },
+      "przyklad": "montuję zestaw do miareczkowania"
+    },
+    {
+      "id": "napelnij",
+      "opis": "Biureta napełniona titrantem – Na₂S₂O₃ 0,1000 mol/dm³ (przez lejek).",
+      "wymagane": [
+        [
+          "napełn",
+          "nalew",
+          "nalej",
+          "wlew",
+          "wlej",
+          "uzupełn",
+          "wypełn"
+        ],
+        [
+          "biuret"
+        ]
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Napełnij biuretę titrantem – Na₂S₂O₃ 0,1000 mol/dm³, używając lejka.",
+      "dlaczego": "Bez titranta nie ma miareczkowania; egzaminator sprawdza, czy biureta jest napełniona.",
+      "sprzet": "statyw",
+      "animacja": "przelewanie",
+      "stanSceny": {
+        "biuretaPoziom": 0.95
+      },
+      "przyklad": "napełniam biuretę titrantem przez lejek",
+      "wymaga": [
+        "montaz"
+      ]
+    },
+    {
+      "id": "lejek",
+      "opis": "Lejek zdjęty z biurety.",
+      "wymagane": [
+        [
+          "zdejm",
+          "wyjm",
+          "usuń",
+          "ściąg",
+          "odstaw",
+          "zabier",
+          "odłóż",
+          "odkład",
+          "zdjąć",
+          "wyjąć"
+        ],
+        [
+          "lejek",
+          "lejk"
+        ]
+      ],
+      "wymaga": [
+        "napelnij"
+      ],
+      "podpowiedz": "Zdejmij lejek z biurety.",
+      "dlaczego": "Lejek pozostawiony w biurecie może dolewać krople titranta i zafałszować odczyt – miareczkuje się bez lejka.",
+      "sprzet": "statyw",
+      "stanSceny": {
+        "lejek": false
+      },
+      "animacja": "siegnij_gora",
+      "przyklad": "zdejmuję lejek z biurety"
+    },
+    {
+      "id": "pecherz",
+      "opis": "Usunięto pęcherzyk powietrza spod kranika biurety.",
+      "wymagane": [
+        [
+          "pęcherz",
+          "powietrz",
+          "odpowietrz"
+        ]
+      ],
+      "wymaga": [
+        "napelnij"
+      ],
+      "podpowiedz": "Usuń pęcherzyk powietrza spod kranika biurety (spuść trochę titranta).",
+      "dlaczego": "Pęcherz w kraniku zwiększa odczytaną objętość – kryterium: brak pęcherza powietrza w kraniku.",
+      "sprzet": "statyw",
+      "animacja": "kranik",
+      "przyklad": "usuwam pęcherzyk powietrza z kranika"
+    },
+    {
+      "id": "zero",
+      "opis": "Poziom titranta ustawiony na 0 cm³ (menisk dolny).",
+      "wymagane": [
+        [
+          "zero",
+          "zera",
+          "0",
+          "kresk",
+          "menisk",
+          "wyzer",
+          "poziom"
+        ]
+      ],
+      "wykluczajace": [
+        "wag",
+        "odczyt",
+        "objętość"
+      ],
+      "wymaga": [
+        "napelnij"
+      ],
+      "podpowiedz": "Ustaw poziom titranta na zero – dolny menisk na kresce 0.",
+      "dlaczego": "Kryteria: biureta napełniona do poziomu 0 i zachowany menisk dolny (dla roztworów bezbarwnych).",
+      "sprzet": "statyw",
+      "stanSceny": {
+        "biuretaPoziom": 1
+      },
+      "animacja": "kranik",
+      "przyklad": "ustawiam menisk na zero"
+    },
+    {
+      "id": "zglos",
+      "opis": "Zgłoszono gotowość do oceny zestawu – egzaminator sprawdza biuretę.",
+      "wymagane": [
+        [
+          "zgłoś",
+          "zgłasz",
+          "podnieś",
+          "podnos",
+          "gotowoś",
+          "zgłoszenie"
+        ]
+      ],
+      "wymaga": [
+        "napelnij",
+        "lejek",
+        "pecherz",
+        "zero"
+      ],
+      "podpowiedz": "Podnieś rękę i zgłoś gotowość do oceny zestawu do miareczkowania.",
+      "dlaczego": "Polecenie z arkusza – bez zgłoszenia egzaminator nie oceni zestawu, a to osobny rezultat.",
+      "animacja": "reka",
+      "przyklad": "zgłaszam gotowość do oceny"
+    },
+    {
+      "id": "miareczkuj",
+      "opis": "Miareczkowano Na₂S₂O₃ do lekko żółtego zabarwienia (rozjaśnienia roztworu).",
+      "wymagane": [
+        [
+          "miareczk",
+          "titruj",
+          "titrac"
+        ]
+      ],
+      "wykluczajace": [
+        "zestaw",
+        "montuj",
+        "powtórz",
+        "drug",
+        "kolejn",
+        "jeszcze",
+        "ponown",
+        "skrobi",
+        "zanik",
+        "odbarw",
+        "bezbarw"
+      ],
+      "wymaga": [
+        "zglos",
+        "ciemne"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Miareczkuj tiosiarczanem do lekko żółtego zabarwienia.",
+      "dlaczego": "I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻ – skrobię dodaje się dopiero przy jasnożółtej barwie.",
+      "sprzet": "statyw",
+      "animacja": "miareczkowanie",
+      "stanSceny": {
+        "kolba": "slomkowy",
+        "biuretaPoziom": 0.75,
+        "kolbaMiejsce": "biureta"
+      },
+      "przyklad": "miareczkuję tiosiarczanem do lekko żółtej barwy"
+    },
+    {
+      "id": "skrobia",
+      "opis": "Dodano 2 cm³ skrobi – roztwór granatowy.",
+      "wymagane": [
+        [
+          "skrobi",
+          "wskaźnik"
+        ]
+      ],
+      "wykluczajace": [
+        "zanik",
+        "odbarw"
+      ],
+      "wymaga": [
+        "miareczkuj"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Dodaj 2 cm³ roztworu skrobi.",
+      "dlaczego": "Skrobia z jodem daje granatową barwę – jej zanik to koniec miareczkowania.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "stanSceny": {
+        "kolba": "granatowy"
+      },
+      "przyklad": "dodaję 2 cm3 skrobi"
+    },
+    {
+      "id": "odbarw",
+      "opis": "Miareczkowano dalej do zaniku granatowego zabarwienia skrobi.",
+      "wymagane": [
+        [
+          "zanik",
+          "odbarw",
+          "bezbarw",
+          "do końca",
+          "dalej",
+          "miareczk"
+        ]
+      ],
+      "wykluczajace": [
+        "zestaw",
+        "montuj",
+        "powtórz",
+        "drug",
+        "kolejn",
+        "jeszcze",
+        "ponown",
+        "żółt"
+      ],
+      "wymaga": [
+        "skrobia"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Miareczkuj dalej do zaniku zabarwienia skrobi.",
+      "dlaczego": "Zanik barwy – cały jod przereagował z tiosiarczanem.",
+      "sprzet": "statyw",
+      "animacja": "miareczkowanie",
+      "stanSceny": {
+        "kolba": "bezbarwny",
+        "biuretaPoziom": 0.65,
+        "kolbaMiejsce": "biureta"
+      },
+      "przyklad": "miareczkuję do zaniku zabarwienia"
+    },
+    {
+      "id": "odczyt",
+      "opis": "Odczytano i zapisano objętość zużytego titranta (V₁).",
+      "wymagane": [
+        [
+          "odczyt",
+          "zapis",
+          "notuj",
+          "spisuj",
+          "sprawdz",
+          "patrz"
+        ],
+        [
+          "objętoś",
+          "biuret",
+          "wynik",
+          "cm3",
+          "ml",
+          "menisk",
+          "zużyt",
+          "v1"
+        ]
+      ],
+      "wykluczajace": [
+        "pęcherz",
+        "powietrz",
+        "wag",
+        "papier",
+        "ph"
+      ],
+      "wymaga": [
+        "odbarw"
+      ],
+      "podpowiedz": "Odczytaj z biurety objętość zużytego titranta (dolny menisk) i zapisz ją.",
+      "dlaczego": "Objętość V jest podstawą obliczeń – w tabeli zapisuje się ją w cm³ i przelicza na dm³.",
+      "sprzet": "statyw",
+      "animacja": "odczyt",
+      "przyklad": "odczytuję objętość z biurety"
+    },
+    {
+      "id": "powtorz",
+      "opis": "Wykonano drugie oznaczenie z nową odważką.",
+      "wymagane": [
+        [
+          "powtórz",
+          "powtarz",
+          "ponown",
+          "jeszcze",
+          "kolejn",
+          "drug",
+          "dwa razy",
+          "co najmniej",
+          "równoleg",
+          "następn"
+        ]
+      ],
+      "wymaga": [
+        "odczyt"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Wykonaj drugie oznaczenie z nową odważką proszku.",
+      "dlaczego": "Wynik to średnia z co najmniej dwóch oznaczeń różniących się najwyżej o 0,2%.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "stanSceny": {
+        "kolby": 2
+      },
+      "przyklad": "powtarzam oznaczenie z drugą odważką",
+      "pokaz": [
+        "m2"
+      ]
+    },
+    {
+      "id": "zlewka_ph",
+      "opis": "Do zlewki 150 cm³ odważono 1,0±0,1 g proszku, dodano 100 cm³ wody i rozpuszczono.",
+      "wymagane": [
+        [
+          "odważ",
+          "naważ",
+          "zważ",
+          "waż",
+          "rozpuść",
+          "rozpuszcz",
+          "dodaj",
+          "przygotuj"
+        ],
+        [
+          "zlewk",
+          "150",
+          "ph"
+        ]
+      ],
+      "wymaga": [
+        "waga",
+        "utrzyj"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Do zlewki 150 cm³ odważ 1,0 g proszku, dodaj 100 cm³ wody i wymieszaj do rozpuszczenia.",
+      "dlaczego": "Roztwór do pomiaru pH robi się osobno – bez odczynników z oznaczenia.",
+      "sprzet": "zlewka",
+      "animacja": "przelewanie",
+      "stanSceny": {
+        "zlewka": "roztwor"
+      },
+      "przyklad": "do zlewki odważam 1 g proszku, dodaję 100 cm3 wody i rozpuszczam"
+    },
+    {
+      "id": "ph",
+      "opis": "Zmontowano zestaw do pomiaru pH, zanurzono elektrodę i czujnik temperatury, włączono pehametr i odczytano pH – trzy razy, przemywając i osuszając elektrodę po każdym pomiarze.",
+      "wymagane": [
+        [
+          "zmierz",
+          "mierz",
+          "pomiar",
+          "zanurz",
+          "odczyt",
+          "montuj",
+          "zmontuj",
+          "włącz",
+          "sprawdz"
+        ],
+        [
+          "ph",
+          "elektrod",
+          "pehametr",
+          "czujnik"
+        ]
+      ],
+      "wykluczajace": [
+        "rozmont",
+        "zdemont"
+      ],
+      "wymaga": [
+        "zlewka_ph"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Zanurz elektrodę i czujnik temperatury, włącz pehametr i odczytaj pH – trzy razy, przemywając elektrodę po każdym pomiarze.",
+      "dlaczego": "Średnia z co najmniej dwóch pomiarów różniących się najwyżej o 0,2.",
+      "sprzet": "zlewka",
+      "animacja": "siegnij",
+      "przyklad": "zanurzam elektrodę i czujnik temperatury, włączam pehametr i mierzę pH trzy razy",
+      "pokaz": [
+        "p1",
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "id": "rozmontuj_ph",
+      "opis": "Po pomiarach elektrodę przemyto, zestaw do pomiaru pH rozmontowano i uporządkowano.",
+      "wymagane": [
+        [
+          "rozmont",
+          "zdemont",
+          "demont",
+          "przemy",
+          "opłucz",
+          "=wyłącz"
+        ],
+        [
+          "ph",
+          "elektrod",
+          "pehametr",
+          "zestaw do pomiaru"
+        ]
+      ],
+      "wymaga": [
+        "ph"
+      ],
+      "podpowiedz": "Przemyj elektrodę, rozmontuj zestaw do pomiaru pH i uporządkuj jego elementy.",
+      "dlaczego": "Procedura każe rozmontować zestaw po pomiarach.",
+      "sprzet": "zlewka",
+      "animacja": "siegnij",
+      "przyklad": "przemywam elektrodę i rozmontowuję zestaw do pomiaru pH"
+    },
+    {
+      "id": "odpady",
+      "opis": "Mieszaniny poreakcyjne przelane do pojemnika na odpady ciekłe.",
+      "wymagane": [
+        [
+          "przelej",
+          "przelew",
+          "wylej",
+          "wylew",
+          "zlej",
+          "zlewam",
+          "utyliz",
+          "wyrzuć",
+          "opróżn",
+          "odpad",
+          "pojemnik"
+        ],
+        [
+          "odpad",
+          "pojemnik",
+          "utyliz",
+          "butelk",
+          "mieszanin",
+          "poreakcyj",
+          "roztwor",
+          "resztk",
+          "zawartoś"
+        ]
+      ],
+      "wymaga": [
+        "powtorz",
+        "rozmontuj_ph"
+      ],
+      "podpowiedz": "Przelej mieszaniny poreakcyjne do pojemnika na odpady ciekłe.",
+      "dlaczego": "Kryterium porządkowania: mieszaniny poreakcyjne w pojemniku na odpady ciekłe do utylizacji – nigdy do zlewu.",
+      "sprzet": "odpady",
+      "animacja": "przelewanie",
+      "stanSceny": {
+        "kolba": "pusta",
+        "zlewka": "pusta",
+        "kolby": 1,
+        "papierek": "brak",
+        "kolbaMiejsce": "stol"
+      },
+      "przyklad": "przelewam mieszaniny poreakcyjne do pojemnika na odpady ciekłe"
+    },
+    {
+      "id": "rozmontuj",
+      "opis": "Zestaw do miareczkowania rozmontowany.",
+      "wymagane": [
+        [
+          "rozmont",
+          "zdemont",
+          "demont",
+          "rozkręć",
+          "rozłóż",
+          "rozbier",
+          "rozebr",
+          "rozkład"
+        ],
+        [
+          "zestaw",
+          "biuret",
+          "statyw"
+        ]
+      ],
+      "wymaga": [
+        "powtorz",
+        "rozmontuj_ph"
+      ],
+      "podpowiedz": "Rozmontuj zestaw do miareczkowania (resztę titranta z biurety też do odpadów).",
+      "dlaczego": "Kryterium porządkowania: zestaw do miareczkowania rozmontowany.",
+      "sprzet": "statyw",
+      "stanSceny": {
+        "zestaw": false,
+        "biuretaPoziom": 0
+      },
+      "animacja": "montaz",
+      "przyklad": "rozmontowuję zestaw do miareczkowania",
+      "wykluczajace": [
+        "ph",
+        "pehametr",
+        "elektrod"
+      ]
+    },
+    {
+      "id": "myj",
+      "opis": "Szkło laboratoryjne umyte.",
+      "wymagane": [
+        [
+          "umyj",
+          "myj",
+          "myję",
+          "myci",
+          "wypłucz",
+          "wypłuk",
+          "opłucz",
+          "płucz",
+          "płucz"
+        ],
+        [
+          "szkł",
+          "kolb",
+          "zlewk",
+          "biuret",
+          "naczy",
+          "sprzęt",
+          "cylind",
+          "pipet"
+        ]
+      ],
+      "wymaga": [
+        "odpady"
+      ],
+      "podpowiedz": "Umyj szkło laboratoryjne.",
+      "dlaczego": "Kryterium porządkowania: szkło laboratoryjne pozostawione czyste.",
+      "sprzet": "zlew",
+      "animacja": "mycie",
+      "przyklad": "myję szkło laboratoryjne"
+    },
+    {
+      "id": "wylacz_wage",
+      "opis": "Waga wyłączona.",
+      "wymagane": [
+        [
+          "=wyłącz",
+          "=odłącz"
+        ],
+        [
+          "wag"
+        ]
+      ],
+      "wymaga": [
+        "powtorz",
+        "rozmontuj_ph"
+      ],
+      "podpowiedz": "Wyłącz wagę.",
+      "dlaczego": "Kryterium porządkowania: waga wyłączona.",
+      "sprzet": "waga",
+      "stanSceny": {
+        "waga": "wylaczona"
+      },
+      "animacja": "przycisk",
+      "przyklad": "wyłączam wagę"
+    },
+    {
+      "id": "stol",
+      "opis": "Stół roboczy czysty i suchy.",
+      "wymagane": [
+        [
+          "wytrz",
+          "wycier",
+          "ścier",
+          "przecier",
+          "posprząt",
+          "sprząt",
+          "uporządk",
+          "osusz",
+          "wysusz",
+          "przetrz",
+          "przetar",
+          "porządk",
+          "umyj",
+          "myj",
+          "czyść",
+          "czyszcz"
+        ],
+        [
+          "stół",
+          "stol",
+          "stanowisk",
+          "blat"
+        ]
+      ],
+      "wymaga": [
+        "myj",
+        "rozmontuj",
+        "wylacz_wage"
+      ],
+      "podpowiedz": "Wytrzyj stół i zostaw stanowisko czyste i suche.",
+      "dlaczego": "Kryterium porządkowania: stół roboczy pozostawiony czysty i suchy.",
+      "sprzet": "stol",
+      "animacja": "mycie",
+      "przyklad": "wycieram stół"
+    }
+  ],
+  "bledy": [
+    {
+      "slowa": [
+        "zlew"
+      ],
+      "wykluczajace": [
+        "zlewk",
+        "zlewc",
+        "zlewek",
+        "zlewam",
+        "zlewać",
+        "odpad",
+        "pojemnik",
+        "myj",
+        "myję",
+        "umyj",
+        "płucz",
+        "wypłucz",
+        "mycie"
+      ],
+      "dokladnie": true,
+      "komunikat": "Mieszanin poreakcyjnych nie wylewa się do zlewu – na egzaminie przelewasz je do pojemnika na odpady ciekłe."
+    },
+    {
+      "slowa": [
+        "kanaliz"
+      ],
+      "komunikat": "Odczynników nie wylewa się do kanalizacji – tylko do pojemnika na odpady ciekłe."
+    },
+    {
+      "slowa": [
+        "ustami"
+      ],
+      "dokladnie": true,
+      "komunikat": "Nigdy nie pipetuje się ustami – zawsze gruszka lub pompka do pipet."
+    }
+  ],
+  "scena": {
+    "titrant": [
+      "Na₂S₂O₃",
+      "0,1000 mol/dm³"
+    ],
+    "wskaznik": [
+      "skrobia",
+      "roztwór"
+    ],
+    "masaWagi": "m1",
+    "odczytBiureta": "v1",
+    "kartaPo": "odczyt",
+    "phmetr": true
+  },
+  "karta": {
+    "tytul": "Karta – proszek do prania (zadanie 02)",
+    "losuj": [
+      {
+        "id": "x",
+        "od": 3.5,
+        "do": 16.5
+      },
+      {
+        "id": "m1",
+        "od": 0.95,
+        "do": 1.08,
+        "miejsca": 1
+      },
+      {
+        "id": "m2",
+        "od": 0.95,
+        "do": 1.08,
+        "miejsca": 1
+      },
+      {
+        "id": "v1",
+        "wzor": "x*m1/(0.1*0.08*100)",
+        "szum": 0.03,
+        "krok": 0.05,
+        "miejsca": 2
+      },
+      {
+        "id": "v2",
+        "wzor": "x*m2/(0.1*0.08*100)",
+        "szum": 0.03,
+        "krok": 0.05,
+        "miejsca": 2
+      },
+      {
+        "id": "phx",
+        "od": 9.8,
+        "do": 11.5
+      },
+      {
+        "id": "p1",
+        "wzor": "phx",
+        "szum": 0.06,
+        "miejsca": 1
+      },
+      {
+        "id": "p2",
+        "wzor": "phx",
+        "szum": 0.06,
+        "miejsca": 1
+      },
+      {
+        "id": "p3",
+        "wzor": "phx",
+        "szum": 0.06,
+        "miejsca": 1
+      }
+    ],
+    "odczyty": [
+      {
+        "typ": "wyswietlacz",
+        "id": "m1",
+        "etykieta": "Waga – odważka 1",
+        "jednostka": "g",
+        "miejsca": 1
+      },
+      {
+        "typ": "wyswietlacz",
+        "id": "m2",
+        "etykieta": "Waga – odważka 2",
+        "jednostka": "g",
+        "miejsca": 1
+      },
+      {
+        "typ": "biureta",
+        "id": "v1",
+        "etykieta": "Biureta – oznaczenie 1"
+      },
+      {
+        "typ": "biureta",
+        "id": "v2",
+        "etykieta": "Biureta – oznaczenie 2"
+      },
+      {
+        "typ": "wyswietlacz",
+        "id": "p1",
+        "etykieta": "Pehametr – pomiar 1",
+        "jednostka": "pH",
+        "miejsca": 1
+      },
+      {
+        "typ": "wyswietlacz",
+        "id": "p2",
+        "etykieta": "Pehametr – pomiar 2",
+        "jednostka": "pH",
+        "miejsca": 1
+      },
+      {
+        "typ": "wyswietlacz",
+        "id": "p3",
+        "etykieta": "Pehametr – pomiar 3",
+        "jednostka": "pH",
+        "miejsca": 1
+      },
+      {
+        "typ": "info",
+        "etykieta": "Producent / norma",
+        "tekst": "aktywny tlen 5,0–15,0%; pH roztworu poniżej 11,0"
+      }
+    ],
+    "sekcje": [
+      {
+        "tytul": "Tabela 1. Wykaz sprzętu – oznaczanie zawartości aktywnego tlenu",
+        "opis": "Sprzęt miarowy: należy podać pojemność.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 10,
+          "kolumny": [
+            {
+              "naglowek": "Sprzęt miarowy (z pojemnością)",
+              "pole": "tm{i}"
+            },
+            {
+              "naglowek": "Pozostały sprzęt",
+              "pole": "tp{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 1. Wykaz sprzętu – pomiar pH",
+        "opis": "",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 6,
+          "kolumny": [
+            {
+              "naglowek": "Sprzęt miarowy (z pojemnością)",
+              "pole": "hm{i}"
+            },
+            {
+              "naglowek": "Pozostały sprzęt",
+              "pole": "hp{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 2. Wykaz odczynników chemicznych – oznaczanie aktywnego tlenu",
+        "opis": "Nazwa lub wzór sumaryczny; stężenie roztworu lub czystość dla substancji stałych.",
+        "wykaz": true,
+        "tabela": {
+          "wiersze": 6,
+          "kolumny": [
+            {
+              "naglowek": "Nazwa lub wzór sumaryczny",
+              "pole": "qn{i}"
+            },
+            {
+              "naglowek": "Stężenie lub czystość",
+              "pole": "qs{i}"
+            }
+          ]
+        }
+      },
+      {
+        "tytul": "Tabela 3. Dokumentacja z przeprowadzonych badań analitycznych",
+        "opis": "Wyniki ważenia, obliczeń i pomiaru pH podaj z dokładnością do pierwszego miejsca po przecinku.",
+        "pola": [
+          {
+            "id": "m1",
+            "etykieta": "m₁ =",
+            "szer": "kr",
+            "jednostka": "g"
+          },
+          {
+            "id": "v1",
+            "etykieta": "V₁ =",
+            "szer": "kr",
+            "jednostka": "cm³"
+          },
+          {
+            "id": "x1",
+            "etykieta": "X₁ =",
+            "szer": "kr",
+            "jednostka": "%"
+          },
+          {
+            "id": "m2",
+            "etykieta": "m₂ =",
+            "szer": "kr",
+            "jednostka": "g"
+          },
+          {
+            "id": "v2",
+            "etykieta": "V₂ =",
+            "szer": "kr",
+            "jednostka": "cm³"
+          },
+          {
+            "id": "x2",
+            "etykieta": "X₂ =",
+            "szer": "kr",
+            "jednostka": "%"
+          },
+          {
+            "id": "xsr",
+            "etykieta": "Średnia X =",
+            "szer": "kr",
+            "jednostka": "%"
+          },
+          {
+            "id": "p1",
+            "etykieta": "pH – pomiar 1:",
+            "szer": "kr"
+          },
+          {
+            "id": "p2",
+            "etykieta": "pH – pomiar 2:",
+            "szer": "kr"
+          },
+          {
+            "id": "p3",
+            "etykieta": "pH – pomiar 3:",
+            "szer": "kr"
+          },
+          {
+            "id": "psr",
+            "etykieta": "Średnie pH =",
+            "szer": "kr"
+          }
+        ]
+      },
+      {
+        "tytul": "Tabela 4. Ocena badanego proszku do prania",
+        "pola": [
+          {
+            "id": "prod",
+            "etykieta": "Zawartość aktywnego tlenu – według producenta:",
+            "szer": "sr",
+            "jednostka": "%"
+          },
+          {
+            "id": "wx",
+            "etykieta": "Zawartość aktywnego tlenu – wynik oznaczenia:",
+            "szer": "kr",
+            "jednostka": "%"
+          },
+          {
+            "id": "norma",
+            "etykieta": "pH – według normy:",
+            "szer": "sr"
+          },
+          {
+            "id": "wph",
+            "etykieta": "pH – wynik pomiaru:",
+            "szer": "kr"
+          },
+          {
+            "id": "wniosek",
+            "etykieta": "Wniosek:",
+            "szer": "max"
+          }
+        ]
+      }
+    ],
+    "kryteria": [
+      {
+        "opis": "Wykaz – oznaczanie tlenu: biureta, cylinder miarowy (100 cm³ wody, 10 cm³ kwasu), pipeta 1 cm³",
+        "uwaga": "Sprzęt miarowy z pojemnością.",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "tm1",
+              "tm2",
+              "tm3",
+              "tm4",
+              "tm5",
+              "tm6",
+              "tm7",
+              "tm8",
+              "tm9",
+              "tm10"
+            ],
+            "pozycje": [
+              [
+                "biuret"
+              ],
+              [
+                "cylind"
+              ]
+            ],
+            "min": 2
+          },
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "tm1"
+              ],
+              [
+                "tm2"
+              ],
+              [
+                "tm3"
+              ],
+              [
+                "tm4"
+              ],
+              [
+                "tm5"
+              ],
+              [
+                "tm6"
+              ],
+              [
+                "tm7"
+              ],
+              [
+                "tm8"
+              ],
+              [
+                "tm9"
+              ],
+              [
+                "tm10"
+              ]
+            ],
+            "zawiera": [
+              "pipet"
+            ],
+            "oraz": [
+              "1"
+            ]
+          }
+        ]
+      },
+      {
+        "opis": "Wykaz – oznaczanie tlenu: co najmniej 5 z: moździerz, waga, kolba stożkowa, szkiełko zegarkowe, łyżeczka, statyw, łapa, lejek, tryskawka",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "lista",
+            "pola": [
+              "tp1",
+              "tp2",
+              "tp3",
+              "tp4",
+              "tp5",
+              "tp6",
+              "tp7",
+              "tp8",
+              "tp9",
+              "tp10"
+            ],
+            "pozycje": [
+              [
+                "moździerz"
+              ],
+              [
+                "wag"
+              ],
+              [
+                "kolb"
+              ],
+              [
+                "szkiełk"
+              ],
+              [
+                "łyżecz"
+              ],
+              [
+                "statyw"
+              ],
+              [
+                "łap"
+              ],
+              [
+                "lejek"
+              ],
+              [
+                "tryskawk"
+              ]
+            ],
+            "min": 5
+          }
+        ]
+      },
+      {
+        "opis": "Wykaz – pomiar pH: cylinder miarowy 100 cm³, zlewka 150 cm³, pehametr z elektrodą i czujnikiem temperatury",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "hm1"
+              ],
+              [
+                "hm2"
+              ],
+              [
+                "hm3"
+              ],
+              [
+                "hm4"
+              ],
+              [
+                "hm5"
+              ],
+              [
+                "hm6"
+              ]
+            ],
+            "zawiera": [
+              "cylind"
+            ],
+            "oraz": [
+              "100"
+            ]
+          },
+          {
+            "typ": "lista",
+            "pola": [
+              "hp1",
+              "hp2",
+              "hp3",
+              "hp4",
+              "hp5",
+              "hp6"
+            ],
+            "pozycje": [
+              [
+                "zlewk"
+              ],
+              [
+                "pehametr",
+                "ph-metr",
+                "phmetr"
+              ],
+              [
+                "elektrod"
+              ]
+            ],
+            "min": 3
+          }
+        ]
+      },
+      {
+        "opis": "Odczynniki: Na₂S₂O₃ 0,1000 mol/dm³ i H₂SO₄ (1+4)",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "qn1",
+                "qs1"
+              ],
+              [
+                "qn2",
+                "qs2"
+              ],
+              [
+                "qn3",
+                "qs3"
+              ],
+              [
+                "qn4",
+                "qs4"
+              ],
+              [
+                "qn5",
+                "qs5"
+              ],
+              [
+                "qn6",
+                "qs6"
+              ]
+            ],
+            "zawiera": [
+              "na2s2o3",
+              "tiosiarczan"
+            ],
+            "oraz": [
+              "0.1"
+            ]
+          },
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "qn1",
+                "qs1"
+              ],
+              [
+                "qn2",
+                "qs2"
+              ],
+              [
+                "qn3",
+                "qs3"
+              ],
+              [
+                "qn4",
+                "qs4"
+              ],
+              [
+                "qn5",
+                "qs5"
+              ],
+              [
+                "qn6",
+                "qs6"
+              ]
+            ],
+            "zawiera": [
+              "h2so4",
+              "siarkow"
+            ],
+            "oraz": [
+              "1+4"
+            ]
+          }
+        ]
+      },
+      {
+        "opis": "Odczynniki: (NH₄)₂MoO₄ 3%, KI cz.d.a., skrobia",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "qn1",
+                "qs1"
+              ],
+              [
+                "qn2",
+                "qs2"
+              ],
+              [
+                "qn3",
+                "qs3"
+              ],
+              [
+                "qn4",
+                "qs4"
+              ],
+              [
+                "qn5",
+                "qs5"
+              ],
+              [
+                "qn6",
+                "qs6"
+              ]
+            ],
+            "zawiera": [
+              "nh4",
+              "molibden"
+            ],
+            "oraz": [
+              "3"
+            ]
+          },
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "qn1",
+                "qs1"
+              ],
+              [
+                "qn2",
+                "qs2"
+              ],
+              [
+                "qn3",
+                "qs3"
+              ],
+              [
+                "qn4",
+                "qs4"
+              ],
+              [
+                "qn5",
+                "qs5"
+              ],
+              [
+                "qn6",
+                "qs6"
+              ]
+            ],
+            "zawiera": [
+              "ki",
+              "jodek"
+            ],
+            "oraz": []
+          },
+          {
+            "typ": "wiersz",
+            "wiersze": [
+              [
+                "qn1",
+                "qs1"
+              ],
+              [
+                "qn2",
+                "qs2"
+              ],
+              [
+                "qn3",
+                "qs3"
+              ],
+              [
+                "qn4",
+                "qs4"
+              ],
+              [
+                "qn5",
+                "qs5"
+              ],
+              [
+                "qn6",
+                "qs6"
+              ]
+            ],
+            "zawiera": [
+              "skrobi"
+            ],
+            "oraz": []
+          }
+        ]
+      },
+      {
+        "opis": "Masy odważek i objętości zgodne z odczytem",
+        "uwaga": "Masy z dokładnością do 0,1 g.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "m1",
+            "wzor": "m1",
+            "tol": 0.05
+          },
+          {
+            "typ": "liczba",
+            "pole": "m2",
+            "wzor": "m2",
+            "tol": 0.05
+          },
+          {
+            "typ": "liczba",
+            "pole": "v1",
+            "wzor": "v1",
+            "tol": 0.05
+          },
+          {
+            "typ": "liczba",
+            "pole": "v2",
+            "wzor": "v2",
+            "tol": 0.05
+          }
+        ]
+      },
+      {
+        "opis": "Obliczona zawartość aktywnego tlenu X₁ i X₂ (do 0,1)",
+        "uwaga": "X = V · 0,1000 · 0,08 / m · 100%.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "x1",
+            "wzor": "$v1*0.1*0.08/$m1*100",
+            "tol": 0.06
+          },
+          {
+            "typ": "liczba",
+            "pole": "x2",
+            "wzor": "$v2*0.1*0.08/$m2*100",
+            "tol": 0.06
+          },
+          {
+            "typ": "miejsca",
+            "pole": "x1",
+            "ile": 1
+          },
+          {
+            "typ": "miejsca",
+            "pole": "x2",
+            "ile": 1
+          }
+        ],
+        "pokaz": {
+          "wzor": "$v1*0.1*0.08/$m1*100",
+          "miejsca": 1,
+          "jednostka": "%"
+        }
+      },
+      {
+        "opis": "Średnia X z wyników różniących się najwyżej o 0,2%",
+        "uwaga": "",
+        "sprawdz": [
+          {
+            "typ": "rozrzut",
+            "pola": [
+              "x1",
+              "x2"
+            ],
+            "max": 0.2
+          },
+          {
+            "typ": "liczba",
+            "pole": "xsr",
+            "wzor": "sr($x1,$x2)",
+            "tol": 0.06
+          },
+          {
+            "typ": "miejsca",
+            "pole": "xsr",
+            "ile": 1
+          }
+        ]
+      },
+      {
+        "opis": "Trzy pomiary pH i średnia (do 0,1)",
+        "uwaga": "Przepisz z pehametru; średnia z pomiarów różniących się najwyżej o 0,2.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "p1",
+            "wzor": "p1",
+            "tol": 0.05
+          },
+          {
+            "typ": "liczba",
+            "pole": "p2",
+            "wzor": "p2",
+            "tol": 0.05
+          },
+          {
+            "typ": "liczba",
+            "pole": "p3",
+            "wzor": "p3",
+            "tol": 0.05
+          },
+          {
+            "typ": "liczba",
+            "pole": "psr",
+            "wzor": "sr($p1,$p2,$p3)",
+            "tol": 0.06
+          },
+          {
+            "typ": "miejsca",
+            "pole": "psr",
+            "ile": 1
+          }
+        ]
+      },
+      {
+        "opis": "Tabela 4: wartości producenta i normy oraz wyniki przepisane",
+        "uwaga": "Producent 5,0–15,0%; norma pH < 11,0.",
+        "sprawdz": [
+          {
+            "typ": "tekst",
+            "pole": "prod",
+            "zawiera": [
+              "5"
+            ]
+          },
+          {
+            "typ": "liczba",
+            "pole": "wx",
+            "wzor": "$xsr",
+            "tol": 0.06
+          },
+          {
+            "typ": "tekst",
+            "pole": "norma",
+            "zawiera": [
+              "11"
+            ]
+          },
+          {
+            "typ": "liczba",
+            "pole": "wph",
+            "wzor": "$psr",
+            "tol": 0.06
+          }
+        ]
+      },
+      {
+        "opis": "Wniosek spójny z wynikami (tlen 5,0–15,0% i pH < 11,0)",
+        "uwaga": "Proszek spełnia wymagania tylko wtedy, gdy oba wyniki są w normie.",
+        "sprawdz": [
+          {
+            "typ": "wybor",
+            "pole": "wniosek",
+            "wzor": "min(min($xsr-5,15-$xsr),11-$psr-0.000001)+0.000001",
+            "tak": [
+              "spełnia",
+              "zgodn"
+            ],
+            "nie": [
+              "nie spełnia",
+              "niezgodn",
+              "nie jest zgodn"
+            ]
+          }
+        ]
+      }
+    ],
+    "rozwiazanie": [
+      "1. Reakcje: aktywny tlen utlenia I⁻ do I₂, a jod odmiareczkowujesz: I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻.",
+      "3. Odważka 1: X₁ = V₁ · C · 0,08 / m₁ · 100% = {$v1|2} · 0,1000 · 0,08 / {$m1|1} · 100% = {$x1|1}%.",
+      "4. Odważka 2: X₂ = {$v2|2} · 0,1000 · 0,08 / {$m2|1} · 100% = {$x2|1}%.",
+      "5. Średnia: ({$x1|1} + {$x2|1}) / 2 = {$xsr|1}%.",
+      "6. pH: ({$p1|1} + {$p2|1} + {$p3|1}) / 3 = {$psr|1}.",
+      "7. Ocena: tlen {$xsr|1}% (producent 5,0–15,0%) i pH {$psr|1} (norma < 11,0) – {$wniosek}."
+    ]
+  },
+  "arkuszStron": 7
+}
