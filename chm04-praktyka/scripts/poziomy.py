@@ -1651,6 +1651,102 @@ for _k in P['kroki']:
 zapisz('30-proszek-tlen.json', P)
 print('ok 30')
 
+# ───────────────────────── 31. Spirytus salicylowy – CHM.04 czerwiec 2024, zadanie 02 (z arkusza CKE)
+P = {
+ 'id': '31-spirytus-salicylowy', 'tytul': 'Kwas salicylowy w spirytusie salicylowym', 'zrodlo': 'CHM.04 – czerwiec 2024, zadanie 02', 'metoda': 'Alkacymetria – NaOH 0,1 mol/dm³, czerwień metylowa + próba jodoformowa', 'czasMinut': 180,
+ 'protokol': [
+  {'tytul': 'Zadanie egzaminacyjne', 'tresc': 'Korzystając z zamieszczonego w arkuszu egzaminacyjnym fragmentu monografii szczegółowej Farmakopei Polskiej, dokonaj oceny właściwości preparatu Spirytus salicylowy, potwierdzenia obecności etanolu - badania tożsamości oraz wykonaj oznaczenie zawartości procentowej (m/m) kwasu salicylowego w preparacie.\nPrzeprowadź badanie tożsamości spirytusu salicylowego. Otrzymane wyniki zapisz w tabeli 1.\nZmontuj zestaw do miareczkowania. Napełnij biuretę titrantem.\nZgłoś Przewodniczącemu Zespołu Nadzorującego (ZN) przez podniesienie ręki efekt reakcji tożsamości oraz gotowość do oceny przygotowanego zestawu do miareczkowania i biurety napełnionej titrantem.\nW celu oznaczenia zawartości procentowej (m/m) kwasu salicylowego przeprowadź trzy miareczkowania. Otrzymane wyniki i obliczenia zapisz w tabeli 2.\nSporządź wykaz sprzętu laboratoryjnego użytego do oznaczenia zawartości procentowej (m/m) kwasu salicylowego w preparacie – uzupełnij tabelę 3.\nPodczas wykonywania czynności laboratoryjnych pamiętaj o zasadach organizacji pracy, przepisach bhp i ppoż. Uporządkuj stanowisko pracy, mieszaniny poreakcyjne przelej do pojemnika na odpady ciekłe. Niezużyte odczynniki chemiczne, preparat i wodę destylowaną pozostaw na stanowisku.\nCzas przeznaczony na wykonanie zadania wynosi 180 minut.\nOcenie podlegać będą 4 rezultaty:\n- ocena właściwości i wyniki badania tożsamości preparatu Spirytus salicylowy (Tabela 1.),\n- wyniki oznaczenia zawartości procentowej (m/m) kwasu salicylowego w preparacie (Tabela 2.),\n- wykaz sprzętu laboratoryjnego użytego do oznaczenia (Tabela 3.),\n- uporządkowane stanowisko po zakończeniu pracy\noraz przebieg wykonania badania tożsamości preparatu oraz oznaczania zawartości procentowej kwasu salicylowego w preparacie.'},
+  {'tytul': 'Procedura', 'tresc': 'Wybrane fragmenty monografii szczegółowej Farmakopei Polskiej\n1. Opis preparatu\nSpirytus salicylowy jest etanolowo-wodnym roztworem kwasu salicylowego.\n2. Właściwości\nPreparat jest bezbarwną, przezroczystą cieczą o charakterystycznym zapachu etanolu.\n3. Tożsamość - potwierdzenie obecności etanolu\nDo probówki odmierzyć około 0,5 cm³ preparatu, dodać 3 cm³ roztworu wodorotlenku sodu o stężeniu 0,1 mol/dm³, a następnie 4 cm³ roztworu jodu o stężeniu 0,05 mol/dm³. W czasie do 30 minut wytrąca się żółty osad, który potwierdza obecność etanolu w badanym preparacie.\n4. Zawartość\nKwas salicylowy (C₇H₆O₃): od 1,9% (m/m) do 2,1% (m/m)\nDo kolby stożkowej odważyć około 10 g preparatu z dokładnością do 0,001 g, dodać 20 cm³ wody destylowanej oraz 2-3 krople roztworu czerwieni metylowej i wymieszać zawartość. Miareczkować niezwłocznie roztworem wodorotlenku sodu o stężeniu 0,1 mol/dm³ do zmiany zabarwienia na kolor żółty.\nC = 0,0138 · V / m · 100%\n- m – masa odważonego preparatu [g]\n- V – objętość roztworu wodorotlenku sodu zużyta w trakcie miareczkowania [cm³]\nZa wynik końcowy należy przyjąć średnią arytmetyczną z co najmniej dwóch nie różniących się o więcej niż 0,05% wyników oznaczeń.'}],
+ 'kroki': [
+  K('wlasciwosci', 'Oceniono właściwości: bezbarwna, przezroczysta ciecz o charakterystycznym zapachu etanolu.', 'ocen|sprawdz|ogląd|obejrz|opisz|wącham|zapach|wygląd|właściwoś;preparat|zapach|wygląd|barw|przezrocz|ciecz|spirytus|właściwoś', 'Oceń wygląd i zapach preparatu (określenia z monografii).', 'Tabela 1: wygląd i zapach – użyj określeń z opisu preparatu.', 'oceniam wygląd i zapach preparatu', 'zlewka', 'siegnij', [], wykl='probówk|jod|naoh'),
+  K('tozsamosc', 'W probówce: 0,5 cm³ preparatu + 3 cm³ NaOH 0,1 mol/dm³ + 4 cm³ jodu 0,05 mol/dm³ – wytrącił się żółty osad (jodoform).', 'probówk|tożsamoś|osad|jodoform|jod;preparat|naoh|wodorotlen|jod|etanol|0.5|spirytus', 'Do probówki odmierz 0,5 cm³ preparatu, dodaj 3 cm³ NaOH 0,1 mol/dm³ i 4 cm³ jodu 0,05 mol/dm³ – obserwuj żółty osad.', 'Próba jodoformowa: etanol z jodem w środowisku zasadowym daje żółty osad CHI₃.', 'do probówki odmierzam 0,5 cm3 preparatu, dodaję NaOH i roztwór jodu', 'probowki', 'pipetowanie', [], True, wykl='kolb|miareczk', stan={'probowki': '#f1d36b'}),
+  WAGA_ON(),
+  K('odwaz', 'Do kolby stożkowej odważono ok. 10 g preparatu z dokładnością do 0,001 g.', 'odważ|naważ|zważ|ważę|waż;preparat|10|spirytus|próbk|kolb', 'Odważ do kolby stożkowej ok. 10 g preparatu z dokładnością 0,001 g.', 'Masa m jest w mianowniku wzoru.', 'odważam 10 g preparatu do kolby stożkowej', 'waga', 'wazenie', ['waga'], True, wykl='probówk', stan={'kolba': 'bezbarwny'}),
+  K('woda', 'Dodano 20 cm³ wody destylowanej i 2–3 krople czerwieni metylowej, wymieszano – roztwór czerwony.', 'dodaj|dodaję|wlej|nalej|odmierz|kropl;wod|czerwien|czerwieni|metyl|wskaźnik', 'Dodaj 20 cm³ wody destylowanej i 2–3 krople czerwieni metylowej, wymieszaj.', 'Czerwień metylowa: czerwona w środowisku kwasowym, żółta po zobojętnieniu kwasu salicylowego.', 'dodaję 20 cm3 wody i 3 krople czerwieni metylowej', 'kolba', 'pipetowanie', ['odwaz'], True, wykl='probówk|jod|naoh', stan={'kolba': 'czerwony'}),
+  *zestaw('NaOH 0,1 mol/dm³'),
+  K('miareczkuj', 'Niezwłocznie miareczkowano NaOH do zmiany zabarwienia na żółte.', 'miareczk|titruj|titrac', 'Miareczkuj niezwłocznie NaOH 0,1 mol/dm³ do zmiany barwy na żółtą.', 'C₇H₆O₃ + NaOH → C₇H₅O₃Na + H₂O; „niezwłocznie”, bo etanol paruje, a CO₂ z powietrza zafałszowałby wynik.', 'miareczkuję NaOH do żółtej barwy', 'statyw', 'miareczkowanie', ['zglos', 'woda'], True, wykl='zestaw|montuj|powtórz|drug|trzec|kolejn|jeszcze|ponown', stan={'kolba': 'zolty', 'biuretaPoziom': 0.6, 'kolbaMiejsce': 'biureta'}),
+  W('odczyt', 'odczytuję objętość z biurety', wymaga=['miareczkuj']),
+  K('powtorz', 'Przeprowadzono trzy miareczkowania (trzy odważki).', 'powtórz|powtarz|ponown|jeszcze|kolejn|drug|trzec|trzy|trzykrot|równoleg|następn', 'Przeprowadź jeszcze dwa miareczkowania z nowymi odważkami.', 'Wynik to średnia z co najmniej dwóch oznaczeń różniących się najwyżej o 0,05%.', 'powtarzam oznaczenie jeszcze dwa razy', 'kolba', 'pipetowanie', ['odczyt'], True, stan={'kolby': 3}),
+  *porzadki(['powtorz', 'tozsamosc', 'wlasciwosci']),
+ ],
+ 'bledy': BLEDY,
+ 'scena': {'titrant': ['NaOH', '0,1 mol/dm³'], 'wskaznik': ['czerwień', 'metylowa'], 'masaWagi': 'm1', 'odczytBiureta': 'v1', 'kartaPo': 'odczyt', 'wyposazenie': ['probowki']},
+ 'karta': {
+  'tytul': 'Karta – spirytus salicylowy (zadanie 02)',
+  'losuj': [{'id': 'c', 'od': 1.82, 'do': 2.18}] + [{'id': f'm{i}', 'od': 9.9, 'do': 10.1, 'miejsca': 3} for i in (1, 2, 3)] + [{'id': f'v{i}', 'wzor': f'c*m{i}/(0.0138*100)', 'szum': 0.03, 'krok': 0.05, 'miejsca': 2} for i in (1, 2, 3)],
+  'odczyty': [waga(f'm{i}', f'Waga – odważka {i}', 3) for i in (1, 2, 3)] + [biur(f'v{i}', f'Biureta – miareczkowanie {i}') for i in (1, 2, 3)] + [info('Tożsamość', 'w probówce wytrącił się żółty osad'), info('Wymaganie FP', 'kwas salicylowy 1,9–2,1% (m/m)')],
+  'sekcje': [
+   {'tytul': 'Tabela 1. Ocena właściwości i wyniki badania tożsamości preparatu Spirytus salicylowy', 'opis': 'Użyj określeń podanych w opisie preparatu i właściwościach.', 'pola': [pole('wyglad', 'Wygląd:', szer='max'), pole('zapach', 'Zapach:', szer='max'), pole('toz', 'Tożsamość (Stwierdzam obecność / Nie stwierdzam obecności) etanolu w badanym preparacie:', szer='dl')]},
+   {'tytul': 'Tabela 2. Wyniki oznaczenia zawartości procentowej (m/m) kwasu salicylowego w preparacie', 'opis': 'Masy z dokładnością do 0,001 g; C₁–C₃ do 0,01; średnia do 0,1.', 'pola': [pole('m1', 'm₁ =', 'g', 'kr'), pole('v1', 'V₁ =', 'cm³', 'kr'), pole('m2', 'm₂ =', 'g', 'kr'), pole('v2', 'V₂ =', 'cm³', 'kr'), pole('m3', 'm₃ =', 'g', 'kr'), pole('v3', 'V₃ =', 'cm³', 'kr'), pole('c1', 'C₁ =', '%', 'kr'), pole('c2', 'C₂ =', '%', 'kr'), pole('c3', 'C₃ =', '%', 'kr'), pole('csr', 'C (średnia) =', '% (m/m)', 'kr'), pole('wniosek', 'Badany preparat (spełnia / nie spełnia) wymagania pod względem zawartości kwasu salicylowego:', szer='dl')]},
+   tab_sprzet('Tabela 3. Wykaz sprzętu laboratoryjnego użytego do oznaczenia zawartości kwasu salicylowego', '', [('Sprzęt miarowy wraz z pojemnością w cm³', 'sm'), ('Sprzęt pomocniczy', 'sp')], 8)],
+  'kryteria': [
+   kr('Wygląd: bezbarwna, przezroczysta ciecz', 'Określenia z monografii.', tekst('wyglad', 'bezbarw'), tekst('wyglad', 'przezrocz')),
+   kr('Zapach: charakterystyczny zapach etanolu', '', tekst('zapach', 'etanol', 'alkohol')),
+   kr('Tożsamość: stwierdzam obecność etanolu', 'Żółty osad jodoformu potwierdza etanol.', {'typ': 'wybor', 'pole': 'toz', 'wzor': '1', 'tak': ['stwierdzam obecno'], 'nie': ['nie stwierdzam']}),
+   kr('Masy odważek z dokładnością do 0,001 g', 'Przepisz z wagi.', *[liczba(f'm{i}', f'm{i}', 0.0005) for i in (1, 2, 3)], *[miejsca(f'm{i}', 3) for i in (1, 2, 3)]),
+   kr('Objętości NaOH zgodne z odczytem', 'Dolny menisk.', *[liczba(f'v{i}', f'v{i}', 0.05) for i in (1, 2, 3)]),
+   kr('C₁, C₂, C₃ obliczone z dokładnością do 0,01', 'C = 0,0138 · V / m · 100%.', *[liczba(f'c{i}', f'0.0138*$v{i}/$m{i}*100', 0.006) for i in (1, 2, 3)], *[miejsca(f'c{i}', 2) for i in (1, 2, 3)], pokaz=('0.0138*$v1/$m1*100', 2, '%')),
+   kr('Średnia z wyników różniących się najwyżej o 0,05%, do 0,1', '', {'typ': 'rozrzut', 'pola': ['c1', 'c2', 'c3'], 'max': 0.05}, liczba('csr', 'sr($c1,$c2,$c3)', 0.06), miejsca('csr', 1)),
+   kr('Wniosek spójny z wynikiem (1,9–2,1%)', '', {'typ': 'wybor', 'pole': 'wniosek', 'wzor': 'min($csr-1.9,2.1-$csr)+0.000001', 'tak': ['spełnia'], 'nie': ['nie spełnia']}),
+   kr('Sprzęt miarowy: biureta i cylinder miarowy 25 cm³ (20 cm³ wody)', 'Z pojemnością.', ls(kol('sm', 8), ['biuret'], 1), wz(['cylind'], ['25'], wiersze('sm', n=8))),
+   kr('Sprzęt pomocniczy – co najmniej 4 z: waga, kolba stożkowa, statyw, łapa, lejek, wkraplacz, tryskawka, łącznik', '', ls(kol('sp', 8), ['wag', 'kolb', 'statyw', 'łap', 'lejek', 'wkrapla', 'tryskawk', 'łącznik'], 4)),
+  ]},
+}
+zapisz('31-spirytus-salicylowy.json', P)
+
+# ───────────────────────── 32. Cynk – nastawianie miana EDTA na ZnO – CHM.04 czerwiec 2026, zadanie 02 (z zasad oceniania CKE)
+P = {
+ 'id': '32-cynk-miano-edta', 'tytul': 'Cynk w próbce – miano EDTA na ZnO', 'zrodlo': 'CHM.04 – czerwiec 2026, zadanie 02', 'metoda': 'Kompleksometria – nastawianie miana EDTA na tlenek cynku, oznaczanie cynku (czerń eriochromowa T)', 'czasMinut': 180,
+ 'protokol': [
+  {'tytul': 'Zadanie egzaminacyjne', 'tresc': 'Korzystając z zamieszczonych w arkuszu egzaminacyjnym procedur, wykonaj nastawianie miana roztworu EDTA na tlenek cynku oraz oznaczenie zawartości cynku w próbce do badań metodą miareczkowania kompleksometrycznego.\nZ magazynu sprzętu laboratoryjnego i odczynników chemicznych pobierz i wyłóż na stanowisko pracy tylko niezbędny do przygotowania roztworu cynku sprzęt laboratoryjny i odczynniki chemiczne.\nZgłoś przewodniczącemu Zespołu Nadzorującego (PZN), przez podniesienie ręki, gotowość do oceny przygotowanego stanowiska pracy do sporządzenia roztworu cynku.\nPrzygotuj roztwór cynku. Następnie dobierz z magazynu sprzęt laboratoryjny oraz odczynniki chemiczne i wykonaj nastawianie miana roztworu EDTA oraz oznaczenie zawartości cynku w próbce do badań.\nOtrzymane wyniki i obliczenia zapisz w tabelach 1 i 2.\nPodczas wykonywania prac analitycznych pamiętaj o zasadach organizacji pracy, przepisach bhp i ppoż. Uporządkuj stanowisko po zakończeniu pracy. Mieszaniny poreakcyjne przelej do pojemnika na odpady ciekłe. Niewykorzystane odczynniki, próbkę i wodę destylowaną pozostaw na stanowisku.\nW razie potrzeby możesz dobrać na każdym etapie pracy sprzęt i odczynniki z magazynu.\nCzas przeznaczony na wykonanie zadania wynosi 180 minut.\nOcenie będą podlegać 4 rezultaty:\n- stanowisko pracy przygotowane do sporządzenia roztworu cynku,\n- dokumentacja z nastawiania miana roztworu EDTA – tabela 1,\n- dokumentacja z oznaczania zawartości cynku – tabela 2,\n- uporządkowane stanowisko po zakończeniu prac analitycznych\noraz przebieg przygotowania roztworu cynku i oznaczenia zawartości cynku w próbce do badań.'},
+  {'tytul': 'Procedura', 'tresc': 'Procedura 1. Nastawianie miana roztworu EDTA na tlenek cynku\nPrzygotowanie roztworu cynku\nOdważyć w naczynku wagowym około 0,120 g tlenku cynku. Przenieść ilościowo do kolby miarowej o pojemności 100 cm³, dodać 5 cm³ roztworu kwasu solnego o stężeniu 2 mol/dm³, poczekać do rozpuszczenia osadu i dopełnić wodą destylowaną do kreski. Kolbę zamknąć korkiem i wymieszać zawartość.\nWykonanie nastawiania miana roztworu EDTA\nDo kolby stożkowej odmierzyć pipetą jednomiarową 25 cm³ roztworu cynku. Następnie dodawać kroplami bufor amonowy do momentu, aż rozpuści się przejściowo powstały osad wodorotlenku cynku. Dodać jeszcze 0,5 cm³ nadmiaru buforu amonowego oraz 75 cm³ wody destylowanej i szczyptę czerni eriochromowej T. Roztwór powinien zabarwić się na fioletowo. Tak przygotowany roztwór miareczkować nastawianym roztworem EDTA do zmiany zabarwienia na granatowy (niebieski).\nOznaczenie wykonać co najmniej dwa razy.\nZa wynik miareczkowania należy przyjąć średnią arytmetyczną (VEDTA) z dwóch wyników miareczkowania, nieróżniących się między sobą o więcej niż 0,2 cm³ użytego do miareczkowania roztworu.\nCEDTA = mZnO / (VEDTA · MZnO · 4)\n- mZnO – masa odważki ZnO [g]\n- VEDTA – średnia objętość EDTA [dm³]\n- MZnO – masa molowa ZnO [81,37 g/mol]\n- 4 – współmierność kolby miarowej i pipety\nUwaga. Na etykiecie roztworu EDTA należy zapisać wartość wyznaczonego stężenia molowego. Roztwór wykorzystać jako titrant do oznaczenia zawartości cynku w próbce do badań.\nProcedura 2. Oznaczanie zawartości cynku w próbce do badań\nDo kolby stożkowej odmierzyć pipetą jednomiarową 20 cm³ roztworu z próbki do badań. Następnie dodawać kroplami bufor amonowy do momentu, aż rozpuści się przejściowo powstały osad wodorotlenku cynku. Dodać jeszcze 0,5 cm³ nadmiaru buforu amonowego oraz 75 cm³ wody destylowanej i szczyptę czerni eriochromowej T. Roztwór powinien zabarwić się na fioletowo. Tak przygotowany roztwór miareczkować roztworem EDTA do zmiany zabarwienia na granatowy (niebieski).\nOznaczenie wykonać co najmniej dwa razy.\nmZn = CEDTA · VEDTA · MZn · 10\n- MZn – masa molowa cynku [65,37 g/mol]\n- 10 – współmierność kolby miarowej i pipety'},
+  {'tytul': 'Wyciąg z kart charakterystyki', 'tresc': 'Tlenek cynku cz.d.a. – NIEBEZPIECZEŃSTWO. H410 Działa bardzo toksycznie na organizmy wodne. Gogle, odzież ochronna, rękawice.\nKwas solny 2 mol/dm³ – NIEBEZPIECZEŃSTWO. H290, H318 Powoduje poważne uszkodzenia oczu.\nBufor amonowy pH=10 – UWAGA. H315, H319, H335 Może powodować podrażnienie dróg oddechowych.\nCzerń eriochromowa T (mieszanina z NaCl) i EDTA (< 10%) – nie są sklasyfikowane jako niebezpieczne.'}],
+ 'kroki': [
+  K('stanowisko', 'Na stanowisku przygotowano: ZnO, HCl 2 mol/dm³, wodę destylowaną, naczynko wagowe, łyżkę, kolbę miarową 100 cm³ z korkiem, pipetę wielomiarową 5 cm³, gruszkę, zlewkę/tryskawkę, lejek.', 'przygotuj|przygotow|wyłóż|wykład|pobier|ustaw|skompletuj;stanowisk|sprzęt|odczynnik', 'Przygotuj stanowisko do sporządzenia roztworu cynku: ZnO, HCl 2 mol/dm³, woda, naczynko, łyżka, kolba miarowa 100 cm³, pipeta 5 cm³, gruszka, tryskawka, lejek.', 'Rezultat 1 – ocenia się zaraz po podniesieniu ręki.', 'przygotowuję stanowisko do sporządzenia roztworu cynku', 'stol', 'siegnij', []),
+  K('zglos1', 'Zgłoszono gotowość do oceny stanowiska.', 'zgłoś|zgłasz|podnieś|podnos|gotowoś;stanowisk', 'Zgłoś gotowość do oceny stanowiska.', 'Stanowisko ocenia się bezpośrednio po podniesieniu ręki.', 'zgłaszam gotowość do oceny stanowiska', 'stol', 'reka', ['stanowisko']),
+  WAGA_ON(),
+  K('odwaz', 'W naczynku wagowym odważono ok. 0,120 g tlenku cynku (do 0,001 g).', 'odważ|naważ|zważ|ważę|waż;zno|tlenek|tlenku|cynk|0.12|0,120', 'Odważ w naczynku wagowym ok. 0,120 g ZnO z dokładnością do 0,001 g.', 'Przebieg 1.1: odważył w naczynku wagowym zgodnie z zasadami ważenia.', 'odważam 0,120 g tlenku cynku w naczynku wagowym', 'waga', 'wazenie', ['waga', 'zglos1'], True),
+  K('roztworz', 'Odważkę przeniesiono do kolby miarowej 100 cm³ i roztworzono w 5 cm³ HCl 2 mol/dm³.', 'przenieś|przenoś|przesyp|roztwórz|roztworz|rozpuść|rozpuszcz|dodaj;kolb|miarow|hcl|kwas', 'Przenieś odważkę do kolby miarowej 100 cm³ i roztwórz w 5 cm³ HCl 2 mol/dm³.', 'ZnO + 2HCl → ZnCl₂ + H₂O.', 'przenoszę odważkę do kolby miarowej i roztwarzam w kwasie solnym', 'miarowa', 'przelewanie', ['odwaz'], True, wykl='kresk|uzupełn'),
+  K('kreska', 'Kolbę uzupełniono wodą do kreski, zamknięto korkiem i wymieszano.', 'uzupełn|dopełn|dolew|dolej|zamknij|zamknąć|zamyk;kresk|miarow|wod|kork|kolb', 'Uzupełnij kolbę wodą do kreski, zamknij korkiem i wymieszaj.', 'Przebieg 1.4.', 'uzupełniam kolbę wodą do kreski, zamykam i mieszam', 'miarowa', 'przelewanie', ['roztworz']),
+  *zestaw('EDTA'),
+  K('miano', 'Nastawiono miano EDTA: 25 cm³ roztworu cynku, bufor amonowy, czerń eriochromowa T, dwa miareczkowania do barwy granatowej.', 'miano|nastaw|mianowan|25 cm|roztwor cynku|roztworu cynku', 'Nastaw miano EDTA: 25 cm³ roztworu cynku, bufor amonowy, czerń ET, miareczkuj do barwy granatowej – dwa razy.', 'Etap nie jest punktowany w przebiegu, ale jego wyniki idą do tabeli 1.', 'nastawiam miano EDTA na roztwór cynku, dwa miareczkowania', 'statyw', 'miareczkowanie', ['kreska', 'zglos'], True, stan={'kolba': 'niebieski', 'biuretaPoziom': 0.5, 'kolbaMiejsce': 'biureta'}),
+  K('etykieta', 'Na etykiecie roztworu EDTA zapisano wyznaczone stężenie molowe.', 'zapisz|zapis|opisz|opisuj|wpisz|wpisuj|oznacz|naklej;etykiet|stężen|edta|miano', 'Zapisz na etykiecie roztworu EDTA wyznaczone stężenie molowe.', 'Ten roztwór jest titrantem w oznaczaniu cynku – musi mieć zapisane stężenie.', 'zapisuję na etykiecie EDTA wyznaczone stężenie', 'stol', 'siegnij', ['miano']),
+  K('pipeta', 'Do kolby stożkowej odpipetowano pipetą jednomiarową 20 cm³ „próbki do badań” (gruszką).', PIPETA + ';20|próbk|badań', 'Odpipetuj pipetą jednomiarową 20 cm³ „próbki do badań” do kolby stożkowej, używając gruszki.', 'Przebieg 2.1.', 'odpipetowuję 20 cm3 próbki do badań gruszką do kolby stożkowej', 'kolba', 'pipetowanie', ['miano'], True, wykl='25|miano|cynku|bufor', stan={'kolba': 'bezbarwny'}),
+  K('bufor', 'Kroplami dodano bufor amonowy pod włączonym dygestorium.', 'bufor|amonow', 'Dodaj kroplami bufor amonowy – pod włączonym dygestorium.', 'Przebieg 2.2 i 2.3.', 'dodaję kroplami bufor amonowy pod włączonym dygestorium', 'kolba', 'pipetowanie', ['pipeta'], True),
+  K('woda', 'Dodano wodę destylowaną cylindrem miarowym 100 cm³.', 'dodaj|dodaję|wlej|nalej|odmierz;wod|cylind', 'Dodaj wodę destylowaną cylindrem miarowym 100 cm³.', 'Przebieg 2.4.', 'dodaję wodę destylowaną cylindrem 100 cm3', 'kolba', 'przelewanie', ['bufor'], wykl='kresk|kolbę miarow|kolby miarow'),
+  K('czern', 'Dodano łyżką szczyptę czerni eriochromowej T.', 'czerń|czerni|eriochrom|wskaźnik', 'Dodaj łyżką do odczynników szczyptę czerni eriochromowej T.', 'Przebieg 2.5.', 'dodaję łyżką szczyptę czerni eriochromowej T', 'kolba', 'pipetowanie', ['woda'], True, stan={'kolba': 'fioletowy'}),
+  K('miareczkuj', 'Miareczkowano EDTA do zmiany barwy na granatową/niebieską.', 'miareczk|titruj|titrac', 'Miareczkuj EDTA do zmiany barwy na granatową/niebieską.', 'Przebieg 2.6.', 'miareczkuję EDTA do granatowej barwy', 'statyw', 'miareczkowanie', ['czern'], True, wykl='zestaw|montuj|powtórz|drug|kolejn|jeszcze|ponown|miano|nastaw', stan={'kolba': 'niebieski', 'biuretaPoziom': 0.35, 'kolbaMiejsce': 'biureta'}),
+  W('odczyt', 'odczytuję objętość z biurety', wymaga=['miareczkuj']),
+  K('powtorz', 'Wykonano drugie miareczkowanie próbki do badań.', 'powtórz|powtarz|ponown|jeszcze|kolejn|drug|dwa razy|równoleg|następn', 'Wykonaj drugie miareczkowanie próbki do badań.', 'Do wyniku potrzebne są co najmniej dwa miareczkowania.', 'powtarzam oznaczenie drugi raz', 'kolba', 'pipetowanie', ['odczyt'], True, stan={'kolby': 2}),
+  *porzadki(['powtorz']),
+ ],
+ 'bledy': BLEDY,
+ 'scena': {'titrant': ['EDTA', 'nastawiane'], 'wskaznik': ['czerń', 'eriochromowa T'], 'masaWagi': 'mzno', 'odczytBiureta': 'w1', 'kartaPo': 'odczyt', 'wyposazenie': ['miarowa']},
+ 'karta': {
+  'tytul': 'Karta – cynk, miano EDTA (zadanie 02)',
+  'losuj': [{'id': 'cedta', 'od': 0.0185, 'do': 0.0215}, {'id': 'mzno', 'od': 0.114, 'do': 0.126, 'miejsca': 3}, {'id': 'mzn', 'od': 170, 'do': 222}] +
+           [{'id': f'w{i}', 'wzor': 'mzno/(cedta*81.37*4)*1000', 'szum': 0.04, 'krok': 0.1, 'miejsca': 1} for i in (1, 2)] +
+           [{'id': f'u{i}', 'wzor': 'mzn/1000/(cedta*65.37*10)*1000', 'szum': 0.04, 'krok': 0.1, 'miejsca': 1} for i in (1, 2)],
+  'odczyty': [waga('mzno', 'Waga – odważka ZnO', 3), biur('w1', 'Biureta – miano 1'), biur('w2', 'Biureta – miano 2'), biur('u1', 'Biureta – próbka 1'), biur('u2', 'Biureta – próbka 2')],
+  'sekcje': [
+   {'tytul': 'Tabela 1. Dokumentacja z nastawiania miana roztworu EDTA', 'opis': 'cm³ do 0,1; dm³ do 0,0001; CEDTA do 0,0001 mol/dm³.', 'pola': [pole('mz', 'Masa odważki ZnO mZnO =', 'g', 'kr'), pole('w1', 'V₁ =', 'cm³', 'kr'), pole('w2', 'V₂ =', 'cm³', 'kr'), pole('wd1', 'V₁ =', 'dm³', 'kr'), pole('wd2', 'V₂ =', 'dm³', 'kr'), pole('wsr', 'VEDTA (średnia) =', 'dm³', 'kr'), pole('mmzno', 'MZnO =', 'g/mol', 'kr'), pole('wsp1', 'Współmierność kolby miarowej i pipety =', None, 'kr'), pole('c', 'CEDTA =', 'mol/dm³', 'kr')]},
+   {'tytul': 'Tabela 2. Dokumentacja z oznaczania zawartości cynku', 'pola': [pole('c2', 'Stężenie molowe roztworu EDTA CEDTA =', 'mol/dm³', 'kr'), pole('u1', 'V₁ =', 'cm³', 'kr'), pole('u2', 'V₂ =', 'cm³', 'kr'), pole('ud1', 'V₁ =', 'dm³', 'kr'), pole('ud2', 'V₂ =', 'dm³', 'kr'), pole('usr', 'VEDTA (średnia) =', 'dm³', 'kr'), pole('mmzn', 'MZn =', 'g/mol', 'kr'), pole('wsp2', 'Współmierność kolby miarowej i pipety =', None, 'kr'), pole('mg', 'Zawartość cynku mZn =', 'g', 'kr'), pole('mmg', 'Zawartość cynku mZn =', 'mg', 'kr')]}],
+  'kryteria': [
+   kr('Masa odważki ZnO z dokładnością do 0,001 g (ok. 0,120 g)', 'Rezultat 2.1–2.2.', liczba('mz', 'mzno', 0.0005), miejsca('mz', 3)),
+   kr('Miano: V₁, V₂ w cm³ (do 0,1) i w dm³ (do 0,0001)', 'Rezultat 2.3–2.5.', liczba('w1', 'w1', 0.05), liczba('w2', 'w2', 0.05), liczba('wd1', '$w1/1000', 0.00006), liczba('wd2', '$w2/1000', 0.00006), miejsca('w1', 1), miejsca('wd1', 4)),
+   kr('VEDTA – średnia z wyników różniących się najwyżej o 0,2 cm³', 'Rezultat 2.6.', {'typ': 'rozrzut', 'pola': ['w1', 'w2'], 'max': 0.2}, liczba('wsr', 'sr($wd1,$wd2)', 0.00006)),
+   kr('MZnO = 81,37 g/mol i współmierność 4', 'Rezultat 2.7–2.8.', liczba('mmzno', '81.37', 0.005), liczba('wsp1', '4', 0.01)),
+   kr('CEDTA = mZnO / (VEDTA · MZnO · 4), do 0,0001', 'Rezultat 2.9–2.10.', liczba('c', '$mz/($wsr*81.37*4)', 0.00011), miejsca('c', 4), pokaz=('$mz/($wsr*81.37*4)', 4, ' mol/dm³')),
+   kr('Tabela 2: stężenie EDTA przepisane z tabeli 1', 'To samo CEDTA, które wyznaczyłaś.', liczba('c2', '$c', 0.00006)),
+   kr('Oznaczanie: V₁, V₂ w cm³ i dm³', 'Rezultat 3.1–3.3.', liczba('u1', 'u1', 0.05), liczba('u2', 'u2', 0.05), liczba('ud1', '$u1/1000', 0.00006), liczba('ud2', '$u2/1000', 0.00006), miejsca('u1', 1), miejsca('ud1', 4)),
+   kr('VEDTA – średnia (różnica ≤ 0,2 cm³)', 'Rezultat 3.4.', {'typ': 'rozrzut', 'pola': ['u1', 'u2'], 'max': 0.2}, liczba('usr', 'sr($ud1,$ud2)', 0.00006)),
+   kr('MZn = 65,37 g/mol i współmierność 10', 'Rezultat 3.5–3.6.', liczba('mmzn', '65.37', 0.005), liczba('wsp2', '10', 0.01)),
+   kr('mZn = CEDTA · VEDTA · MZn · 10: w g (do 0,001) i w mg (do całości)', 'Rezultat 3.7–3.8.', liczba('mg', '$c*$usr*65.37*10', 0.0011), miejsca('mg', 3), liczba('mmg', '$mg*1000', 1.1), miejsca('mmg', 0), pokaz=('$c*$usr*65.37*10*1000', 0, ' mg')),
+  ]},
+}
+zapisz('32-cynk-miano-edta.json', P)
+print('ok 31-32')
+
 # Oryginalne arkusze CKE (strony jako obrazy w public/zasoby/arkusze/<id>/s-N.jpg) – cały arkusz z wszystkimi tabelami.
 for plik in sorted(os.listdir(KAT)):
     if not plik.endswith('.json'): continue
@@ -1832,6 +1928,19 @@ R.update({
   '5. Średnia: ({$x1|1} + {$x2|1}) / 2 = {$xsr|1}%.',
   '6. pH: ({$p1|1} + {$p2|1} + {$p3|1}) / 3 = {$psr|1}.',
   '7. Ocena: tlen {$xsr|1}% (producent 5,0–15,0%) i pH {$psr|1} (norma < 11,0) – {$wniosek}.'],
+ '31-spirytus-salicylowy': [
+  '1. Kwas salicylowy reaguje z NaOH 1 : 1 (C₇H₆O₃ + NaOH → C₇H₅O₃Na + H₂O); 1 cm³ NaOH 0,1 mol/dm³ odpowiada 0,0138 g kwasu (0,1 mmol · 138 mg/mmol).',
+  '~1 cm³ NaOH — 0,0138 g kwasu | {$v1|2} cm³ — a',
+  'a = {$v1*0.0138|4} g w odważce {$m1|3} g.',
+  '~{$m1|3} g — 100% | {$v1*0.0138|4} g — C₁',
+  'C₁ = {$c1|2}%. Tak samo: C₂ = {$c2|2}%, C₃ = {$c3|2}%.',
+  '2. Średnia (wyniki różniące się ≤ 0,05%): {$csr|1}% – wymaganie 1,9–2,1%: preparat {$wniosek}.'],
+ '32-cynk-miano-edta': [
+  '1. Miano: VEDTA = ({$wd1|4} + {$wd2|4}) / 2 = {$wsr|5} dm³. W 25 cm³ jest 1/4 odważki ZnO.',
+  'CEDTA = mZnO / (VEDTA · MZnO · 4) = {$mz|3} / ({$wsr|5} · 81,37 · 4) = {$c|4} mol/dm³.',
+  '2. Oznaczanie: VEDTA = ({$ud1|4} + {$ud2|4}) / 2 = {$usr|5} dm³. Zn²⁺ + H₂Y²⁻ → ZnY²⁻ + 2H⁺ (1 : 1).',
+  '~1 mol Zn — 65,37 g | {$c|4} · {$usr|5} mol — x',
+  'x = {$c*$usr*65.37|5} g w 20 cm³; współmierność 10: mZn = {$mg|3} g = {$mmg|0} mg.'],
  '18-woda-twardosc': [
   '1. Średnia objętość EDTA: ({$v1|2} + {$v2|2}) / 2 = {$vsr|2} cm³.',
   '2. EDTA reaguje z Ca²⁺ i Mg²⁺ w stosunku 1 : 1 (Ca²⁺ + H₂Y²⁻ → CaY²⁻ + 2H⁺). Moli EDTA = {$vsr|2} cm³ · 0,02 mmol/cm³ = {$vsr*0.02|4} mmol w 100 cm³ wody.',
@@ -1905,6 +2014,7 @@ POKAZ = {
  '27-cuso4-widmo': {'pomiary': ['A1', 'A2', 'A3', 'A4', 'A5']},
  '29-marynata-bledy': {'zobojetnij1': ['krople']},
  '30-proszek-tlen': {'ph': ['p1', 'p2', 'p3'], 'powtorz': ['m2']},
+ '31-spirytus-salicylowy': {'powtorz': ['m2', 'm3']},
 }
 for plik in sorted(os.listdir(KAT)):
     if not plik.endswith('.json'): continue

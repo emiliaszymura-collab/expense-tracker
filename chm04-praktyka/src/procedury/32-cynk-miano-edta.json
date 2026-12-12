@@ -1,0 +1,1349 @@
+{
+  "id": "32-cynk-miano-edta",
+  "tytul": "Cynk w próbce – miano EDTA na ZnO",
+  "zrodlo": "CHM.04 – czerwiec 2026, zadanie 02",
+  "metoda": "Kompleksometria – nastawianie miana EDTA na tlenek cynku, oznaczanie cynku (czerń eriochromowa T)",
+  "czasMinut": 180,
+  "protokol": [
+    {
+      "tytul": "Zadanie egzaminacyjne",
+      "tresc": "Korzystając z zamieszczonych w arkuszu egzaminacyjnym procedur, wykonaj nastawianie miana roztworu EDTA na tlenek cynku oraz oznaczenie zawartości cynku w próbce do badań metodą miareczkowania kompleksometrycznego.\nZ magazynu sprzętu laboratoryjnego i odczynników chemicznych pobierz i wyłóż na stanowisko pracy tylko niezbędny do przygotowania roztworu cynku sprzęt laboratoryjny i odczynniki chemiczne.\nZgłoś przewodniczącemu Zespołu Nadzorującego (PZN), przez podniesienie ręki, gotowość do oceny przygotowanego stanowiska pracy do sporządzenia roztworu cynku.\nPrzygotuj roztwór cynku. Następnie dobierz z magazynu sprzęt laboratoryjny oraz odczynniki chemiczne i wykonaj nastawianie miana roztworu EDTA oraz oznaczenie zawartości cynku w próbce do badań.\nOtrzymane wyniki i obliczenia zapisz w tabelach 1 i 2.\nPodczas wykonywania prac analitycznych pamiętaj o zasadach organizacji pracy, przepisach bhp i ppoż. Uporządkuj stanowisko po zakończeniu pracy. Mieszaniny poreakcyjne przelej do pojemnika na odpady ciekłe. Niewykorzystane odczynniki, próbkę i wodę destylowaną pozostaw na stanowisku.\nW razie potrzeby możesz dobrać na każdym etapie pracy sprzęt i odczynniki z magazynu.\nCzas przeznaczony na wykonanie zadania wynosi 180 minut.\nOcenie będą podlegać 4 rezultaty:\n- stanowisko pracy przygotowane do sporządzenia roztworu cynku,\n- dokumentacja z nastawiania miana roztworu EDTA – tabela 1,\n- dokumentacja z oznaczania zawartości cynku – tabela 2,\n- uporządkowane stanowisko po zakończeniu prac analitycznych\noraz przebieg przygotowania roztworu cynku i oznaczenia zawartości cynku w próbce do badań."
+    },
+    {
+      "tytul": "Procedura",
+      "tresc": "Procedura 1. Nastawianie miana roztworu EDTA na tlenek cynku\nPrzygotowanie roztworu cynku\nOdważyć w naczynku wagowym około 0,120 g tlenku cynku. Przenieść ilościowo do kolby miarowej o pojemności 100 cm³, dodać 5 cm³ roztworu kwasu solnego o stężeniu 2 mol/dm³, poczekać do rozpuszczenia osadu i dopełnić wodą destylowaną do kreski. Kolbę zamknąć korkiem i wymieszać zawartość.\nWykonanie nastawiania miana roztworu EDTA\nDo kolby stożkowej odmierzyć pipetą jednomiarową 25 cm³ roztworu cynku. Następnie dodawać kroplami bufor amonowy do momentu, aż rozpuści się przejściowo powstały osad wodorotlenku cynku. Dodać jeszcze 0,5 cm³ nadmiaru buforu amonowego oraz 75 cm³ wody destylowanej i szczyptę czerni eriochromowej T. Roztwór powinien zabarwić się na fioletowo. Tak przygotowany roztwór miareczkować nastawianym roztworem EDTA do zmiany zabarwienia na granatowy (niebieski).\nOznaczenie wykonać co najmniej dwa razy.\nZa wynik miareczkowania należy przyjąć średnią arytmetyczną (VEDTA) z dwóch wyników miareczkowania, nieróżniących się między sobą o więcej niż 0,2 cm³ użytego do miareczkowania roztworu.\nCEDTA = mZnO / (VEDTA · MZnO · 4)\n- mZnO – masa odważki ZnO [g]\n- VEDTA – średnia objętość EDTA [dm³]\n- MZnO – masa molowa ZnO [81,37 g/mol]\n- 4 – współmierność kolby miarowej i pipety\nUwaga. Na etykiecie roztworu EDTA należy zapisać wartość wyznaczonego stężenia molowego. Roztwór wykorzystać jako titrant do oznaczenia zawartości cynku w próbce do badań.\nProcedura 2. Oznaczanie zawartości cynku w próbce do badań\nDo kolby stożkowej odmierzyć pipetą jednomiarową 20 cm³ roztworu z próbki do badań. Następnie dodawać kroplami bufor amonowy do momentu, aż rozpuści się przejściowo powstały osad wodorotlenku cynku. Dodać jeszcze 0,5 cm³ nadmiaru buforu amonowego oraz 75 cm³ wody destylowanej i szczyptę czerni eriochromowej T. Roztwór powinien zabarwić się na fioletowo. Tak przygotowany roztwór miareczkować roztworem EDTA do zmiany zabarwienia na granatowy (niebieski).\nOznaczenie wykonać co najmniej dwa razy.\nmZn = CEDTA · VEDTA · MZn · 10\n- MZn – masa molowa cynku [65,37 g/mol]\n- 10 – współmierność kolby miarowej i pipety"
+    },
+    {
+      "tytul": "Wyciąg z kart charakterystyki",
+      "tresc": "Tlenek cynku cz.d.a. – NIEBEZPIECZEŃSTWO. H410 Działa bardzo toksycznie na organizmy wodne. Gogle, odzież ochronna, rękawice.\nKwas solny 2 mol/dm³ – NIEBEZPIECZEŃSTWO. H290, H318 Powoduje poważne uszkodzenia oczu.\nBufor amonowy pH=10 – UWAGA. H315, H319, H335 Może powodować podrażnienie dróg oddechowych.\nCzerń eriochromowa T (mieszanina z NaCl) i EDTA (< 10%) – nie są sklasyfikowane jako niebezpieczne."
+    }
+  ],
+  "kroki": [
+    {
+      "id": "stanowisko",
+      "opis": "Na stanowisku przygotowano: ZnO, HCl 2 mol/dm³, wodę destylowaną, naczynko wagowe, łyżkę, kolbę miarową 100 cm³ z korkiem, pipetę wielomiarową 5 cm³, gruszkę, zlewkę/tryskawkę, lejek.",
+      "wymagane": [
+        [
+          "przygotuj",
+          "przygotow",
+          "wyłóż",
+          "wykład",
+          "pobier",
+          "ustaw",
+          "skompletuj"
+        ],
+        [
+          "stanowisk",
+          "sprzęt",
+          "odczynnik"
+        ]
+      ],
+      "wymaga": [],
+      "podpowiedz": "Przygotuj stanowisko do sporządzenia roztworu cynku: ZnO, HCl 2 mol/dm³, woda, naczynko, łyżka, kolba miarowa 100 cm³, pipeta 5 cm³, gruszka, tryskawka, lejek.",
+      "dlaczego": "Rezultat 1 – ocenia się zaraz po podniesieniu ręki.",
+      "sprzet": "stol",
+      "animacja": "siegnij",
+      "przyklad": "przygotowuję stanowisko do sporządzenia roztworu cynku"
+    },
+    {
+      "id": "zglos1",
+      "opis": "Zgłoszono gotowość do oceny stanowiska.",
+      "wymagane": [
+        [
+          "zgłoś",
+          "zgłasz",
+          "podnieś",
+          "podnos",
+          "gotowoś"
+        ],
+        [
+          "stanowisk"
+        ]
+      ],
+      "wymaga": [
+        "stanowisko"
+      ],
+      "podpowiedz": "Zgłoś gotowość do oceny stanowiska.",
+      "dlaczego": "Stanowisko ocenia się bezpośrednio po podniesieniu ręki.",
+      "sprzet": "stol",
+      "animacja": "reka",
+      "przyklad": "zgłaszam gotowość do oceny stanowiska"
+    },
+    {
+      "id": "waga",
+      "opis": "Waga włączona, wypoziomowana i wytarowana.",
+      "wymagane": [
+        [
+          "włącz",
+          "wytar",
+          "tar",
+          "wyzer",
+          "zeruj",
+          "zerow",
+          "wypoziom",
+          "poziomuj",
+          "uruchom",
+          "przygotuj"
+        ],
+        [
+          "wag"
+        ]
+      ],
+      "wykluczajace": [
+        "wyłącz"
+      ],
+      "wymaga": [],
+      "podpowiedz": "Włącz wagę, sprawdź poziomicę i wytaruj ją z naczyniem.",
+      "dlaczego": "Ważenie zgodnie z zasadami: wypoziomowanie i tarowanie, inaczej masa próbki jest błędna.",
+      "sprzet": "waga",
+      "stanSceny": {
+        "waga": "wlaczona"
+      },
+      "animacja": "przycisk",
+      "przyklad": "włączam i taruję wagę"
+    },
+    {
+      "id": "odwaz",
+      "opis": "W naczynku wagowym odważono ok. 0,120 g tlenku cynku (do 0,001 g).",
+      "wymagane": [
+        [
+          "odważ",
+          "naważ",
+          "zważ",
+          "ważę",
+          "waż"
+        ],
+        [
+          "zno",
+          "tlenek",
+          "tlenku",
+          "cynk",
+          "0.12",
+          "0,120"
+        ]
+      ],
+      "wymaga": [
+        "waga",
+        "zglos1"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Odważ w naczynku wagowym ok. 0,120 g ZnO z dokładnością do 0,001 g.",
+      "dlaczego": "Przebieg 1.1: odważył w naczynku wagowym zgodnie z zasadami ważenia.",
+      "sprzet": "waga",
+      "animacja": "wazenie",
+      "przyklad": "odważam 0,120 g tlenku cynku w naczynku wagowym"
+    },
+    {
+      "id": "roztworz",
+      "opis": "Odważkę przeniesiono do kolby miarowej 100 cm³ i roztworzono w 5 cm³ HCl 2 mol/dm³.",
+      "wymagane": [
+        [
+          "przenieś",
+          "przenoś",
+          "przesyp",
+          "roztwórz",
+          "roztworz",
+          "rozpuść",
+          "rozpuszcz",
+          "dodaj"
+        ],
+        [
+          "kolb",
+          "miarow",
+          "hcl",
+          "kwas"
+        ]
+      ],
+      "wykluczajace": [
+        "kresk",
+        "uzupełn"
+      ],
+      "wymaga": [
+        "odwaz"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Przenieś odważkę do kolby miarowej 100 cm³ i roztwórz w 5 cm³ HCl 2 mol/dm³.",
+      "dlaczego": "ZnO + 2HCl → ZnCl₂ + H₂O.",
+      "sprzet": "miarowa",
+      "animacja": "przelewanie",
+      "przyklad": "przenoszę odważkę do kolby miarowej i roztwarzam w kwasie solnym"
+    },
+    {
+      "id": "kreska",
+      "opis": "Kolbę uzupełniono wodą do kreski, zamknięto korkiem i wymieszano.",
+      "wymagane": [
+        [
+          "uzupełn",
+          "dopełn",
+          "dolew",
+          "dolej",
+          "zamknij",
+          "zamknąć",
+          "zamyk"
+        ],
+        [
+          "kresk",
+          "miarow",
+          "wod",
+          "kork",
+          "kolb"
+        ]
+      ],
+      "wymaga": [
+        "roztworz"
+      ],
+      "podpowiedz": "Uzupełnij kolbę wodą do kreski, zamknij korkiem i wymieszaj.",
+      "dlaczego": "Przebieg 1.4.",
+      "sprzet": "miarowa",
+      "animacja": "przelewanie",
+      "przyklad": "uzupełniam kolbę wodą do kreski, zamykam i mieszam"
+    },
+    {
+      "id": "montaz",
+      "opis": "Zestaw do miareczkowania zmontowany: statyw, łapa, biureta.",
+      "wymagane": [
+        [
+          "zmont",
+          "montuj",
+          "montaż",
+          "złóż",
+          "składa",
+          "przygotow",
+          "zamocow",
+          "mocuj",
+          "ustaw",
+          "zakład",
+          "wkład",
+          "umieszcz",
+          "przykręc",
+          "zestawi",
+          "zestawiam",
+          "zestawienie"
+        ],
+        [
+          "zestaw",
+          "biuret",
+          "statyw",
+          "łap",
+          "sprzęt",
+          "sprzet",
+          "aparatur"
+        ]
+      ],
+      "wykluczajace": [
+        "rozmont",
+        "demont",
+        "zero",
+        "zera",
+        "menisk",
+        "pęcherz"
+      ],
+      "wymaga": [],
+      "podpowiedz": "Zmontuj zestaw do miareczkowania (statyw, łapa, biureta).",
+      "dlaczego": "Zmontowany zestaw jest osobnym rezultatem ocenianym po zgłoszeniu gotowości.",
+      "sprzet": "statyw",
+      "animacja": "montaz",
+      "stanSceny": {
+        "zestaw": true,
+        "lejek": true
+      },
+      "przyklad": "montuję zestaw do miareczkowania"
+    },
+    {
+      "id": "napelnij",
+      "opis": "Biureta napełniona titrantem – EDTA (przez lejek).",
+      "wymagane": [
+        [
+          "napełn",
+          "nalew",
+          "nalej",
+          "wlew",
+          "wlej",
+          "uzupełn",
+          "wypełn"
+        ],
+        [
+          "biuret"
+        ]
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Napełnij biuretę titrantem – EDTA, używając lejka.",
+      "dlaczego": "Bez titranta nie ma miareczkowania; egzaminator sprawdza, czy biureta jest napełniona.",
+      "sprzet": "statyw",
+      "animacja": "przelewanie",
+      "stanSceny": {
+        "biuretaPoziom": 0.95
+      },
+      "przyklad": "napełniam biuretę titrantem przez lejek",
+      "wymaga": [
+        "montaz"
+      ]
+    },
+    {
+      "id": "lejek",
+      "opis": "Lejek zdjęty z biurety.",
+      "wymagane": [
+        [
+          "zdejm",
+          "wyjm",
+          "usuń",
+          "ściąg",
+          "odstaw",
+          "zabier",
+          "odłóż",
+          "odkład",
+          "zdjąć",
+          "wyjąć"
+        ],
+        [
+          "lejek",
+          "lejk"
+        ]
+      ],
+      "wymaga": [
+        "napelnij"
+      ],
+      "podpowiedz": "Zdejmij lejek z biurety.",
+      "dlaczego": "Lejek pozostawiony w biurecie może dolewać krople titranta i zafałszować odczyt – miareczkuje się bez lejka.",
+      "sprzet": "statyw",
+      "stanSceny": {
+        "lejek": false
+      },
+      "animacja": "siegnij_gora",
+      "przyklad": "zdejmuję lejek z biurety"
+    },
+    {
+      "id": "pecherz",
+      "opis": "Usunięto pęcherzyk powietrza spod kranika biurety.",
+      "wymagane": [
+        [
+          "pęcherz",
+          "powietrz",
+          "odpowietrz"
+        ]
+      ],
+      "wymaga": [
+        "napelnij"
+      ],
+      "podpowiedz": "Usuń pęcherzyk powietrza spod kranika biurety (spuść trochę titranta).",
+      "dlaczego": "Pęcherz w kraniku zwiększa odczytaną objętość – kryterium: brak pęcherza powietrza w kraniku.",
+      "sprzet": "statyw",
+      "animacja": "kranik",
+      "przyklad": "usuwam pęcherzyk powietrza z kranika"
+    },
+    {
+      "id": "zero",
+      "opis": "Poziom titranta ustawiony na 0 cm³ (menisk dolny).",
+      "wymagane": [
+        [
+          "zero",
+          "zera",
+          "0",
+          "kresk",
+          "menisk",
+          "wyzer",
+          "poziom"
+        ]
+      ],
+      "wykluczajace": [
+        "wag",
+        "odczyt",
+        "objętość"
+      ],
+      "wymaga": [
+        "napelnij"
+      ],
+      "podpowiedz": "Ustaw poziom titranta na zero – dolny menisk na kresce 0.",
+      "dlaczego": "Kryteria: biureta napełniona do poziomu 0 i zachowany menisk dolny (dla roztworów bezbarwnych).",
+      "sprzet": "statyw",
+      "stanSceny": {
+        "biuretaPoziom": 1
+      },
+      "animacja": "kranik",
+      "przyklad": "ustawiam menisk na zero"
+    },
+    {
+      "id": "zglos",
+      "opis": "Zgłoszono gotowość do oceny zestawu – egzaminator sprawdza biuretę.",
+      "wymagane": [
+        [
+          "zgłoś",
+          "zgłasz",
+          "podnieś",
+          "podnos",
+          "gotowoś",
+          "zgłoszenie"
+        ]
+      ],
+      "wymaga": [
+        "napelnij",
+        "lejek",
+        "pecherz",
+        "zero"
+      ],
+      "podpowiedz": "Podnieś rękę i zgłoś gotowość do oceny zestawu do miareczkowania.",
+      "dlaczego": "Polecenie z arkusza – bez zgłoszenia egzaminator nie oceni zestawu, a to osobny rezultat.",
+      "animacja": "reka",
+      "przyklad": "zgłaszam gotowość do oceny"
+    },
+    {
+      "id": "miano",
+      "opis": "Nastawiono miano EDTA: 25 cm³ roztworu cynku, bufor amonowy, czerń eriochromowa T, dwa miareczkowania do barwy granatowej.",
+      "wymagane": [
+        [
+          "miano",
+          "nastaw",
+          "mianowan",
+          "25 cm",
+          "roztwor cynku",
+          "roztworu cynku"
+        ]
+      ],
+      "wymaga": [
+        "kreska",
+        "zglos"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Nastaw miano EDTA: 25 cm³ roztworu cynku, bufor amonowy, czerń ET, miareczkuj do barwy granatowej – dwa razy.",
+      "dlaczego": "Etap nie jest punktowany w przebiegu, ale jego wyniki idą do tabeli 1.",
+      "sprzet": "statyw",
+      "animacja": "miareczkowanie",
+      "stanSceny": {
+        "kolba": "niebieski",
+        "biuretaPoziom": 0.5,
+        "kolbaMiejsce": "biureta"
+      },
+      "przyklad": "nastawiam miano EDTA na roztwór cynku, dwa miareczkowania"
+    },
+    {
+      "id": "etykieta",
+      "opis": "Na etykiecie roztworu EDTA zapisano wyznaczone stężenie molowe.",
+      "wymagane": [
+        [
+          "zapisz",
+          "zapis",
+          "opisz",
+          "opisuj",
+          "wpisz",
+          "wpisuj",
+          "oznacz",
+          "naklej"
+        ],
+        [
+          "etykiet",
+          "stężen",
+          "edta",
+          "miano"
+        ]
+      ],
+      "wymaga": [
+        "miano"
+      ],
+      "podpowiedz": "Zapisz na etykiecie roztworu EDTA wyznaczone stężenie molowe.",
+      "dlaczego": "Ten roztwór jest titrantem w oznaczaniu cynku – musi mieć zapisane stężenie.",
+      "sprzet": "stol",
+      "animacja": "siegnij",
+      "przyklad": "zapisuję na etykiecie EDTA wyznaczone stężenie"
+    },
+    {
+      "id": "pipeta",
+      "opis": "Do kolby stożkowej odpipetowano pipetą jednomiarową 20 cm³ „próbki do badań” (gruszką).",
+      "wymagane": [
+        [
+          "pobier",
+          "pobrać",
+          "odpipet",
+          "pipetuj",
+          "pipet",
+          "odmierz",
+          "przenoś",
+          "przenieś",
+          "przenos"
+        ],
+        [
+          "20",
+          "próbk",
+          "badań"
+        ]
+      ],
+      "wykluczajace": [
+        "25",
+        "miano",
+        "cynku",
+        "bufor"
+      ],
+      "wymaga": [
+        "miano"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Odpipetuj pipetą jednomiarową 20 cm³ „próbki do badań” do kolby stożkowej, używając gruszki.",
+      "dlaczego": "Przebieg 2.1.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "stanSceny": {
+        "kolba": "bezbarwny"
+      },
+      "przyklad": "odpipetowuję 20 cm3 próbki do badań gruszką do kolby stożkowej"
+    },
+    {
+      "id": "bufor",
+      "opis": "Kroplami dodano bufor amonowy pod włączonym dygestorium.",
+      "wymagane": [
+        [
+          "bufor",
+          "amonow"
+        ]
+      ],
+      "wymaga": [
+        "pipeta"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Dodaj kroplami bufor amonowy – pod włączonym dygestorium.",
+      "dlaczego": "Przebieg 2.2 i 2.3.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "przyklad": "dodaję kroplami bufor amonowy pod włączonym dygestorium"
+    },
+    {
+      "id": "woda",
+      "opis": "Dodano wodę destylowaną cylindrem miarowym 100 cm³.",
+      "wymagane": [
+        [
+          "dodaj",
+          "dodaję",
+          "wlej",
+          "nalej",
+          "odmierz"
+        ],
+        [
+          "wod",
+          "cylind"
+        ]
+      ],
+      "wykluczajace": [
+        "kresk",
+        "kolbę miarow",
+        "kolby miarow"
+      ],
+      "wymaga": [
+        "bufor"
+      ],
+      "podpowiedz": "Dodaj wodę destylowaną cylindrem miarowym 100 cm³.",
+      "dlaczego": "Przebieg 2.4.",
+      "sprzet": "kolba",
+      "animacja": "przelewanie",
+      "przyklad": "dodaję wodę destylowaną cylindrem 100 cm3"
+    },
+    {
+      "id": "czern",
+      "opis": "Dodano łyżką szczyptę czerni eriochromowej T.",
+      "wymagane": [
+        [
+          "czerń",
+          "czerni",
+          "eriochrom",
+          "wskaźnik"
+        ]
+      ],
+      "wymaga": [
+        "woda"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Dodaj łyżką do odczynników szczyptę czerni eriochromowej T.",
+      "dlaczego": "Przebieg 2.5.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "stanSceny": {
+        "kolba": "fioletowy"
+      },
+      "przyklad": "dodaję łyżką szczyptę czerni eriochromowej T"
+    },
+    {
+      "id": "miareczkuj",
+      "opis": "Miareczkowano EDTA do zmiany barwy na granatową/niebieską.",
+      "wymagane": [
+        [
+          "miareczk",
+          "titruj",
+          "titrac"
+        ]
+      ],
+      "wykluczajace": [
+        "zestaw",
+        "montuj",
+        "powtórz",
+        "drug",
+        "kolejn",
+        "jeszcze",
+        "ponown",
+        "miano",
+        "nastaw"
+      ],
+      "wymaga": [
+        "czern"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Miareczkuj EDTA do zmiany barwy na granatową/niebieską.",
+      "dlaczego": "Przebieg 2.6.",
+      "sprzet": "statyw",
+      "animacja": "miareczkowanie",
+      "stanSceny": {
+        "kolba": "niebieski",
+        "biuretaPoziom": 0.35,
+        "kolbaMiejsce": "biureta"
+      },
+      "przyklad": "miareczkuję EDTA do granatowej barwy"
+    },
+    {
+      "id": "odczyt",
+      "opis": "Odczytano i zapisano objętość zużytego titranta (V₁).",
+      "wymagane": [
+        [
+          "odczyt",
+          "zapis",
+          "notuj",
+          "spisuj",
+          "sprawdz",
+          "patrz"
+        ],
+        [
+          "objętoś",
+          "biuret",
+          "wynik",
+          "cm3",
+          "ml",
+          "menisk",
+          "zużyt",
+          "v1"
+        ]
+      ],
+      "wykluczajace": [
+        "pęcherz",
+        "powietrz",
+        "wag",
+        "papier",
+        "ph"
+      ],
+      "wymaga": [
+        "miareczkuj"
+      ],
+      "podpowiedz": "Odczytaj z biurety objętość zużytego titranta (dolny menisk) i zapisz ją.",
+      "dlaczego": "Objętość V jest podstawą obliczeń – w tabeli zapisuje się ją w cm³ i przelicza na dm³.",
+      "sprzet": "statyw",
+      "animacja": "odczyt",
+      "przyklad": "odczytuję objętość z biurety"
+    },
+    {
+      "id": "powtorz",
+      "opis": "Wykonano drugie miareczkowanie próbki do badań.",
+      "wymagane": [
+        [
+          "powtórz",
+          "powtarz",
+          "ponown",
+          "jeszcze",
+          "kolejn",
+          "drug",
+          "dwa razy",
+          "równoleg",
+          "następn"
+        ]
+      ],
+      "wymaga": [
+        "odczyt"
+      ],
+      "wymagaBhp": true,
+      "podpowiedz": "Wykonaj drugie miareczkowanie próbki do badań.",
+      "dlaczego": "Do wyniku potrzebne są co najmniej dwa miareczkowania.",
+      "sprzet": "kolba",
+      "animacja": "pipetowanie",
+      "stanSceny": {
+        "kolby": 2
+      },
+      "przyklad": "powtarzam oznaczenie drugi raz"
+    },
+    {
+      "id": "odpady",
+      "opis": "Mieszaniny poreakcyjne przelane do pojemnika na odpady ciekłe.",
+      "wymagane": [
+        [
+          "przelej",
+          "przelew",
+          "wylej",
+          "wylew",
+          "zlej",
+          "zlewam",
+          "utyliz",
+          "wyrzuć",
+          "opróżn",
+          "odpad",
+          "pojemnik"
+        ],
+        [
+          "odpad",
+          "pojemnik",
+          "utyliz",
+          "butelk",
+          "mieszanin",
+          "poreakcyj",
+          "roztwor",
+          "resztk",
+          "zawartoś"
+        ]
+      ],
+      "wymaga": [
+        "powtorz"
+      ],
+      "podpowiedz": "Przelej mieszaniny poreakcyjne do pojemnika na odpady ciekłe.",
+      "dlaczego": "Kryterium porządkowania: mieszaniny poreakcyjne w pojemniku na odpady ciekłe do utylizacji – nigdy do zlewu.",
+      "sprzet": "odpady",
+      "animacja": "przelewanie",
+      "stanSceny": {
+        "kolba": "pusta",
+        "zlewka": "pusta",
+        "kolby": 1,
+        "papierek": "brak",
+        "kolbaMiejsce": "stol"
+      },
+      "przyklad": "przelewam mieszaniny poreakcyjne do pojemnika na odpady ciekłe"
+    },
+    {
+      "id": "rozmontuj",
+      "opis": "Zestaw do miareczkowania rozmontowany.",
+      "wymagane": [
+        [
+          "rozmont",
+          "zdemont",
+          "demont",
+          "rozkręć",
+          "rozłóż",
+          "rozbier",
+          "rozebr",
+          "rozkład"
+        ],
+        [
+          "zestaw",
+          "biuret",
+          "statyw"
+        ]
+      ],
+      "wymaga": [
+        "powtorz"
+      ],
+      "podpowiedz": "Rozmontuj zestaw do miareczkowania (resztę titranta z biurety też do odpadów).",
+      "dlaczego": "Kryterium porządkowania: zestaw do miareczkowania rozmontowany.",
+      "sprzet": "statyw",
+      "stanSceny": {
+        "zestaw": false,
+        "biuretaPoziom": 0
+      },
+      "animacja": "montaz",
+      "przyklad": "rozmontowuję zestaw do miareczkowania"
+    },
+    {
+      "id": "myj",
+      "opis": "Szkło laboratoryjne umyte.",
+      "wymagane": [
+        [
+          "umyj",
+          "myj",
+          "myję",
+          "myci",
+          "wypłucz",
+          "wypłuk",
+          "opłucz",
+          "płucz",
+          "płucz"
+        ],
+        [
+          "szkł",
+          "kolb",
+          "zlewk",
+          "biuret",
+          "naczy",
+          "sprzęt",
+          "cylind",
+          "pipet"
+        ]
+      ],
+      "wymaga": [
+        "odpady"
+      ],
+      "podpowiedz": "Umyj szkło laboratoryjne.",
+      "dlaczego": "Kryterium porządkowania: szkło laboratoryjne pozostawione czyste.",
+      "sprzet": "zlew",
+      "animacja": "mycie",
+      "przyklad": "myję szkło laboratoryjne"
+    },
+    {
+      "id": "wylacz_wage",
+      "opis": "Waga wyłączona.",
+      "wymagane": [
+        [
+          "=wyłącz",
+          "=odłącz"
+        ],
+        [
+          "wag"
+        ]
+      ],
+      "wymaga": [
+        "powtorz"
+      ],
+      "podpowiedz": "Wyłącz wagę.",
+      "dlaczego": "Kryterium porządkowania: waga wyłączona.",
+      "sprzet": "waga",
+      "stanSceny": {
+        "waga": "wylaczona"
+      },
+      "animacja": "przycisk",
+      "przyklad": "wyłączam wagę"
+    },
+    {
+      "id": "stol",
+      "opis": "Stół roboczy czysty i suchy.",
+      "wymagane": [
+        [
+          "wytrz",
+          "wycier",
+          "ścier",
+          "przecier",
+          "posprząt",
+          "sprząt",
+          "uporządk",
+          "osusz",
+          "wysusz",
+          "przetrz",
+          "przetar",
+          "porządk",
+          "umyj",
+          "myj",
+          "czyść",
+          "czyszcz"
+        ],
+        [
+          "stół",
+          "stol",
+          "stanowisk",
+          "blat"
+        ]
+      ],
+      "wymaga": [
+        "myj",
+        "rozmontuj",
+        "wylacz_wage"
+      ],
+      "podpowiedz": "Wytrzyj stół i zostaw stanowisko czyste i suche.",
+      "dlaczego": "Kryterium porządkowania: stół roboczy pozostawiony czysty i suchy.",
+      "sprzet": "stol",
+      "animacja": "mycie",
+      "przyklad": "wycieram stół"
+    }
+  ],
+  "bledy": [
+    {
+      "slowa": [
+        "zlew"
+      ],
+      "wykluczajace": [
+        "zlewk",
+        "zlewc",
+        "zlewek",
+        "zlewam",
+        "zlewać",
+        "odpad",
+        "pojemnik",
+        "myj",
+        "myję",
+        "umyj",
+        "płucz",
+        "wypłucz",
+        "mycie"
+      ],
+      "dokladnie": true,
+      "komunikat": "Mieszanin poreakcyjnych nie wylewa się do zlewu – na egzaminie przelewasz je do pojemnika na odpady ciekłe."
+    },
+    {
+      "slowa": [
+        "kanaliz"
+      ],
+      "komunikat": "Odczynników nie wylewa się do kanalizacji – tylko do pojemnika na odpady ciekłe."
+    },
+    {
+      "slowa": [
+        "ustami"
+      ],
+      "dokladnie": true,
+      "komunikat": "Nigdy nie pipetuje się ustami – zawsze gruszka lub pompka do pipet."
+    }
+  ],
+  "scena": {
+    "titrant": [
+      "EDTA",
+      "nastawiane"
+    ],
+    "wskaznik": [
+      "czerń",
+      "eriochromowa T"
+    ],
+    "masaWagi": "mzno",
+    "odczytBiureta": "w1",
+    "kartaPo": "odczyt",
+    "wyposazenie": [
+      "miarowa"
+    ]
+  },
+  "karta": {
+    "tytul": "Karta – cynk, miano EDTA (zadanie 02)",
+    "losuj": [
+      {
+        "id": "cedta",
+        "od": 0.0185,
+        "do": 0.0215
+      },
+      {
+        "id": "mzno",
+        "od": 0.114,
+        "do": 0.126,
+        "miejsca": 3
+      },
+      {
+        "id": "mzn",
+        "od": 170,
+        "do": 222
+      },
+      {
+        "id": "w1",
+        "wzor": "mzno/(cedta*81.37*4)*1000",
+        "szum": 0.04,
+        "krok": 0.1,
+        "miejsca": 1
+      },
+      {
+        "id": "w2",
+        "wzor": "mzno/(cedta*81.37*4)*1000",
+        "szum": 0.04,
+        "krok": 0.1,
+        "miejsca": 1
+      },
+      {
+        "id": "u1",
+        "wzor": "mzn/1000/(cedta*65.37*10)*1000",
+        "szum": 0.04,
+        "krok": 0.1,
+        "miejsca": 1
+      },
+      {
+        "id": "u2",
+        "wzor": "mzn/1000/(cedta*65.37*10)*1000",
+        "szum": 0.04,
+        "krok": 0.1,
+        "miejsca": 1
+      }
+    ],
+    "odczyty": [
+      {
+        "typ": "waga",
+        "id": "mzno",
+        "etykieta": "Waga – odważka ZnO",
+        "jednostka": "g",
+        "miejsca": 3
+      },
+      {
+        "typ": "biureta",
+        "id": "w1",
+        "etykieta": "Biureta – miano 1"
+      },
+      {
+        "typ": "biureta",
+        "id": "w2",
+        "etykieta": "Biureta – miano 2"
+      },
+      {
+        "typ": "biureta",
+        "id": "u1",
+        "etykieta": "Biureta – próbka 1"
+      },
+      {
+        "typ": "biureta",
+        "id": "u2",
+        "etykieta": "Biureta – próbka 2"
+      }
+    ],
+    "sekcje": [
+      {
+        "tytul": "Tabela 1. Dokumentacja z nastawiania miana roztworu EDTA",
+        "opis": "cm³ do 0,1; dm³ do 0,0001; CEDTA do 0,0001 mol/dm³.",
+        "pola": [
+          {
+            "id": "mz",
+            "etykieta": "Masa odważki ZnO mZnO =",
+            "szer": "kr",
+            "jednostka": "g"
+          },
+          {
+            "id": "w1",
+            "etykieta": "V₁ =",
+            "szer": "kr",
+            "jednostka": "cm³"
+          },
+          {
+            "id": "w2",
+            "etykieta": "V₂ =",
+            "szer": "kr",
+            "jednostka": "cm³"
+          },
+          {
+            "id": "wd1",
+            "etykieta": "V₁ =",
+            "szer": "kr",
+            "jednostka": "dm³"
+          },
+          {
+            "id": "wd2",
+            "etykieta": "V₂ =",
+            "szer": "kr",
+            "jednostka": "dm³"
+          },
+          {
+            "id": "wsr",
+            "etykieta": "VEDTA (średnia) =",
+            "szer": "kr",
+            "jednostka": "dm³"
+          },
+          {
+            "id": "mmzno",
+            "etykieta": "MZnO =",
+            "szer": "kr",
+            "jednostka": "g/mol"
+          },
+          {
+            "id": "wsp1",
+            "etykieta": "Współmierność kolby miarowej i pipety =",
+            "szer": "kr"
+          },
+          {
+            "id": "c",
+            "etykieta": "CEDTA =",
+            "szer": "kr",
+            "jednostka": "mol/dm³"
+          }
+        ]
+      },
+      {
+        "tytul": "Tabela 2. Dokumentacja z oznaczania zawartości cynku",
+        "pola": [
+          {
+            "id": "c2",
+            "etykieta": "Stężenie molowe roztworu EDTA CEDTA =",
+            "szer": "kr",
+            "jednostka": "mol/dm³"
+          },
+          {
+            "id": "u1",
+            "etykieta": "V₁ =",
+            "szer": "kr",
+            "jednostka": "cm³"
+          },
+          {
+            "id": "u2",
+            "etykieta": "V₂ =",
+            "szer": "kr",
+            "jednostka": "cm³"
+          },
+          {
+            "id": "ud1",
+            "etykieta": "V₁ =",
+            "szer": "kr",
+            "jednostka": "dm³"
+          },
+          {
+            "id": "ud2",
+            "etykieta": "V₂ =",
+            "szer": "kr",
+            "jednostka": "dm³"
+          },
+          {
+            "id": "usr",
+            "etykieta": "VEDTA (średnia) =",
+            "szer": "kr",
+            "jednostka": "dm³"
+          },
+          {
+            "id": "mmzn",
+            "etykieta": "MZn =",
+            "szer": "kr",
+            "jednostka": "g/mol"
+          },
+          {
+            "id": "wsp2",
+            "etykieta": "Współmierność kolby miarowej i pipety =",
+            "szer": "kr"
+          },
+          {
+            "id": "mg",
+            "etykieta": "Zawartość cynku mZn =",
+            "szer": "kr",
+            "jednostka": "g"
+          },
+          {
+            "id": "mmg",
+            "etykieta": "Zawartość cynku mZn =",
+            "szer": "kr",
+            "jednostka": "mg"
+          }
+        ]
+      }
+    ],
+    "kryteria": [
+      {
+        "opis": "Masa odważki ZnO z dokładnością do 0,001 g (ok. 0,120 g)",
+        "uwaga": "Rezultat 2.1–2.2.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "mz",
+            "wzor": "mzno",
+            "tol": 0.0005
+          },
+          {
+            "typ": "miejsca",
+            "pole": "mz",
+            "ile": 3
+          }
+        ]
+      },
+      {
+        "opis": "Miano: V₁, V₂ w cm³ (do 0,1) i w dm³ (do 0,0001)",
+        "uwaga": "Rezultat 2.3–2.5.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "w1",
+            "wzor": "w1",
+            "tol": 0.05
+          },
+          {
+            "typ": "liczba",
+            "pole": "w2",
+            "wzor": "w2",
+            "tol": 0.05
+          },
+          {
+            "typ": "liczba",
+            "pole": "wd1",
+            "wzor": "$w1/1000",
+            "tol": 6e-05
+          },
+          {
+            "typ": "liczba",
+            "pole": "wd2",
+            "wzor": "$w2/1000",
+            "tol": 6e-05
+          },
+          {
+            "typ": "miejsca",
+            "pole": "w1",
+            "ile": 1
+          },
+          {
+            "typ": "miejsca",
+            "pole": "wd1",
+            "ile": 4
+          }
+        ]
+      },
+      {
+        "opis": "VEDTA – średnia z wyników różniących się najwyżej o 0,2 cm³",
+        "uwaga": "Rezultat 2.6.",
+        "sprawdz": [
+          {
+            "typ": "rozrzut",
+            "pola": [
+              "w1",
+              "w2"
+            ],
+            "max": 0.2
+          },
+          {
+            "typ": "liczba",
+            "pole": "wsr",
+            "wzor": "sr($wd1,$wd2)",
+            "tol": 6e-05
+          }
+        ]
+      },
+      {
+        "opis": "MZnO = 81,37 g/mol i współmierność 4",
+        "uwaga": "Rezultat 2.7–2.8.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "mmzno",
+            "wzor": "81.37",
+            "tol": 0.005
+          },
+          {
+            "typ": "liczba",
+            "pole": "wsp1",
+            "wzor": "4",
+            "tol": 0.01
+          }
+        ]
+      },
+      {
+        "opis": "CEDTA = mZnO / (VEDTA · MZnO · 4), do 0,0001",
+        "uwaga": "Rezultat 2.9–2.10.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "c",
+            "wzor": "$mz/($wsr*81.37*4)",
+            "tol": 0.00011
+          },
+          {
+            "typ": "miejsca",
+            "pole": "c",
+            "ile": 4
+          }
+        ],
+        "pokaz": {
+          "wzor": "$mz/($wsr*81.37*4)",
+          "miejsca": 4,
+          "jednostka": " mol/dm³"
+        }
+      },
+      {
+        "opis": "Tabela 2: stężenie EDTA przepisane z tabeli 1",
+        "uwaga": "To samo CEDTA, które wyznaczyłaś.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "c2",
+            "wzor": "$c",
+            "tol": 6e-05
+          }
+        ]
+      },
+      {
+        "opis": "Oznaczanie: V₁, V₂ w cm³ i dm³",
+        "uwaga": "Rezultat 3.1–3.3.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "u1",
+            "wzor": "u1",
+            "tol": 0.05
+          },
+          {
+            "typ": "liczba",
+            "pole": "u2",
+            "wzor": "u2",
+            "tol": 0.05
+          },
+          {
+            "typ": "liczba",
+            "pole": "ud1",
+            "wzor": "$u1/1000",
+            "tol": 6e-05
+          },
+          {
+            "typ": "liczba",
+            "pole": "ud2",
+            "wzor": "$u2/1000",
+            "tol": 6e-05
+          },
+          {
+            "typ": "miejsca",
+            "pole": "u1",
+            "ile": 1
+          },
+          {
+            "typ": "miejsca",
+            "pole": "ud1",
+            "ile": 4
+          }
+        ]
+      },
+      {
+        "opis": "VEDTA – średnia (różnica ≤ 0,2 cm³)",
+        "uwaga": "Rezultat 3.4.",
+        "sprawdz": [
+          {
+            "typ": "rozrzut",
+            "pola": [
+              "u1",
+              "u2"
+            ],
+            "max": 0.2
+          },
+          {
+            "typ": "liczba",
+            "pole": "usr",
+            "wzor": "sr($ud1,$ud2)",
+            "tol": 6e-05
+          }
+        ]
+      },
+      {
+        "opis": "MZn = 65,37 g/mol i współmierność 10",
+        "uwaga": "Rezultat 3.5–3.6.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "mmzn",
+            "wzor": "65.37",
+            "tol": 0.005
+          },
+          {
+            "typ": "liczba",
+            "pole": "wsp2",
+            "wzor": "10",
+            "tol": 0.01
+          }
+        ]
+      },
+      {
+        "opis": "mZn = CEDTA · VEDTA · MZn · 10: w g (do 0,001) i w mg (do całości)",
+        "uwaga": "Rezultat 3.7–3.8.",
+        "sprawdz": [
+          {
+            "typ": "liczba",
+            "pole": "mg",
+            "wzor": "$c*$usr*65.37*10",
+            "tol": 0.0011
+          },
+          {
+            "typ": "miejsca",
+            "pole": "mg",
+            "ile": 3
+          },
+          {
+            "typ": "liczba",
+            "pole": "mmg",
+            "wzor": "$mg*1000",
+            "tol": 1.1
+          },
+          {
+            "typ": "miejsca",
+            "pole": "mmg",
+            "ile": 0
+          }
+        ],
+        "pokaz": {
+          "wzor": "$c*$usr*65.37*10*1000",
+          "miejsca": 0,
+          "jednostka": " mg"
+        }
+      }
+    ],
+    "rozwiazanie": [
+      "1. Miano: VEDTA = ({$wd1|4} + {$wd2|4}) / 2 = {$wsr|5} dm³. W 25 cm³ jest 1/4 odważki ZnO.",
+      "CEDTA = mZnO / (VEDTA · MZnO · 4) = {$mz|3} / ({$wsr|5} · 81,37 · 4) = {$c|4} mol/dm³.",
+      "2. Oznaczanie: VEDTA = ({$ud1|4} + {$ud2|4}) / 2 = {$usr|5} dm³. Zn²⁺ + H₂Y²⁻ → ZnY²⁻ + 2H⁺ (1 : 1).",
+      "~1 mol Zn — 65,37 g | {$c|4} · {$usr|5} mol — x",
+      "x = {$c*$usr*65.37|5} g w 20 cm³; współmierność 10: mZn = {$mg|3} g = {$mmg|0} mg."
+    ]
+  },
+  "arkuszStron": 6
+}
