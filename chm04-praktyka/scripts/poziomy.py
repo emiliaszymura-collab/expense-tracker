@@ -960,7 +960,7 @@ def odczyt_w(id, co, wymaga):
     return K(id, f'Odczytano objętość {co} zużytego do miareczkowania.', 'odczyt|zapis|notuj|sprawdz;objętoś|biuret|wynik|cm3|ml|menisk|zużyt', f'Odczytaj objętość {co} z biurety (dolny menisk).', 'Objętość titranta to dane do obliczeń.', 'odczytuję objętość z biurety', 'statyw', 'odczyt', wymaga, wykl='pęcherz|powietrz|wag|papier|ph')
 
 def powt_w(wymaga, opis='Wykonano drugie oznaczenie z nową porcją wody.'):
-    return K('powtorz', opis, 'powtórz|powtarz|ponown|jeszcze|kolejn|drug|dwa razy|dwa oznacz|dwukrot|wykonać dwa|co najmniej|równoleg|następn', 'Powtórz oznaczenie z nową porcją wody.', 'Wynik to średnia z dwóch zgodnych oznaczeń.', 'powtarzam oznaczenie drugi raz', 'kolba', 'pipetowanie', wymaga, stan={'kolby': 2})
+    return K('powtorz', opis, 'powtórz|powtarz|ponown|jeszcze|kolejn|drug|dwa razy|dwa oznacz|trzy oznacz|dwukrot|wykonać dwa|wykonać trzy|co najmniej|równoleg|następn', 'Powtórz oznaczenie z nową porcją wody.', 'Wynik to średnia z dwóch zgodnych oznaczeń.', 'powtarzam oznaczenie drugi raz', 'kolba', 'pipetowanie', wymaga, stan={'kolby': 2})
 
 def norma(et, t): return info(et, t)
 
@@ -1747,6 +1747,46 @@ P = {
 zapisz('32-cynk-miano-edta.json', P)
 print('ok 31-32')
 
+# ───────────────────────── 33. Twardość ogólna wody (wersenianowa) – CHM.04 styczeń 2025, zadanie 02 (z arkusza CKE)
+P = {
+ 'id': '33-twardosc-wersenian', 'tytul': 'Twardość ogólna wody – metoda wersenianowa', 'zrodlo': 'CHM.04 – styczeń 2025, zadanie 02', 'metoda': 'Kompleksometria – EDTA 0,01 mol/dm³, czerń eriochromowa T, bufor pH 10', 'czasMinut': 180,
+ 'protokol': [
+  {'tytul': 'Zadanie egzaminacyjne', 'tresc': 'Korzystając z zamieszczonej w arkuszu egzaminacyjnym procedury, wykonaj oznaczenie twardości ogólnej próbki wody metodą wersenianową.\nW Tabeli 1. sporządź wykaz sprzętu laboratoryjnego i odczynników chemicznych niezbędnych do wykonania oznaczenia.\nZmontuj zestaw do miareczkowania, napełnij biuretę titrantem.\nZgłoś Przewodniczącemu Zespołu Nadzorującego (ZN) przez podniesienie ręki, gotowość do oceny przygotowanego zestawu do miareczkowania.\nWykonaj oznaczenie, a otrzymane wyniki i obliczenia zapisz w Tabeli 2.\nDokonaj oceny badanej próbki wody na podstawie uzyskanych wyników i podanej normy – uzupełnij Tabelę 3.\nPodczas wykonywania oznaczenia pamiętaj o zasadach organizacji pracy, przepisach bhp i ppoż. Uporządkuj stanowisko pracy po zakończeniu zadania.\nCzas przeznaczony na wykonanie zadania wynosi 180 minut.\nOcenie podlegać będą 4 rezultaty:\n- wykaz sprzętu laboratoryjnego i odczynników chemicznych niezbędnych do wykonania oznaczenia - Tabela 1.,\n- zmontowany zestaw do miareczkowania i biureta napełniona titrantem,\n- dokumentacja z przeprowadzonych badań analitycznych - Tabela 2.,\n- ocena badanej próbki wody na podstawie uzyskanych wyników i normy - Tabela 3.,\noraz przebieg wykonania oznaczenia.'},
+  {'tytul': 'Procedura', 'tresc': 'I. Zasada metody\nMetoda wersenianowa oznaczania twardości wody jest metodą kompleksometryczną, polegającą na miareczkowaniu jonów wapnia i magnezu mianowanym roztworem soli EDTA (soli disodowej kwasu etylenodiaminotetraoctowego) wobec czerni eriochromowej T jako wskaźnika.\nII. Wykonanie oznaczenia\nDo kolby stożkowej odmierzyć pipetą 50 cm³ próbki wody, dodać 4 cm³ roztworu buforowego o pH=10 i szczyptę czerni eriochromowej T. Miareczkować niezwłocznie mianowanym roztworem EDTA o stężeniu 0,01 mol/dm³ do trwałej zmiany zabarwienia z fioletowego na niebieski.\nWykonać trzy oznaczenia.\nIII. Obliczenia\nObjętość zużytego titranta (Vt) obliczyć jako średnią arytmetyczną z trzech wyników miareczkowania, między którymi różnica nie przekracza 0,2 cm³. Wynik należy podać z dokładnością do 0,1 cm³.\nX = Ct · Vt / Vp [mol/dm³]\n- Ct – stężenie molowe titranta (roztworu EDTA) [mol/dm³]\n- Vt – objętość zużytego titranta [cm³]\n- Vp – objętość próbki wody [cm³]\nTOG = X · M · 1000 [mg CaCO₃/dm³]\n- M – masa molowa CaCO₃ (100 g/mol)\nIV. Norma\nTwardość ogólna wody wymagana według normy wynosi 60–500 mg CaCO₃/dm³.\nUporządkowanie stanowiska pracy\nPo zakończeniu prac należy uporządkować stanowisko. Rozmontować i uporządkować zestaw do miareczkowania. Mieszaniny poreakcyjne przelać do pojemnika na odpady ciekłe. Niezużyte odczynniki chemiczne, próbkę i wodę destylowaną pozostawić na stanowisku.'}],
+ 'kroki': [
+  pip_w('pipeta', 50, wykl='bufor|czerń|edta'),
+  dod_w('bufor', 'Dodano 4 cm³ roztworu buforowego o pH=10.', 'bufor|amonow|ph 10|ph=10', 'Dodaj 4 cm³ roztworu buforowego o pH = 10.', 'Kompleksy Ca²⁺ i Mg²⁺ z EDTA są trwałe w pH ok. 10.', 'dodaję 4 cm3 buforu o pH 10', ['pipeta'], anim='przelewanie'),
+  dod_w('czern', 'Dodano szczyptę czerni eriochromowej T – roztwór fioletowy.', 'czerń|czerni|eriochrom|wskaźnik', 'Dodaj szczyptę czerni eriochromowej T.', 'Wskaźnik z jonami Ca²⁺ i Mg²⁺ jest fioletowy, wolny – niebieski.', 'dodaję szczyptę czerni eriochromowej T', ['bufor'], kolor='fioletowy'),
+  *zestaw('EDTA 0,01 mol/dm³'),
+  miar_w('miareczkuj', 'niebieski', 'Niezwłocznie miareczkowano EDTA do trwałej zmiany barwy z fioletowej na niebieską.', 'Miareczkuj niezwłocznie EDTA do trwałej zmiany barwy z fioletowej na niebieską.', 'EDTA wiąże Ca²⁺ i Mg²⁺; gdy zabraknie wolnych jonów, wskaźnik staje się niebieski.', 'miareczkuję EDTA do niebieskiej barwy', ['zglos', 'czern']),
+  odczyt_w('odczyt', 'EDTA', ['miareczkuj']),
+  powt_w(['odczyt'], 'Wykonano trzy oznaczenia.'),
+  *porzadki(['powtorz'], waga=False),
+ ],
+ 'bledy': BLEDY,
+ 'scena': {'titrant': ['EDTA', '0,01 mol/dm³'], 'wskaznik': ['czerń', 'eriochromowa T'], 'odczytBiureta': 'v1', 'kartaPo': 'odczyt'},
+ 'karta': {
+  'tytul': 'Karta – twardość ogólna wody (zadanie 02)',
+  'losuj': [{'id': 'tog', 'od': 120, 'do': 540}] + [{'id': f'v{i}', 'wzor': 'tog/(100*1000)*50/0.01', 'szum': 0.04, 'krok': 0.1, 'miejsca': 1} for i in (1, 2, 3)],
+  'odczyty': [biur('v1', 'Biureta – oznaczenie 1'), biur('v2', 'Biureta – oznaczenie 2'), biur('v3', 'Biureta – oznaczenie 3'), info('Norma', 'twardość ogólna 60–500 mg CaCO₃/dm³')],
+  'sekcje': [
+   tab_sprzet('Tabela 1. Wykaz sprzętu laboratoryjnego i odczynników chemicznych niezbędnych do wykonania oznaczenia', 'Sprzęt miarowy z pojemnością; odczynniki: wzór/nazwa, jeżeli dotyczy – stężenie, pH, zagrożenia.', [('Sprzęt miarowy (pojemność)', 'km'), ('Sprzęt pomocniczy', 'kp'), ('Odczynniki chemiczne', 'ko')], 6),
+   {'tytul': 'Tabela 2. Dokumentacja z przeprowadzonych badań analitycznych', 'opis': 'Objętości z dokładnością do 0,1 cm³.', 'pola': [pole('v1', 'V₁ =', 'cm³', 'kr'), pole('v2', 'V₂ =', 'cm³', 'kr'), pole('v3', 'V₃ =', 'cm³', 'kr'), pole('vt', 'Vt (średnia) =', 'cm³', 'kr')]},
+   {'tytul': 'Tabela 3. Ocena badanej próbki wody na podstawie uzyskanych wyników i normy', 'opis': 'Wynik twardości ogólnej podaj z dokładnością do 10 mg CaCO₃/dm³.', 'pola': [pole('x', 'Sumaryczna zawartość jonów wapnia i magnezu w próbce wody wynosi', 'mol/dm³', 'sr'), pole('tog', 'Twardość ogólna próbki wody wynosi', 'mg CaCO₃/dm³', 'kr'), pole('wniosek', 'Próbka wody (spełnia wymagania / nie spełnia wymagań) określone w normie:', szer='max')]}],
+  'kryteria': [
+   kr('Sprzęt miarowy: pipeta 50 cm³ i biureta', 'Z pojemnością.', wz(['pipet'], ['50'], wiersze('km', n=6)), ls(kol('km', 6), ['biuret'], 1)),
+   kr('Sprzęt pomocniczy – co najmniej 4 z: kolba stożkowa, statyw, łapa, lejek, łyżeczka, zlewka, tryskawka, gruszka', '', ls(kol('kp', 6), ['kolb', 'statyw', 'łap', 'lejek', 'łyżecz', 'zlewk', 'tryskawk', ['gruszk', 'pompk']], 4)),
+   kr('Odczynniki: EDTA 0,01 mol/dm³, bufor pH 10, czerń eriochromowa T', '', wz(['edta', 'wersenian'], ['0.01'], wiersze('ko', n=6)), wz(['bufor'], ['10'], wiersze('ko', n=6)), wz(['czerń', 'eriochrom'], [], wiersze('ko', n=6))),
+   kr('Trzy objętości titranta zgodne z odczytem, do 0,1 cm³', 'Dolny menisk.', *[liczba(f'v{i}', f'v{i}', 0.05) for i in (1, 2, 3)], *[miejsca(f'v{i}', 1) for i in (1, 2, 3)]),
+   kr('Średnia Vt z wyników różniących się najwyżej o 0,2 cm³, do 0,1', '', {'typ': 'rozrzut', 'pola': ['v1', 'v2', 'v3'], 'max': 0.2}, liczba('vt', 'sr($v1,$v2,$v3)', 0.06), miejsca('vt', 1)),
+   kr('Zawartość jonów Ca i Mg: X = Ct · Vt / Vp', 'X = 0,01 · Vt / 50.', liczba('x', '0.01*$vt/50', 0.000011), pokaz=('0.01*$vt/50', 5, ' mol/dm³')),
+   kr('Twardość ogólna TOG = X · 100 · 1000, do 10 mg', '', liczba('tog', '$x*100*1000', 6), pokaz=('$x*100*1000', 0, ' mg CaCO₃/dm³')),
+   kr('Porównanie z normą (60–500 mg CaCO₃/dm³)', '', {'typ': 'wybor', 'pole': 'wniosek', 'wzor': 'min($tog-60,500-$tog)+0.000001', 'tak': ['spełnia'], 'nie': ['nie spełnia']}),
+  ]},
+}
+zapisz('33-twardosc-wersenian.json', P)
+print('ok 33')
+
 # Oryginalne arkusze CKE (strony jako obrazy w public/zasoby/arkusze/<id>/s-N.jpg) – cały arkusz z wszystkimi tabelami.
 for plik in sorted(os.listdir(KAT)):
     if not plik.endswith('.json'): continue
@@ -1941,6 +1981,13 @@ R.update({
   '2. Oznaczanie: VEDTA = ({$ud1|4} + {$ud2|4}) / 2 = {$usr|5} dm³. Zn²⁺ + H₂Y²⁻ → ZnY²⁻ + 2H⁺ (1 : 1).',
   '~1 mol Zn — 65,37 g | {$c|4} · {$usr|5} mol — x',
   'x = {$c*$usr*65.37|5} g w 20 cm³; współmierność 10: mZn = {$mg|3} g = {$mmg|0} mg.'],
+ '33-twardosc-wersenian': [
+  '1. Średnia objętość titranta: ({$v1|1} + {$v2|1} + {$v3|1}) / 3 = {$vt|1} cm³.',
+  '2. EDTA wiąże Ca²⁺ i Mg²⁺ 1 : 1. Proporcja w mol/dm³:',
+  '~50 cm³ próbki · X = {$vt|1} cm³ · 0,01 mol/dm³ | X = 0,01 · {$vt|1} / 50',
+  'X = {$x|5} mol/dm³',
+  '3. TOG = X · 100 g/mol · 1000 = {$x|5} · 100 · 1000 = {$tog|0} mg CaCO₃/dm³ (zaokrąglasz do 10 mg).',
+  '4. Norma 60–500 mg CaCO₃/dm³ – próbka {$wniosek}.'],
  '18-woda-twardosc': [
   '1. Średnia objętość EDTA: ({$v1|2} + {$v2|2}) / 2 = {$vsr|2} cm³.',
   '2. EDTA reaguje z Ca²⁺ i Mg²⁺ w stosunku 1 : 1 (Ca²⁺ + H₂Y²⁻ → CaY²⁻ + 2H⁺). Moli EDTA = {$vsr|2} cm³ · 0,02 mmol/cm³ = {$vsr*0.02|4} mmol w 100 cm³ wody.',
