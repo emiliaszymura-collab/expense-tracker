@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "artefakt": "vite build && node scripts/artefakt.mjs"
+    "artefakt": "vite build && node scripts/artefakt.mjs",
+    "offline": "npm run artefakt && node scripts/offline.mjs"
   },
   "dependencies": {
     "@react-three/drei": "9.122.0",
