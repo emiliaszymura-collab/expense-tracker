@@ -72,7 +72,7 @@ function WyborPoziomu({ onWybierz }: { onWybierz: (id: string, tryb: Tryb) => vo
           return (
             <li key={p.id} className="poziom">
               <button onClick={() => onWybierz(p.id, 'cwiczenie')}>
-                <span className="nr">{i + 1}</span>
+                <span className="nr" title={sesja(p) ? `Zadanie 0${sesja(p)!.zadanie}` : undefined}>{sesja(p) ? `0${sesja(p)!.zadanie}` : i + 1}</span>
                 <span className="opis">
                   <strong>{p.tytul}</strong>
                   <span>
@@ -96,16 +96,38 @@ function WyborPoziomu({ onWybierz }: { onWybierz: (id: string, tryb: Tryb) => vo
 }
 
 /** Zadania z arkuszy CKE osobno, a przewidywane – pogrupowane według przyrządu. */
+/** Sesja i numer zadania z pola „zrodlo”, np. „CHM.04 – styczeń 2023, zadanie 02”. */
+function sesja(p: Poziom) {
+  const m = p.zrodlo.match(/(styczeń|czerwiec)\s+(\d{4})(?:,\s*zadanie\s*0?(\d))?/i);
+  if (!m) return null;
+  const miesiac = m[1].toLowerCase();
+  return { rok: Number(m[2]), miesiac, kolejnosc: miesiac === 'styczeń' ? 1 : 6, zadanie: Number(m[3] ?? 1) };
+}
+
+/** Zadania z arkuszy CKE pogrupowane według sesji (rok, miesiąc), w środku według numeru zadania; potem przewidywane. */
 const GRUPY: { nazwa: string; opis?: string; poziomy: Poziom[] }[] = (() => {
-  const zArkuszy = POZIOMY.filter((p) => !p.grupa);
+  const zArkuszy = POZIOMY.filter((p) => !p.grupa && sesja(p));
+  const sesje = new Map<string, { rok: number; kolejnosc: number; miesiac: string; poziomy: Poziom[] }>();
+  for (const p of zArkuszy) {
+    const s = sesja(p)!;
+    const k = `${s.rok}-${s.kolejnosc}`;
+    if (!sesje.has(k)) sesje.set(k, { rok: s.rok, kolejnosc: s.kolejnosc, miesiac: s.miesiac, poziomy: [] });
+    sesje.get(k)!.poziomy.push(p);
+  }
+  const posortowane = [...sesje.values()].sort((a, b) => a.rok - b.rok || a.kolejnosc - b.kolejnosc);
+  for (const s of posortowane) s.poziomy.sort((a, b) => sesja(a)!.zadanie - sesja(b)!.zadanie);
   const nazwy = [...new Set(POZIOMY.filter((p) => p.grupa).map((p) => p.grupa!))];
   // badanie wody – najbardziej prawdopodobne na najbliższym egzaminie – zaraz pod zadaniami z arkuszy
   nazwy.sort((a, b) => Number(b.startsWith('Badanie wody')) - Number(a.startsWith('Badanie wody')));
   return [
-    { nazwa: 'Zadania z arkuszy CKE', poziomy: zArkuszy },
+    ...posortowane.map((s) => ({
+      nazwa: `Egzamin CHM.04 – ${s.rok}, ${s.miesiac === 'styczeń' ? 'styczeń (sesja zimowa)' : 'czerwiec (sesja letnia)'}`,
+      opis: `Zadania z arkuszy CKE: ${s.poziomy.map((p) => `zadanie 0${sesja(p)!.zadanie}`).join(', ')}.`,
+      poziomy: s.poziomy,
+    })),
     ...nazwy.map((n, i) => ({
       nazwa: `Co może się jeszcze pojawić: ${n}`,
-      opis: n.startsWith('Badanie wody') ? 'Najbardziej prawdopodobne na najbliższym egzaminie. Wskaźniki jakości wody z podstawy programowej (CHM.04.4, efekty 8–9), ocena według wymagań dla wody do spożycia. W innych grupach są też: tlen rozpuszczony (Winkler, z arkusza) i żelazo (spektrofotometr).' : i === 1 ? 'Metody z podstawy programowej 2019, których nie było jeszcze w arkuszach – każde typowe zadanie z danym przyrządem.' : undefined,
+      opis: n.startsWith('Badanie wody') ? 'Wskaźniki jakości wody z podstawy programowej (CHM.04.4, efekty 8–9), ocena według wymagań dla wody do spożycia.' : i === 1 ? 'Metody z podstawy programowej 2019, których nie było jeszcze w arkuszach – każde typowe zadanie z danym przyrządem.' : undefined,
       poziomy: POZIOMY.filter((p) => p.grupa === n),
     })),
   ];
