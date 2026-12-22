@@ -1,0 +1,178 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#E7E7E5}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(90% 60% at 50% 42%,#F1F1EF,#E3E3E0);font-family:'Inter Display','Inter',sans-serif;color:#17150F;-webkit-font-smoothing:antialiased}
+.a{position:absolute;left:0;top:0;transform-origin:50% 50%;white-space:nowrap}
+#cam{position:absolute;inset:0;transform-origin:50% 50%}
+.persp{position:absolute;inset:0;perspective:1500px;perspective-origin:50% 45%}
+.y{background:linear-gradient(150deg,#FFF0A0,#F6DC63 48%,#EFC93C)}
+.h1{font-weight:800;font-size:112px;letter-spacing:-.045em;line-height:1}
+.tile{width:462px;height:150px;border-radius:38px;background:#D2D2CF;overflow:hidden}
+.tile .in{position:absolute;inset:0;background:#fff;border-radius:38px;display:flex;align-items:center;padding:0 28px}
+.tile .dot{width:22px;height:22px;border-radius:50%;margin-right:16px}
+.tile .n{font-weight:600;font-size:33px;letter-spacing:-.02em;flex:1}
+.tile .p{font-weight:800;font-size:39px;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.sh{box-shadow:0 30px 60px rgba(60,50,15,.17),0 6px 14px rgba(60,50,15,.1)}.tile .in{box-shadow:inset 0 2px 2px #fff,inset 0 -7px 12px rgba(80,70,30,.1)}#win{box-shadow:0 34px 60px rgba(170,125,5,.36),0 6px 14px rgba(140,100,0,.2),inset 0 5px 7px rgba(255,255,255,.8),inset 0 -9px 16px rgba(178,122,0,.42)}
+#win{width:948px;height:200px;border-radius:50px}
+#card{width:900px;height:800px;border-radius:56px;background:#fff}
+.li{position:absolute;left:56px;width:788px;height:84px;display:flex;align-items:center;font-size:39px;font-weight:600;letter-spacing:-.02em}
+.li b{margin-left:auto;font-weight:700;font-variant-numeric:tabular-nums}
+.ck{width:46px;height:46px;border-radius:50%;margin-right:24px;display:grid;place-items:center}
+.bar{position:absolute;left:44px;height:80px;border-radius:26px;background:#F1F1EE}.bar.y{background:linear-gradient(150deg,#FFF0A0,#F6DC63 48%,#EFC93C)}
+.bl{position:absolute;left:74px;width:752px;height:80px;display:flex;align-items:center;font-size:35px;font-weight:600;letter-spacing:-.02em}
+.bl b{margin-left:auto;font-weight:800;font-size:38px;font-variant-numeric:tabular-nums}
+</style></head><body><div id="stage"><div id="cam">
+
+<svg class="a" id="chart" width="1080" height="1920" viewBox="0 0 1080 1920" style="overflow:visible"><defs>
+ <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3D24B" stop-opacity=".6"/><stop offset="1" stop-color="#F3D24B" stop-opacity="0"/></linearGradient>
+ <clipPath id="cp"><rect id="cpr" x="-200" y="0" width="10" height="2400"/></clipPath></defs>
+ <g id="grid" stroke="#C9C9C4" stroke-width="2" stroke-dasharray="3 12"></g>
+ <path id="area" fill="url(#fill)" clip-path="url(#cp)"/>
+ <path id="ln" fill="none" stroke="#EBC22E" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+ <g id="head"><g style="filter:drop-shadow(0 9px 9px rgba(50,42,15,.4))"><path d="M34 0 L-30 -36 L-16 0 L-30 36Z" fill="#17150F" stroke="#17150F" stroke-width="12" stroke-linejoin="round"/><path d="M34 0 L-30 -36 L-16 0Z" fill="#4A463A" stroke="#4A463A" stroke-width="7" stroke-linejoin="round"/></g></g>
+ <circle id="ring" r="30" fill="none" stroke="#1E9E57" stroke-width="6"/><circle id="gd" r="22" fill="#1E9E57" stroke="#fff" stroke-width="8"/>
+</svg>
+<div class="a" id="tip" style="background:#17150F;color:#fff;border-radius:34px;padding:20px 36px;text-align:center"><div id="tp" style="font-weight:800;font-size:58px;letter-spacing:-.035em;font-variant-numeric:tabular-nums"></div><div id="td" style="font-size:29px;font-weight:500;color:#C9C6BC"></div></div>
+<div id="axis"></div>
+<div class="a h1" id="c1">Cena skacze.</div><div class="a h1" id="c2">Kup w dołku.</div>
+
+<div class="persp" id="P2"></div>
+<div class="a h1" id="t1">Jeden krem.</div><div class="a h1" id="t2">Siedem cen.</div>
+
+<div class="a sh" id="card"></div>
+<div class="a h1" id="k1" style="font-size:98px">Najtańszy</div><div class="a h1" id="k2" style="font-size:98px">koszyk.</div>
+<div class="a" id="cartB" style="width:620px;height:560px"><div style="position:absolute;left:120px;top:470px;width:460px;height:90px;background:radial-gradient(closest-side,rgba(50,42,15,.38),transparent)"></div><img src="p/cartB_0.png" style="position:absolute;inset:0;width:620px;height:560px"></div>
+<div id="prods"></div>
+<div class="a" id="cartF" style="width:620px;height:560px"><img src="p/cartF_0.png" style="position:absolute;inset:0;width:620px;height:560px"></div>
+</div>
+
+<div class="a" id="note" style="font-size:25px;font-weight:500;color:#85837B">Ceny przykładowe</div>
+<div class="a y" id="ico"><svg id="star" class="a" viewBox="0 0 24 24"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#FBF0CB"/></linearGradient></defs><path fill="url(#sg)" style="filter:drop-shadow(0 .5px .6px rgba(120,80,0,.55))" d="M12 .8C13 8 16 11 23.2 12 16 13 13 16 12 23.2 11 16 8 13 .8 12 8 11 11 8 12 .8Z"/></svg></div>
+<div class="a" id="r1" style="font-weight:800;font-size:92px;letter-spacing:-.05em">blask<span style="color:#D9A900">.</span></div>
+<div class="a" id="r2" style="font-weight:500;font-size:34px;color:#77756D;letter-spacing:-.01em">Ceny kosmetyków</div>
+<div class="a" id="btn" style="width:216px;height:92px;border-radius:46px;background:#17150F;color:#fff;font-weight:700;font-size:37px;display:grid;place-items:center">Otwórz</div>
+<div class="a" id="e1" style="font-weight:800;font-size:190px;letter-spacing:-.055em">blask<span style="color:#D9A900">.</span></div>
+<div class="a" id="e2" style="font-weight:600;font-size:52px;letter-spacing:-.025em">Ten sam kosmetyk. Najniższa cena.</div>
+<div class="a" id="e3" style="font-weight:700;font-size:44px;background:#17150F;color:#fff;border-radius:60px;padding:28px 52px;letter-spacing:-.01em">blaskceny.pl</div>
+</div>
+<script>
+const $=i=>document.getElementById(i),C=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),L=(a,b,p)=>a+(b-a)*p;
+const zl=n=>n.toFixed(2).replace('.',',')+' zł';
+const io=x=>{x=C(x);return x*x*x*(x*(x*6-15)+10)},out=x=>1-Math.pow(1-C(x),4),inn=x=>Math.pow(C(x),3);
+const seg=(t,a,d)=>io((t-a)/d);
+// sprężyna: z<1 daje odbicie
+function sp(t,t0,w=15,z=.72){const x=t-t0;if(x<=0)return 0;const d=w*Math.sqrt(1-z*z);return 1-Math.exp(-z*w*x)*(Math.cos(d*x)+z*w/d*Math.sin(d*x))}
+function S(e,o){if(typeof e==='string')e=$(e);const op=o.o??1;e.style.visibility=op<.004?'hidden':'visible';e.style.opacity=op;
+ e.style.transform=`translate(${o.x??540}px,${o.y??960}px) translate(-50%,-50%) translateZ(${o.z??0}px) rotateX(${o.rx??0}deg) rotateY(${o.ry??0}deg) rotate(${o.r??0}deg) scale(${o.sx??o.s??1},${o.sy??o.s??1})`;
+ e.style.filter=o.b>.2?`blur(${o.b}px)`:'none'}
+// tekst: wyostrza się przy wejściu, rozmywa przy wyjściu
+function T(e,t,a,z,o){const i=sp(t,a,13,.85),f=C((t-a)/.22),q=seg(t,z,.3);S(e,{...o,y:o.y+(1-i)*70-q*60,o:f*(1-q),b:(1-C((t-a)/.35))*22+q*20,s:(o.s??1)*L(.9,1,i)})}
+
+// produkty (proste ilustracje jak w apce)
+const ANG=[];for(let a=-150;a<=-25;a+=5)ANG.push(a);for(let a=-24;a<=16;a++)ANG.push(a);
+const im=(n,x='')=>`<img src="p/${n}.png" style="position:absolute;left:0;top:0;width:200px;height:320px;${x}">`;
+const PR=['tube','serum_8','mas_0','szam_-10'].map((k,i)=>{const d=document.createElement('div');d.className='a';d.style.cssText='width:200px;height:320px';d.innerHTML=`<div style="position:absolute;inset:0;filter:drop-shadow(0 20px 18px rgba(50,42,15,.26))">${i?im(k):ANG.map(a=>im('tube_'+a,'visibility:hidden')).join('')}</div>`;$('prods').append(d);return d});
+const TF=[...PR[0].querySelectorAll('img')];let TI=0;
+function spin(t){const a=t<6.72?-150*(1-out((t-2.95)/1.15))+14*Math.sin((t-3)*1.25)*C((t-3.4)/.8):14*Math.sin(3.72*1.25)*(1-C((t-6.72)/.4));let b=0;ANG.forEach((v,i)=>{if(Math.abs(v-a)<Math.abs(ANG[b]-a))b=i});TF[TI].style.visibility='hidden';TI=b;TF[b].style.visibility='inherit'}
+
+// sklepy
+const ST=[['Rossmann','#D8202F',44.99],['Hebe','#00A19A',46.99],['Sephora','#17150F',52.99],['Douglas','#8AD0C5',49.99],['Super-Pharm','#1D6FC4',45.99],['eZebra','#EE8A2A',41.99]];
+const LT=[3.42,3.68,3.94,4.2,4.46,4.72],WT=5.28;
+const TL=ST.map((s,i)=>{const d=document.createElement('div');d.className='a tile sh';d.innerHTML=`<div class="in"><span class="dot" style="background:${s[1]}"></span><span class="n">${s[0]}</span><span class="p">${zl(s[2])}</span></div>`;$('P2').append(d);return d});
+const W=document.createElement('div');W.id='win';W.className='a y sh';W.innerHTML='<div style="position:absolute;left:52px;top:38px;font-size:31px;font-weight:600;color:#7A5B00">Najtaniej</div><div style="position:absolute;left:52px;top:78px;font-weight:800;font-size:68px;letter-spacing:-.04em">Notino</div><div id="wp" style="position:absolute;right:52px;top:48px;font-weight:800;font-size:92px;letter-spacing:-.05em;font-variant-numeric:tabular-nums"></div>';$('P2').append(W);
+
+// koszyk
+const IT=[['Krem nawilżający',38.99],['Serum z witaminą C',42.49],['Tusz do rzęs',36.99],['Szampon',24.49]];
+const BR=[['Notino',142.96,812],['eZebra',151.40,812],['Rossmann',158.96,812],['Hebe',164.50,812]];
+$('card').innerHTML=IT.map((r,i)=>`<div class="li" id="li${i}" style="top:${36+i*88}px"><span class="ck y"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#17150F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>${r[0]}<b>${zl(r[1])}</b></div>`).join('')+
+ '<div style="position:absolute;left:56px;right:56px;top:402px;height:2px;background:#E6E6E2"></div>'+
+ BR.map((r,i)=>`<div class="bar ${i?'':'y'}" id="ba${i}" style="top:${424+i*90}px"></div><div class="bl" id="bl${i}" style="top:${424+i*90}px">${r[0]}${i?'':'<span id="sv" style="margin-left:22px;font-size:27px;font-weight:700;background:#17150F;color:#fff;border-radius:30px;padding:9px 20px">21,54 zł taniej</span>'}<b id="bp${i}"></b></div>`).join('');
+
+// wykres: rośnie, potem spada do dołka
+const KP=[[0,42],[.06,43.2],[.11,41.6],[.18,44.8],[.23,43.6],[.31,48.4],[.36,46.6],[.44,52.6],[.485,51],[.54,55.9],[.6,53.2],[.645,54.1],[.72,44.6],[.76,46],[.83,38],[.87,39.4],[.93,33.6],[1,31.99]];
+const X0=80,X1=930,Y0=1330,Y1=640,px=p=>L(X0,X1,p),py=v=>L(Y0,Y1,(v-30)/27);
+function val(p){p=C(p);let i=1;while(i<KP.length-1&&KP[i][0]<p)i++;const a=KP[i-1],b=KP[i];return L(a[1],b[1],C((p-a[0])/(b[0]-a[0])))}
+const PTS=[];for(let i=0;i<=600;i++)PTS.push([px(i/600),py(val(i/600)+Math.sin(i*.55)*.16*Math.sin(i/600*Math.PI))]);
+$('area').setAttribute('d','M'+PTS.map(p=>p.join(' ')).join('L')+`L${X1} 1420L${X0} 1420Z`);
+$('grid').innerHTML=[640,870,1100,1330].map(y=>`<path d="M60 ${y}H1020"/>`).join('');
+const AX=['lip','sie','wrz','paź','lis','gru'].map((m,i)=>{const d=document.createElement('div');d.className='a';d.style.cssText='font-size:31px;font-weight:600;color:#85837B';d.textContent=m;$('axis').append(d);return [d,L(110,920,i/5)]});
+
+const A4=10.95,E=14.75;  // start wykresu, start końcówki
+window.DUR=17.8;
+window.render=t=>{spin(t);const tq=Math.floor(t*30+1e-4)/30;
+ // ---------- 1: ikona jak w referencji ----------
+ {const q=out(t/.62),m=sp(t,1.02,13,.8),ex=seg(t,2.42,.42);
+  let w=L(L(980,330,q),196,m),x=L(540,196,m),y=900,b=38*(1-out(t/.5)),o=1,rad=L(.2,.5,m),ss=sp(t,.3,14,.6),rot=(1-ss)*-120;
+  if(t>=E){const g=inn((t-E)/.34),h=out((t-E-.36)/.62);
+   w=t<E+.36?L(40,2900,g):L(2900,330,h);x=L(px(1),540,C(g*1.4));y=t<E+.36?L(py(31.99),960,g):L(960,650,h);b=t<E+.36?0:26*(1-out((t-E-.36)/.6));rad=t<E+.36?L(.5,.2,g):.22;
+   ss=sp(t,E+.62,14,.6);rot=(1-ss)*-120;o=1}
+  else if(t>2.95)o=0;
+  const e=$('ico');e.style.width=e.style.height=w+'px';e.style.borderRadius=w*rad+'px';e.style.boxShadow=`0 ${w*.1}px ${w*.2}px rgba(170,125,5,.36),0 ${w*.02}px ${w*.04}px rgba(140,100,0,.25),inset 0 ${w*.018}px ${w*.03}px rgba(255,255,255,.85),inset 0 -${w*.03}px ${w*.06}px rgba(178,122,0,.5)`;
+  S(e,{x,y:y-(t<E?ex*420:0),o:o*(t<E?1-ex:1),b:b+(t<E?ex*26:0),s:t<E?1-ex*.12:1});
+  const st=$('star');st.style.width=st.style.height=w*.62+'px';S(st,{x:w/2,y:w/2,s:C(ss,0,2),r:rot});
+  const row=(id,a,x,y)=>{const e=$(id),i=sp(t,a,13,.82);S(e,{x:x+e.offsetWidth/2-(1-i)*110,y:y-ex*420,o:C((t-a)/.2)*(1-ex),b:(1-C((t-a)/.34))*24+ex*26})};
+  row('r1',1.1,322,872);row('r2',1.2,326,950);
+  const bi=sp(t,1.3,14,.68),pr=seg(t,2.0,.12)*(1-seg(t,2.14,.16));
+  S('btn',{x:906,y:900-ex*420,s:C(bi,0,2)*(1-.13*pr),o:C((t-1.3)/.1)*(1-ex),b:ex*26});
+ }
+ // ---------- 2: kafelki ----------
+ const out2=6.35;let shake=0;
+ [...LT,WT].forEach((l,i)=>{const d=t-l-.13;if(d>0)shake+=Math.exp(-d*15)*Math.sin(d*75)*(i==6?17:7)});
+ const colX=[297,783],rowY=[930,1100,1270];
+ TL.forEach((e,i)=>{const l=LT[i],pre=i<2?2.32+i*.09:l-.02;   // dwa pierwsze: szare płyty wjeżdżające jak w referencji
+  const p=i<2?null:sp(t,l,19,.66),qx=seg(t,out2+i*.035,.42);let o={x:colX[i%2],y:rowY[i>>1]};
+  if(i<2){const u=out((t-pre)/.7),d=sp(t,l-.05,17,.7);o.y=L(L(2500,1020-i*90,u),rowY[0],d);o.x=L(i?800:280,colX[i],d);o.rx=L(L(66,34,u),0,d);o.sx=L(1.06,1,d);o.sy=L(L(5.6,4.6,u),1,d);o.b=L(L(20,3,u),0,d);o.o=t>pre?1:0;
+   const e2=e;e2.style.borderRadius=d<.98?`${L(60,38,C(d))}px / ${L(13,38,C(d))}px`:'38px';e.querySelector('.in').style.opacity=C((t-l-.06)/.12)}
+  else{o.z=(1-p)*620;o.y+=(1-p)*760;o.rx=(1-p)*62;o.ry=(1-p)*(i%2?-22:22);o.o=C((t-l)/.05);o.b=(1-C((t-l)/.16))*12;e.querySelector('.in').style.opacity=C((t-l-.09)/.12)}
+  // sąsiedzi podskakują przy uderzeniu zwycięzcy
+  const h=t-WT-.13;if(h>0)o.y-=Math.exp(-h*9)*Math.sin(h*26)*24;
+  const dim=seg(t,WT+.1,.35);o.o*=(1-.42*dim)*(1-qx);o.y+=qx*760;o.r=qx*(i%2?16:-16);o.b=(o.b||0)+qx*10;S(e,o)});
+ {const p=sp(t,WT,18,.58),q=seg(t,out2+.12,.4);S(W,{y:1462+(1-p)*560,z:(1-p)*760,rx:(1-p)*66,o:C((t-WT)/.05)*(1-q),x:540-q*1100,b:(1-C((t-WT)/.16))*14+q*16,s:1});
+  $('wp').textContent=zl(L(52.99,38.99,out((tq-WT-.1)/.65)))}
+ T('t1',t,2.86,6.3,{y:250});T('t2',t,3.2,6.3,{y:366});
+ // ---------- 3: koszyk ----------
+ const KX=6.52,mv=sp(t,8.12,11,.86),q3=seg(t,A4,.5);
+ const ci=sp(t,KX,10.5,.68),cx=L(1500,540,ci),lean=(1-ci)*-20;
+ const DR=[6.98,7.2,7.4,7.6];let sq=0;DR.forEach(d=>{const x=t-d-.24;if(x>0)sq+=Math.exp(-x*11)*Math.sin(x*30)*.075});
+ const cs=L(1,.5,mv),cy=L(1010,470,mv),cxx=L(cx,850,mv)-q3*500,cyy=cy+q3*900,co=C((t-KX)/.04)*(1-q3);
+ const Q={x:cxx,y:cyy+sq*120*cs,sx:cs*(1+sq),sy:cs*(1-sq),r:lean,o:co,b:q3*18};S('cartB',Q);S('cartF',Q);
+ PR.forEach((e,i)=>{const slot=[-66,32,92,150][i],d=DR[i];
+  if(i==0&&t<6.72){const p=sp(t,2.98,15,.6);S(e,{y:L(2100,640,p),s:1.36*L(.7,1,p),r:(1-p)*20+Math.sin(t*1.7)*1.2,o:t>2.98?1:0,b:(1-C((t-2.98)/.2))*12});return}
+  const a=i?d-.3:6.72,f=C((t-a)/(d+.24-a)),land=t-d-.24,bn=land>0?Math.exp(-land*9)*Math.sin(land*24)*34:0;
+  const sx=i?540+slot*1.3:540,sy=i?-250:640,tx=540+slot-6,ty=930;
+  let x=L(sx,tx,f),y=i?L(sy,ty,f*f):L(sy,ty,f)-Math.sin(f*Math.PI)*210,s=L(i?1.15:1.36,.8,f),r=i?L(40-i*22,(i-1.5)*6,f):L(0,-9,f)-360*0;
+  // jazda razem z wózkiem
+  x=cxx+(x-540)*cs+(i==0&&f<1?(540-cx)*mv*0+(540-cxx)*(1-f):0);y=cyy+(y-1010)*cs+bn*cs;
+  if(i==0&&f<1)y=L(sy,ty,f)-Math.sin(f*Math.PI)*210;
+  S(e,{x,y,s:s*cs,r,o:(t>a?1:0)*(1-q3),b:q3*18})});
+ {const p=sp(t,8.2,12,.8);S('card',{x:540-q3*500,y:L(2300,1090,p)+q3*900,o:(t>8.2?1:0)*(1-q3),r:(1-p)*5,b:q3*18})}
+ IT.forEach((_,i)=>{const e=$('li'+i),a=8.34+i*.16,p=sp(t,a,15,.72);e.style.opacity=C((t-a)/.12);e.style.transform=`translateX(${(1-p)*90}px)`;e.querySelector('.ck').style.transform=`scale(${C(sp(t,a+.08,18,.5),0,2)})`});
+ BR.forEach((r,i)=>{const a=9.1+(i?i*.11:0),p=out((t-a)/.6);$('ba'+i).style.width=L(80,r[2],p)+'px';$('ba'+i).style.opacity=$('bl'+i).style.opacity=C((t-a)/.12);$('bp'+i).textContent=zl(r[1]*out((tq-a)/.6))});
+ T('k1',t,8.3,10.9,{x:0,y:426});T('k2',t,8.45,10.9,{x:0,y:530});
+ ['k1','k2'].forEach(k=>{$(k).style.transform=$(k).style.transform.replace('translate(0px',`translate(${66+$(k).offsetWidth/2}px`)});
+ // ---------- 4: strzałka i wykres ----------
+ const on=t>A4-.02&&t<E+.4,PF=t=>{const d4=C((t-A4)/2.5);return d4<.6?L(0,.6,Math.pow(d4/.6,.9)):L(.6,1,io((d4-.6)/.4)*.55+(d4-.6)/.4*.45)},pr=PF(t),n=Math.max(1,Math.round(pr*600)),hx=PTS[n][0],hy=PTS[n][1];
+ $('chart').style.visibility=on?'visible':'hidden';
+ $('ln').setAttribute('d','M'+PTS.slice(0,n+1).map(p=>p.join(' ')).join('L'));$('cpr').setAttribute('width',hx+200);
+ const bk=PTS[Math.max(0,n-26)],fw=PTS[Math.min(600,n+10)],ang=Math.atan2(fw[1]-bk[1],fw[0]-bk[0])*57.3,fin=sp(t,A4+2.5,15,.55);
+ $('head').setAttribute('transform',`translate(${hx} ${hy}) rotate(${ang}) scale(${L(.85,1.2,seg(t,A4+.95,1.05))*(1-C(fin))})`);
+ $('gd').setAttribute('cx',hx);$('gd').setAttribute('cy',hy);$('gd').setAttribute('transform-origin',`${hx}px ${hy}px`);$('gd').setAttribute('transform',`scale(${Math.max(0,fin)*1.25})`);
+ $('sv').style.transform=`scale(${C(sp(t,9.75,16,.55),0,2)})`;const rg=C((t-A4-2.5)%.75/.75);$('ring').setAttribute('cx',hx);$('ring').setAttribute('cy',hy);$('ring').setAttribute('r',26+rg*70);$('ring').setAttribute('opacity',t>A4+2.5?1-rg:0);
+ const zo=seg(t,A4+.95,1.05);$('grid').setAttribute('opacity',zo);
+ AX.forEach(([e,x],i)=>S(e,{x,y:1440,o:on?C(zo*1.6-i*.12):0}));
+ {const p=sp(t,A4+.35,14,.7);const sd=io((pr-.6)/.14);S('tip',{x:L(C(hx,205,860),hx-232,sd),y:hy+L(-118,L(66,8,C(fin)),sd),s:C(p,0,2)*(1+.1*Math.sin(C((t-A4-2.5)/.35)*Math.PI)),o:on?C((t-A4-.35)/.1)*(1-seg(t,E,.12)):0});
+  $('tip').style.background=fin>.3?'#1E9E57':'#17150F';$('tp').textContent=zl(pr>.998?31.99:val(PF(tq)));$('td').textContent=fin>.3?'najniższa cena':'cena kremu';$('td').style.color=fin>.3?'#DDF5E6':'#C9C6BC'}
+ T('c1',t,A4+1.0,E,{y:300});T('c2',t,A4+2.45,E,{y:420});
+ // kamera
+ let cz=1,ox=0,oy=0;
+ if(on){const k=1-zo;cz=L(1,3.1,k);ox=(540-hx)*cz*k;oy=(960-hy)*cz*k;const en=1-out((t-A4)/.45);ox-=en*1100;oy+=en*900}
+ $('cam').style.transform=`translate(${ox+shake*.4}px,${oy+shake}px) scale(${cz*(1+.012*Math.sin(t*.9))})`;
+ // wyjście koszyka nie może dziedziczyć zoomu kamery strzałki
+ if(on)['cartB','cartF','card',...PR].forEach(e=>{e=typeof e==='string'?$(e):e;e.style.visibility='hidden'});
+ S('note',{y:1650,o:seg(t,3.6,.3)*(1-seg(t,E-.1,.2))});
+ // ---------- 5: końcówka ----------
+ T('e1',t,E+.8,99,{y:960});T('e2',t,E+.98,99,{y:1112});
+ {const p=sp(t,E+1.2,14,.62);S('e3',{y:1260,s:C(p,0,2),o:C((t-E-1.2)/.1)})}
+};
+Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode())]).then(()=>{render(0);window.OK=1});
+</script></body></html>

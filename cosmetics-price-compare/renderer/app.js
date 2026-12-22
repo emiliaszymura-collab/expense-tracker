@@ -120,6 +120,8 @@
   }
 
   var HAS_FEED = typeof FEED_P!=="undefined" && FEED_P.length>0;
+  // Oceny w bazie demo są wygenerowane, więc ich nie pokazujemy. Włączyć tylko dla prawdziwych opinii.
+  var REAL_RATES = false;
 
   // Zdjecia: pokazujemy TYLKO studyjne zdjecia z feedow sklepow (jednolite tlo,
   // jak Hebe). Amatorskie zdjecia z Open Beauty Facts sa wylaczone, zeby produkty
@@ -208,6 +210,8 @@
       toks.forEach(function(t){ if(h.indexOf(t)>=0) sc++; });
       if(sc>bestScore){ bestScore=sc; best=it; }
     });
+    // skład musi należeć do TEGO produktu (alergeny!): min. 2 słowa i 70% nazwy, inaczej brak dopasowania
+    if(bestScore<2||bestScore/toks.length<0.7) best=null;
     return (_matchMemo[d.id]= best);
   }
   function catalogPhoto(d){
@@ -276,7 +280,7 @@
   });
   // Zakładka "Katalog" — przeglądanie całego katalogu produktów
   var catalogTab=document.createElement("button");
-  catalogTab.className="catlink"; catalogTab.type="button"; catalogTab.textContent="Katalog";
+  catalogTab.className="catlink"; catalogTab.type="button"; catalogTab.textContent="Składy";
   catalogTab.addEventListener("click", function(){
     catalogMode=true; favMode=false; catPage=1; activeCat="Wszystkie";
     catCat="Wszystkie"; catImgOnly=false;
@@ -336,7 +340,7 @@
       '<div class="pimg pv" data-pid="'+d.id+'">'+visualInner(d)+'</div>'+
       '<div class="pbrand">'+esc(d.brand)+'</div>'+
       '<div class="pname">'+esc(d.name)+'</div>'+
-      '<div class="prating">'+starsHTML(d.rate)+' '+d.rate.toFixed(1)+' ('+d.votes.toLocaleString("pl-PL")+')</div>'+
+      (REAL_RATES?'<div class="prating">'+starsHTML(d.rate)+' '+d.rate.toFixed(1)+' ('+d.votes.toLocaleString("pl-PL")+')</div>':'')+
       '<div class="pfoot"><div class="pfrom">od</div>'+
       '<div class="pprice"><span class="now">'+money(d.low)+' zł</span>'+
       (d.save>0?'<span class="high">'+money(d.high)+' zł</span>':'')+'</div>'+
@@ -348,9 +352,9 @@
     if(typeof FEED_CATALOG==="undefined") return [];
     var list=FEED_CATALOG.filter(function(x){
       if(catImgOnly && !x.img) return false;
-      return catCat==="Wszystkie"||x.cat===catCat;
+      return passIng(x) && (catCat==="Wszystkie"||x.cat===catCat);
     });
-    list.sort(function(a,b){ return (b.img?1:0)-(a.img?1:0); }); // ze zdjęciem najpierw
+    list.sort(function(a,b){ return (hasIng(b)?1:0)-(hasIng(a)?1:0); }); // ze składem najpierw
     return list;
   }
 
@@ -383,7 +387,7 @@
     html+='<div class="fgroup"><span class="flabel">Cena</span>'+
       chip(!fPrice,"Wszystkie",'data-price=""')+
       PRICE_BUCKETS.map(function(b){ return chip(fPrice===b.id,b.t,'data-price="'+b.id+'"'); }).join("")+'</div>';
-    html+='<div class="fgroup"><span class="flabel">Ocena</span>'+
+    if(REAL_RATES) html+='<div class="fgroup"><span class="flabel">Ocena</span>'+
       chip(fRate===0,"Wszystkie",'data-rate="0"')+
       RATE_STEPS.map(function(r){ return chip(fRate===r.v,'★ '+r.t,'data-rate="'+r.v+'"'); }).join("")+'</div>';
     html+='<div class="fgroup"><span class="flabel">Promocje</span>'+
@@ -401,15 +405,27 @@
     renderGrid();
   });
 
+  var ingFilterEl=document.getElementById("ingFilter");
+  function renderIngFilter(){
+    function row(lbl,arr,p){ return '<div class="fgroup"><span class="flabel">'+lbl+'</span>'+arr.map(function(x,i){ return chip(!!ingSel[p+i],x[0],'data-ing="'+p+i+'"'); }).join("")+'</div>'; }
+    ingFilterEl.innerHTML=row("Zawiera",ING_WITH,"w")+row("Bez",ING_FREE,"f")+
+      (ingActive().length?'<button type="button" class="fclear" data-ingclear="1">Wyczyść ✕</button><p class="ing-hint">Pokazujemy tylko produkty, których skład znamy. Dane z otwartej bazy Open Beauty Facts mogą być nieaktualne, więc przy alergii sprawdź opakowanie.</p>':'');
+  }
+  ingFilterEl.addEventListener("click",function(e){
+    var b=e.target.closest("button"); if(!b) return;
+    if(b.hasAttribute("data-ingclear")) ingSel={}; else { var k=b.getAttribute("data-ing"); ingSel[k]=!ingSel[k]; }
+    catPage=1; renderGrid();
+  });
+
   function renderGrid(){
     var titleEl=document.getElementById("gridTitle"), resEl=document.getElementById("gridRes");
-    catFilterEl.hidden = !catalogMode;
+    catFilterEl.hidden = !catalogMode; ingFilterEl.hidden = !catalogMode; if(catalogMode) renderIngFilter();
     renderFilterBar();
     if(catalogMode){
       var full=catalogList();
       _catItems=full;
       var shown=full.slice(0, catPage*CAT_PAGE);
-      titleEl.childNodes[0].nodeValue = "Katalog";
+      titleEl.childNodes[0].nodeValue = "Składy kosmetyków";
       resEl.textContent=" · "+full.length.toLocaleString("pl-PL")+" "+plural(full.length,"produkt","produkty","produktów")+
         (catCat!=="Wszystkie"?" · "+catCat:"")+(catImgOnly?" · ze zdjęciem":"");
       gridEl.innerHTML = shown.length
@@ -418,7 +434,7 @@
             ? '<div class="more-wrap"><button class="more-btn" id="moreBtn" type="button">Pokaż więcej ('+
               (full.length-shown.length).toLocaleString("pl-PL")+')</button></div>'
             : '')
-        : '<div class="empty"><div class="t">Katalog jest pusty</div>Uruchom import (sync/import-catalog.mjs) lub GitHub Action.</div>';
+        : '<div class="empty"><div class="t">Brak takich produktów</div>Odznacz któryś składnik albo wybierz inną kategorię.</div>';
       var mb=document.getElementById("moreBtn");
       if(mb) mb.addEventListener("click", function(){ catPage++; renderGrid(); });
       return;
@@ -511,17 +527,25 @@
         '<span class="dh-cta">Zobacz ofertę <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>'+
       '</div></section>';
   }
+  function ingHero(){
+    if(typeof FEED_CATALOG==="undefined") return "";
+    var n=FEED_CATALOG.filter(hasIng).length; if(!n) return "";
+    return '<section class="ing-hero"><div><h2>Co jest w Twoim kosmetyku?</h2>'+
+      '<p>Sprawdź składy '+n.toLocaleString("pl-PL")+' kosmetyków i znajdź te, które pasują do Ciebie.</p></div><div class="ing-hero-chips">'+
+      [["w0","Z niacynamidem"],["w1","Z kwasem hialuronowym"],["f0","Bez zapachu"],["f3","Bez parabenów"]].map(function(x){ return '<button type="button" class="fchip" data-inghero="'+x[0]+'">'+x[1]+'</button>'; }).join("")+'</div></section>';
+  }
   function renderHomeSections(){
     var promo=DATA.filter(function(d){return d.savePct>=10;})
                   .sort(function(a,b){return b.savePct-a.savePct || b.save-a.save;}).slice(0,12);
     var pop=DATA.slice().sort(function(a,b){return b.pop-a.pop;}).slice(0,12);
     var rate=DATA.slice().sort(function(a,b){return b.rate-a.rate || b.votes-a.votes;}).slice(0,12);
     homeSectionsEl.innerHTML=
+      ingHero()+
       dealHero()+
       carousel(SEC_ICON.deals,"Najlepsze okazje cenowe", promo, "Największe różnice cen między sklepami", "save")+
       catTiles()+
       carousel(SEC_ICON.best,"Bestsellery", pop, "Najczęściej porównywane produkty", "pop")+
-      carousel(SEC_ICON.rated,"Najwyżej oceniane", rate, null, "rate")+
+      (REAL_RATES?carousel(SEC_ICON.rated,"Najwyżej oceniane", rate, null, "rate"):"")+
       brandStrip();
   }
 
@@ -574,7 +598,7 @@
         ((SHOW_CROWD_PHOTOS&&it.img)?'<img class="pphoto" alt="" loading="lazy" src="'+esc(it.img)+'">':'')+'</div>'+
       '<div class="pbrand">'+esc(it.brand||"")+'</div>'+
       '<div class="pname">'+esc(it.name)+'</div>'+
-      '<div class="prating">'+(it.qty?esc(it.qty):'')+'</div>'+
+      '<div class="prating">'+(it.vol?esc(it.vol):'')+'</div>'+(hasIng(it)?'<div class="ing-badge">Skład dostępny</div>':'')+
       '<div class="pfoot"><div class="pstores">Sprawdź ceny w sklepach →</div></div></div>';
   }
   bindCardEvents(gridEl);
@@ -598,7 +622,7 @@
   function toggleAlert(id){
     alerts[id]=!alerts[id]; if(!alerts[id]) delete alerts[id];
     saveStore("blask.alerts",alerts); syncCounts();
-    toast(alerts[id]?"Alert cenowy ustawiony 🔔":"Alert wyłączony");
+    toast(alerts[id]?"Dodano do obserwowanych 🔔":"Usunięto z obserwowanych");
     if(pdpEl.style.display==="block"&&curPdp===id) paintPdpMini(id);
   }
   document.getElementById("favBtnTop").addEventListener("click", function(){
@@ -607,7 +631,7 @@
     goHome(); renderGrid();
   });
   document.getElementById("alertBtnTop").addEventListener("click", function(){
-    var n=count(alerts); toast(n?("Aktywne alerty: "+n):"Nie masz alertów — ustaw je na stronie produktu");
+    var n=count(alerts); toast(n?("Obserwowane produkty: "+n):"Nie obserwujesz jeszcze produktów — dodaj je na stronie produktu");
   });
 
   var toastEl=document.getElementById("toast"), toastT;
@@ -1276,7 +1300,7 @@
       (item.qty?item.qty+" · ":"")+(isBrand?"wszystkie produkty tej marki znajdziesz w sklepach poniżej"
         :(isQuery?"Twoje wyszukiwanie":"z otwartego katalogu kosmetyków"));
     document.getElementById("pdpRating").innerHTML="";
-    setTracked(false);
+    setTracked(false); renderCatalogInci(item);
     document.getElementById("catPanelHead").textContent = isBrand
       ? "Pełna oferta marki "+item.name
       : (isQuery ? "Sprawdź „"+item.name+"” bezpośrednio w sklepach"
@@ -1350,6 +1374,10 @@
   // wklejane są na koniec; wcześniejsze dni dosyntetyzowane, by dało się pokazać zakresy.
   function fullHistory(d){
     if(d._hist) return d._hist;
+    if(HAS_FEED){                                            // prawdziwe sklepy → wyłącznie zapisane ceny
+      var R=(typeof HISTORY_REAL!=="undefined"&&HISTORY_REAL&&typeof PRICE_HISTORY!=="undefined")?PRICE_HISTORY[histKey(d.brand+d.name)]:null;
+      return (d._hist=R||[]);
+    }
     var N=365, cur=d.low, rnd=_rng(_seed(d.brand+d.name)), arr=new Array(N);
     var startMul=0.82+rnd()*0.42, price=cur*startMul;
     for(var i=0;i<N;i++){
@@ -1370,6 +1398,7 @@
     var box=document.getElementById("priceHist");
     box.style.display="";
     var full=fullHistory(d);
+    if(full.length<2){ box.innerHTML=""; box.style.display="none"; return; }
     var W=720, Hh=190, padL=8, padR=8, padT=16, padB=24;
     var iw=W-padL-padR, ih=Hh-padT-padB;
     var pid=d.id, rangeDays=30;
@@ -1394,12 +1423,12 @@
       var trendTxt=diff<0.01 ? 'bez zmian ('+lblTxt+')'
         : (down?'spadła':'wzrosła')+' o '+money(diff)+' zł ('+Math.round(diff/first*100)+'%) · '+lblTxt;
 
-      var ranges='<div class="ph-ranges">'+PH_RANGES.map(function(r){
+      var ranges='<div class="ph-ranges">'+PH_RANGES.filter(function(r,i){ return i===0||full.length>PH_RANGES[i-1].d; }).map(function(r){
         return '<button type="button" class="ph-range'+(r.d===days?' on':'')+'" data-days="'+r.d+'">'+r.t+'</button>';
       }).join("")+'</div>';
 
       box.innerHTML=
-        '<div class="ph-head"><h2>Historia ceny</h2>'+
+        '<div class="ph-head"><h2>Historia ceny'+(HAS_FEED?'':'<span class="demo-tag">przykład</span>')+'</h2>'+
           '<span class="ph-trend '+(diff<0.01?'flat':(down?'down':'up'))+'">'+
           (diff<0.01?'':(down
             ? '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>'
@@ -1468,7 +1497,7 @@
     { re:/paraben\b/, k:"con", t:"konserwant (paraben)" },
     { re:/\b(methylisothiazolinone|methylchloroisothiazolinone|phenoxyethanol)\b/, k:"con", t:"konserwant" },
     { re:/(alcohol denat|^alcohol$|^alcohol\b|denatured alcohol)/, k:"alc", t:"alkohol (może wysuszać)" },
-    { re:/(dimethicone|siloxane|silicone|cyclopenta|cyclohexa)/, k:"sil", t:"silikon" },
+    { re:/(methicone|siloxane|dimethiconol)/, k:"sil", t:"silikon" },
     { re:/\b(parfum|fragrance|aroma)\b/, k:"fra", t:"kompozycja zapachowa" },
     { re:/\b(limonene|linalool|citronellol|geraniol|coumarin|eugenol|citral|hexyl cinnamal|benzyl salicylate|benzyl alcohol|benzyl benzoate|hydroxycitronellal)\b/, k:"fra", t:"substancja zapachowa / alergen" }
   ];
@@ -1479,7 +1508,7 @@
     { re:/(retinol|retinal|retinyl)/, t:"retinol" },
     { re:/(ascorbic|ascorbyl|3-o-ethyl)/, t:"witamina C" },
     { re:/tocopher(ol|yl)/, t:"witamina E" },
-    { re:/(panthenol|allantoin|bisabolol|centella|aloe|glycerin)/, t:"składnik łagodzący" },
+    { re:/(panthenol|allantoin|bisabolol|centella|aloe|\bglycerin\b)/, t:"składnik łagodzący" },
     { re:/(salicylic|glycolic|lactic|mandelic)/, t:"kwas złuszczający" }
   ];
   function inciFlag(name){
@@ -1490,9 +1519,23 @@
   }
   function parseInci(txt){
     if(!txt) return [];
-    return txt.replace(/\([^)]*\)/g,"")          // usuń dopiski w nawiasach
-      .split(/[,;•\n]+/).map(function(x){ return x.replace(/[.•*]+$/,"").trim(); })
-      .filter(function(x){ return x.length>1 && x.length<60; }).slice(0,80);
+    return txt.replace(/^[\s\S]{0,40}?(ingr[eé]dients?|ingredientes|ingredienti|inhaltsstoffe|sk[łl]ad(niki)?|inci)[^:]{0,20}:\s*/i,"")
+      .replace(/\([^)]*\)/g,"").replace(/_/g,"")
+      .split(/,(?!\d)|[;•\n]|\s[-–·]\s|\.\s/).map(function(x){ return x.replace(/^[\s*.\-]+|[\s.•*]+$/g,"").trim(); })
+      .filter(function(x){ return x.length>1 && x.length<70 && /[a-ząćęłńóśźż]{2}/i.test(x); }).slice(0,80);
+  }
+  // Szukanie po składnikach w katalogu. „z" = musi zawierać, „bez" = nie może zawierać.
+  var ING_WITH=[["Niacynamid",/niacinamid/i],["Kwas hialuronowy",/hyaluron/i],["Retinol",/retin(ol|al|yl)/i],["Witamina C",/ascorb/i],["Ceramidy",/ceramide/i],["Mocznik",/\burea\b/i],["Pantenol",/panthenol/i],["Kwas salicylowy",/salicylic acid/i]];
+  var ING_FREE=[["Zapachu",/parfum|fragrance|aroma\b/i],["SLS i SLES",/laureth sulfate|lauryl sulfate|laureth sulphate|lauryl sulphate/i],["Alkoholu",/alcohol denat|denatured alcohol|(^|[,:•]\s*)alcohol\s*(,|\.|$)/i],["Parabenów",/paraben/i],["Silikonów",/methicone|siloxane|dimethiconol/i]];
+  // za krótki lub ucięty (limit importu 1500 znaków) skład nie nadaje się do filtrów
+  function hasIng(x){ if(x._n===undefined) x._n=x.ing?parseInci(x.ing).length:0; return x._n>=4; }
+  var ingSel={};                                             // "w0","f2" → true
+  function ingActive(){ return Object.keys(ingSel).filter(function(k){return ingSel[k];}); }
+  function passIng(x){
+    var a=ingActive(); if(!a.length) return true;
+    if(!hasIng(x)) return false;
+    if(x.ing.length>=1500 && a.some(function(k){return k[0]==="f";})) return false;
+    return a.every(function(k){ var w=k[0]==="w", re=(w?ING_WITH:ING_FREE)[+k.slice(1)][1]; return re.test(x.ing)===w; });
   }
   var INCI_CACHE=loadStore("blask.inci");
   function inciCardHTML(list){
@@ -1535,7 +1578,7 @@
     box.style.display="";
     var m=catalogMatch(d);
     // 0) skład wbudowany w katalog (z importu) — pokazujemy od razu, bez pobierania
-    if(m && m.ing){ box.innerHTML=ingHead(inciCardHTML(parseInci(m.ing))); return; }
+    if(m && m.ing){ box.innerHTML=ingHead('<div class="inci-for">Skład dla: '+esc(m.brand+' '+m.name)+'</div>'+inciCardHTML(parseInci(m.ing))); return; }
     var key=(m&&m.ean) ? m.ean : "q:"+slug(d.brand+" "+d.name);
     function paint(list){
       if(curPdp!==d.id) return;
@@ -1546,25 +1589,16 @@
     function done(list){ INCI_CACHE[key]=list||[]; saveStore("blask.inci",INCI_CACHE); paint(list); }
     function fail(){ if(curPdp===d.id) box.innerHTML=ingHead(
       '<div class="inci-empty">Nie udało się teraz pobrać składu. Odśwież stronę za chwilę.</div>'); }
-    // 1) próba po kodzie EAN z katalogu; 2) wyszukiwanie po nazwie; 3) kod z wyników wyszukiwania
-    function trySearch(){
-      ofFetch(obfSearch(d)).then(function(js){
-        var arr=(js&&js.products)||[];
-        for(var i=0;i<arr.length;i++){ var t=pickInci(arr[i]); if(t) return done(parseInci(t)); }
-        var code=arr[0]&&arr[0].code;
-        if(code) return ofFetch(obfProduct(code)).then(function(j2){ done(parseInci(pickInci(j2&&j2.product))); }).catch(function(){ done([]); });
-        done([]);
-      }).catch(fail);
-    }
-    if(m&&m.ean){
-      ofFetch(obfProduct(m.ean)).then(function(js){
-        var t=parseInci(pickInci(js&&js.product));
-        if(t.length) return done(t);
-        trySearch();
-      }).catch(trySearch);
-    } else {
-      trySearch();
-    }
+    // tylko po kodzie EAN — wyszukiwanie po nazwie mogłoby pokazać skład innego produktu
+    if(!(m&&m.ean)){ paint([]); return; }
+    ofFetch(obfProduct(m.ean)).then(function(js){ done(parseInci(pickInci(js&&js.product))); }).catch(fail);
+  }
+  // skład produktu z katalogu (Open Beauty Facts)
+  function renderCatalogInci(item){
+    var box=document.getElementById("ingredients");
+    var list=item.ing?parseInci(item.ing):[];
+    if(!list.length){ box.style.display="none"; box.innerHTML=""; return; }
+    box.style.display=""; box.innerHTML=ingHead(inciCardHTML(list));
   }
 
   function openPDP(id){
@@ -1582,7 +1616,7 @@
     document.getElementById("pdpBrand").textContent=d.brand;
     document.getElementById("pdpName").textContent=d.name;
     document.getElementById("pdpSub").textContent=d.cat+" · "+d.vol;
-    document.getElementById("pdpRating").innerHTML=starsHTML(d.rate)+' <b>'+d.rate.toFixed(1)+'</b> · '+d.votes.toLocaleString("pl-PL")+' ocen';
+    document.getElementById("pdpRating").innerHTML=!REAL_RATES?"":starsHTML(d.rate)+' <b>'+d.rate.toFixed(1)+'</b> · '+d.votes.toLocaleString("pl-PL")+' ocen';
 
     setTracked(true);
     var shopQ=d.brand+" "+d.name.split(" ").slice(0,3).join(" ");
@@ -1638,7 +1672,7 @@
       (favs[id]?"W ulubionych":"Do ulubionych");
     a.className="mini"+(alerts[id]?" on":"");
     a.innerHTML='<svg width="14" height="14" viewBox="0 0 24 24" fill="'+(alerts[id]?"currentColor":"none")+'" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg> '+
-      (alerts[id]?"Śledzisz cenę":"Alert cenowy");
+      (alerts[id]?"Obserwujesz":"Obserwuj cenę");
     f.onclick=function(){toggleFav(id);};
     a.onclick=function(){toggleAlert(id);};
     document.getElementById("pdpShare").onclick=function(){
@@ -1674,18 +1708,18 @@
       '<h2>Co potrafi Blask</h2>'+
       '<ul>'+
       '<li><b>Najtańszy koszyk</b> — dodaj kilka produktów, a my zsumujemy cały koszyk i pokażemy, w którym sklepie kupisz wszystko najtaniej (z dostawą), zamiast liczyć ręcznie.</li>'+
-      '<li><b>Wiele filtrów</b> — zawęź listę po cenie, ocenie i promocjach, jak w prawdziwej drogerii online.</li>'+
+      '<li><b>Filtry</b> — zawęź listę po cenie i promocjach, a katalog po składnikach: np. „z niacynamidem" albo „bez parabenów".</li>'+
       '<li><b>Skład kosmetyku (INCI)</b> — sprawdzisz, z czego zrobiony jest produkt; oznaczamy m.in. parabeny, silikony, alergeny zapachowe oraz dobre składniki (niacynamid, kwas hialuronowy, retinol).</li>'+
       '<li><b>Historia ceny</b> — interaktywny wykres pokazuje, jak zmieniała się cena w ciągu tygodnia, miesiąca czy roku, żebyś kupowała w dołku ceny.</li>'+
-      '<li><b>Alerty i ulubione</b> — zapisz produkt i daj znać, że chcesz kupić taniej.</li>'+
+      '<li><b>Ulubione i obserwowane</b> — zapisz produkt na liście i wracaj sprawdzić jego cenę.</li>'+
       '</ul>'+
       '<h2>Jak zarabiamy</h2>'+
       '<p>Dla Ciebie Blask jest i pozostanie bezpłatny. Utrzymujemy się z prowizji afiliacyjnych wypłacanych przez sklepy, gdy przejdziesz do nich przez nasz link i dokonasz zakupu. Nie wpływa to na cenę, którą płacisz, ani na kolejność ofert — zawsze pokazujemy najniższą cenę na górze.</p>',
     contact:
       '<h1>Kontakt</h1>'+
       '<p class="lede">Masz pytanie, sugestię albo jesteś sklepem zainteresowanym współpracą? Napisz do nas.</p>'+
-      '<div class="card"><p><b>E-mail:</b> kontakt@blask.pl</p>'+
-      '<p><b>Współpraca dla sklepów:</b> partnerzy@blask.pl</p></div>'+
+      '<div class="card"><p><b>E-mail:</b> kontakt@blaskceny.pl</p>'+
+      '<p><b>Współpraca dla sklepów:</b> partnerzy@blaskceny.pl</p></div>'+
       '<p class="muted">Odpowiadamy zwykle w ciągu 1–2 dni roboczych.</p>',
     partners:
       '<h1>Dla sklepów i marek</h1>'+
@@ -1698,7 +1732,7 @@
       '<li><b>Model rozliczenia za efekt</b> — płacisz prowizję tylko za realną sprzedaż (CPS), przez sieć afiliacyjną.</li>'+
       '</ul>'+
       '<h2>Jak zacząć</h2>'+
-      '<p>Współpracujemy przez sieci afiliacyjne (Awin, webePartners, TradeDoubler) oraz bezpośrednio. Napisz na <b>partnerzy@blask.pl</b> — podeślemy szczegóły i podłączymy Twój feed.</p>'+
+      '<p>Współpracujemy przez sieci afiliacyjne (Awin, webePartners, TradeDoubler) oraz bezpośrednio. Napisz na <b>partnerzy@blaskceny.pl</b> — podeślemy szczegóły i podłączymy Twój feed.</p>'+
       '<a class="cta" href="#" data-info="contact">Napisz do nas</a>',
     affiliate:
       '<h1>Współpraca afiliacyjna</h1>'+
@@ -1707,12 +1741,12 @@
       '<ul>'+
       '<li>Prowizja <b>nie zmienia ceny</b>, którą płacisz — jest kosztem sklepu, nie Twoim.</li>'+
       '<li>Prowizja <b>nie wpływa na kolejność</b> ofert — najniższą cenę zawsze pokazujemy na górze.</li>'+
+      '<li>Oferty sortujemy <b>od najniższej ceny produktu</b> (bez dostawy). Porównujemy tylko sklepy widoczne na stronie, nie cały rynek.</li>'+
       '<li>Współpracujemy z sieciami afiliacyjnymi (m.in. Awin, webePartners) oraz bezpośrednio ze sklepami.</li>'+
       '</ul>'+
       '<p>Dzięki temu modelowi możemy utrzymywać Blask bezpłatnym dla Ciebie. Dziękujemy, że kupując przez nasze linki, wspierasz rozwój serwisu. 💜</p>',
     terms:
       '<h1>Regulamin</h1>'+
-      '<p class="muted">Wzór do uzupełnienia przez właściciela serwisu i weryfikacji prawnej przed publikacją produkcyjną.</p>'+
       '<h2>1. Charakter serwisu</h2>'+
       '<p>Blask („Serwis") to bezpłatna porównywarka cen kosmetyków o charakterze informacyjnym. Serwis nie prowadzi sprzedaży produktów — umożliwia jedynie porównanie ofert i przejście do sklepów zewnętrznych.</p>'+
       '<h2>2. Ceny i dostępność</h2>'+
@@ -1722,15 +1756,14 @@
       '<h2>4. Odpowiedzialność</h2>'+
       '<p>Blask nie jest stroną transakcji zawieranych w sklepach zewnętrznych i nie ponosi odpowiedzialności za ich realizację, w tym za dostawę, płatność, reklamacje i zwroty.</p>'+
       '<h2>5. Kontakt</h2>'+
-      '<p>W sprawach dotyczących Serwisu: kontakt@blask.pl.</p>',
+      '<p>W sprawach dotyczących Serwisu: kontakt@blaskceny.pl.</p>',
     privacy:
       '<h1>Polityka prywatności</h1>'+
       '<p class="lede">Blask szanuje Twoją prywatność. Nie zakładasz konta, nie zbieramy Twoich danych w celach marketingowych i nie sprzedajemy żadnych informacji. Poniżej wyjaśniamy prosto, jakie dane są przetwarzane i po co.</p>'+
       '<p class="muted">Ostatnia aktualizacja: 25 sierpnia 2026 r.</p>'+
 
       '<h2>1. Kto jest administratorem danych</h2>'+
-      '<p>Administratorem danych osobowych jest właściciel serwisu Blask (dalej „Serwis"), dostępnego pod adresem blask.duckdns.org. W sprawach dotyczących prywatności napisz na: <b>kontakt@blask.pl</b>.</p>'+
-      '<p class="muted">Uwaga dla właściciela: przed publikacją produkcyjną uzupełnij tę sekcję o rzeczywiste dane administratora (imię i nazwisko lub nazwę oraz adres kontaktowy).</p>'+
+      '<p>Administratorem danych osobowych jest właściciel serwisu Blask (dalej „Serwis"), dostępnego pod adresem blaskceny.pl. W sprawach dotyczących prywatności napisz na: <b>kontakt@blaskceny.pl</b>.</p>'+
 
       '<h2>2. Najważniejsze w skrócie</h2>'+
       '<ul>'+
@@ -1773,7 +1806,7 @@
       '<p>Możemy aktualizować niniejszą politykę, np. gdy dodamy nowe funkcje. Aktualna wersja jest zawsze dostępna na tej stronie, wraz z datą ostatniej zmiany na górze.</p>'+
 
       '<h2>10. Kontakt</h2>'+
-      '<p>W sprawach dotyczących prywatności i Twoich danych napisz na: <b>kontakt@blask.pl</b>.</p>'
+      '<p>W sprawach dotyczących prywatności i Twoich danych napisz na: <b>kontakt@blaskceny.pl</b>.</p>'
   };
   function openInfo(key){
     var html=INFO[key]; if(!html) return;
@@ -1795,6 +1828,12 @@
   document.getElementById("logoBtn").addEventListener("click", showHome);
   document.getElementById("logoBtn2").addEventListener("click", showHome);
 
+  document.getElementById("demoBar").hidden=HAS_FEED;
+  homeSectionsEl.addEventListener("click",function(e){
+    var b=e.target.closest("[data-inghero]"); if(!b) return;
+    ingSel={}; ingSel[b.getAttribute("data-inghero")]=true;
+    var k=Array.prototype.filter.call(catnav.children,function(x){return x.textContent==="Składy";})[0]; if(k) k.click();
+  });
   renderHomeSections();
   renderGrid();
   syncCounts();
