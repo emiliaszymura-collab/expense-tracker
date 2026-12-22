@@ -30,6 +30,9 @@ jobs:
           BLASK_MAX_PER_BRAND: "200"
         run: node sync/import-catalog.mjs
 
+      - name: Podstrony składów dla Google
+        run: node sync/build-pages.mjs
+
       - name: Synchronizacja cen i promocji z feedów (opcjonalnie)
         # Uruchom tylko, jeśli w Secrets repo masz włączone feedy afiliacyjne.
         # Adresy feedów trzymamy w Secrets (Settings → Secrets → Actions),
@@ -54,6 +57,7 @@ jobs:
           git config user.name "blask-bot"
           git config user.email "actions@users.noreply.github.com"
           git add renderer/catalog.js renderer/feed.js renderer/brands.js renderer/history.js 2>/dev/null || true
+          git add -A renderer/sklad renderer/sitemap.xml 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Brak zmian w katalogu — nic do commitowania."
           else
