@@ -35,21 +35,26 @@ LO=1e9;LX=-1e9
 for i in range(M_):
     f,m=F[IX[i]]
     s=cv2.imread(f'scr2/{i:03d}.png');h,w=s.shape[:2]
-    M=cv2.getPerspectiveTransform(np.float32([[0,0],[w,0],[w,h],[0,h]]),np.float32(QS[IX[i]]));W=cv2.warpPerspective(s,M,(f.shape[1],f.shape[0]),flags=cv2.INTER_AREA).astype(np.float32)
+    M=cv2.getPerspectiveTransform(np.float32([[0,0],[w,0],[w,h],[0,h]]),np.float32(QS[IX[i]]))
     ff=f.astype(np.float32);b,g,r=ff[...,0],ff[...,1],ff[...,2]
-    a=np.clip((b-np.maximum(g,r)-22)/60,0,1);a=cv2.GaussianBlur(a,(3,3),0)[...,None]
-    key=np.clip((g-np.maximum(r,b)-4)/26,0,1);key=cv2.GaussianBlur(key,(3,3),0)[...,None]
-    g2=np.minimum(g,np.maximum(r,b)*.97);b2=np.where(a[...,0]>0,np.minimum(b,np.maximum(g2,r)*1.1),b);fg=np.dstack([b2,g2,r])
-    fg=fg*(1-a)+(W*.93+6)*a
+    al=np.clip((b-np.maximum(g,r)-22)/60,0,1);key=np.clip((g-np.maximum(r,b)-4)/26,0,1)
+    g2=np.minimum(g,np.maximum(r,b)*.97);b2=np.where(al>0,np.minimum(b,np.maximum(g2,r)*1.05),b);fg=np.dstack([b2,g2,r])
+    OH,OW=1920,1080
+    # najazd na wiersz z najtańszym sklepem
+    k=np.clip((i-58)/26,0,1);k=k*k*k*(k*(6*k-15)+10)
+    z=1.62+(2.2-1.62)*k
+    c0=QS.mean((0,1));c=QS[IX[i]].mean(0);c=c-(c-c0)*.15
+    row=cv2.perspectiveTransform(np.float32([[[w*.5,520]]]),M)[0,0]
+    foc=c*(1-k)+row*k;tx=OW*(.47+.03*k);ty=OH*.578*(1-k)+945*k
+    A=np.float32([[z,0,tx-foc[0]*z],[0,z,ty-foc[1]*z]]);A3=np.vstack([A,[0,0,1]]).astype(np.float64)
+    LO=min(LO,A[1,2]+f.shape[0]*z);LX=max(LX,A[0,2])
+    W=cv2.warpPerspective(s,A3@M,(OW,OH),flags=cv2.INTER_LINEAR if k>.5 else cv2.INTER_AREA).astype(np.float32)*.95+4
+    sm=lambda m:np.clip((cv2.GaussianBlur(cv2.warpAffine(m,A,(OW,OH),flags=cv2.INTER_CUBIC),(0,0),1.6)-.5)*1.7+.5,0,1)[...,None]
+    aw=sm(al);kw=np.clip((sm(1-key)-.35)/.65,0,1)
     ok,B=bgc.read();B=cv2.GaussianBlur(cv2.resize(B,(f.shape[1],f.shape[0])),(0,0),17).astype(np.float32)*.8
-    # kadr pionowy: telefon wyśrodkowany, tło osobno
-    OH,OW=1920,1080;c0=QS.mean((0,1));z=1.62;c=QS[IX[i]].mean(0);c=c-(c-c0)*.15
-    A=np.float32([[z,0,OW*.47-c[0]*z],[0,z,OH*.578-c[1]*z]])
-    LO=min(LO,A[1,2]+F[0][0].shape[0]*z);LX=max(LX,A[0,2])
-    fgw=cv2.warpAffine(fg,A,(OW,OH),flags=cv2.INTER_CUBIC);kw=cv2.warpAffine(1-key[...,0],A,(OW,OH))[...,None]
-    bz=OH/B.shape[0];x0=int(B.shape[1]*bz*.42);Bv=cv2.resize(B,None,fx=bz,fy=bz)[:, x0:x0+OW]
-    sh=cv2.GaussianBlur(cv2.warpAffine(1-key[...,0],np.float32([[z,0,A[0,2]+26],[0,z,A[1,2]+40]]),(OW,OH)),(0,0),40)[...,None]
-    out=Bv*(1-.38*sh);out=out*(1-kw)+fgw*kw
-    cv2.imwrite(f'ph2/{i:03d}.png',np.clip(out,0,255).astype(np.uint8))
-
+    bz=OH/B.shape[0];x0=int(B.shape[1]*bz*.42);Bv=cv2.resize(B,None,fx=bz,fy=bz)[:,x0:x0+OW]
+    sh=cv2.GaussianBlur(cv2.warpAffine((1-key).astype(np.float32),np.float32([[z,0,A[0,2]+26],[0,z,A[1,2]+40]]),(OW,OH)),(0,0),40)[...,None]
+    fgw=cv2.warpAffine(fg,A,(OW,OH),flags=cv2.INTER_CUBIC);fgw=fgw*(1-aw)+W*aw
+    out=Bv*(1-.38*sh)*(1-kw)+fgw*kw
+    cv2.imwrite(f'ph3/{i:03d}.png',np.clip(out,0,255).astype(np.uint8),[cv2.IMWRITE_PNG_COMPRESSION,1])
 print('dół źródła min',LO,'(>=1920)','lewy max',LX,'(<=0)')
