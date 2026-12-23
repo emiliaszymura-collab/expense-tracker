@@ -9,4 +9,4 @@ Ceny na ekranie telefonu są przykładowe (wersja testowa strony), dlatego sklep
 - https://mixkit.co/free-stock-video/a-woman-shows-how-to-use-a-moisturizing-skincare-product-50417/ (Free)
 - https://mixkit.co/free-stock-video/young-woman-lying-down-watching-images-on-her-cell-phone-4911/ (Free)
 - https://mixkit.co/free-stock-video/chroma-on-a-smartphone-with-a-green-screen-background-42636/ (Free)
-- https://mixkit.co/free-stock-video/makeup-and-powder-brush-381/ (Free)
+- https://mixkit.co/free-stock-video/a-complete-and-colorful-set-of-makeup-tool-neatly-arranged-52033/ (Free)
